@@ -51,6 +51,30 @@ def create_app(orchestrator=None):
         accepted=await run_in_threadpool(app.state.orchestrator.db.add_reports,[i.model_dump() for i in body.indicators])
         return {"accepted":accepted}
     app.include_router(router)
+    import os
+    if os.environ.get("APP_ENV","development").lower()!="production":
+        # Demo web page for judges: no login, development only, strict rate limit, text only.
+        from pathlib import Path
+        from uuid import uuid4
+        from datetime import datetime,timezone
+        from pydantic import BaseModel,Field
+        from fastapi.responses import FileResponse
+        class DemoRequest(BaseModel):
+            text:str=Field(min_length=1,max_length=2000)
+            sender:str=Field(default="demo",max_length=60)
+            sender_in_contacts:bool=False
+            account_name_mismatch:bool=False
+        @app.post("/demo/analyze",response_model=Verdict)
+        async def demo_analyze(body:DemoRequest,request:Request):
+            limiter.check("demo-ip:"+request.client.host,20)
+            from app.security.pii import mask_pii
+            req=AnalyzeRequest(event_id=uuid4(),source="shared_text",sender=body.sender,sender_type="display_name",
+                sender_in_contacts=body.sender_in_contacts,text_masked=mask_pii(body.text),
+                contact_signals={"account_name_mismatch":body.account_name_mismatch},received_at=datetime.now(timezone.utc))
+            return await app.state.orchestrator.analyze(req)
+        web=Path(__file__).resolve().parent.parent/"web"/"index.html"
+        @app.get("/",include_in_schema=False)
+        async def demo_page(): return FileResponse(web)
     return app
 
 app=create_app()

@@ -7,6 +7,14 @@
 
 Lừa đảo trực tuyến tại Việt Nam ngày càng tinh vi, gây ra hơn 8.000 tỷ đồng thiệt hại năm 2025 theo Bộ Công an, trong đó người cao tuổi và các gia đình là nhóm dễ bị tổn thương nhất. FamilyShield đóng vai trò lá chắn hỗ trợ phát hiện sớm tin nhắn lừa đảo ngay trên điện thoại mà vẫn bảo vệ quyền riêng tư của người dùng.
 
+
+## 🚀 Chạy nhanh bản WEB demo (Windows)
+1. Cài Python 3.11+.
+2. Bấm đúp file **`chay_web.bat`**, trình duyệt sẽ tự mở http://localhost:8000.
+3. Bấm một kịch bản mẫu (ví dụ "Nick người thân bị hack") → **Kiểm tra** → xem nhãn cảnh báo ngay trên tin nhắn.
+
+> Trang demo và API `/demo/analyze` (không cần đăng nhập) **chỉ bật khi `APP_ENV` khác `production`**.
+
 ## Tính năng chính
 
 - **Đa nguồn thu nhận an toàn**: kiểm tra SMS, phần chữ xem trước từ thông báo Zalo/Messenger (qua NotificationListener) và ảnh người dùng chủ động chia sẻ vào app (OCR trên máy).

@@ -203,3 +203,18 @@ def test_mask_otp_variants(text):
 def test_suspicious_url_never_green(req,engine):
     req.text_masked="Xem anh o day http://abc-xyz-free.top/a"
     assert asyncio.run(engine.analyze(req)).level!="GREEN"
+
+def test_demo_endpoint_dev_only(monkeypatch):
+    from fastapi.testclient import TestClient
+    from app.main import create_app
+    c=TestClient(create_app())
+    r=c.post("/demo/analyze",json={"text":"Gui giup minh cai ma vua nhan duoc nhe"})
+    assert r.status_code==200 and r.json()["level"]=="RED"
+    assert c.get("/").status_code==200
+    monkeypatch.setenv("APP_ENV","production"); monkeypatch.setenv("JWT_SECRET","x"*32)
+    monkeypatch.setenv("INDICATOR_PEPPER","y"*32); monkeypatch.setenv("ENCRYPTION_KEY","A"*43+"=")
+    try:
+        prod=TestClient(create_app())
+        assert prod.post("/demo/analyze",json={"text":"x"}).status_code in (404,405)
+    except RuntimeError:
+        pass
