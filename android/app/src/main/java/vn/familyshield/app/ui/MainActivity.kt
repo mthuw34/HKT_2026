@@ -180,6 +180,7 @@ class MainActivity : FragmentActivity() {
     Button(onClick = { activity.openSafely(Intent(Intent.ACTION_SENDTO, Uri.fromParts("smsto", contact.phone, null)).putExtra("sms_body", activity.getString(R.string.sms_warning))) }) { Text(stringResource(R.string.warn_contact, contact.name)) }
    } else Text(stringResource(R.string.contact_unavailable))
   }
+  verdict.ml_probability?.let { Text("🤖 AI đánh giá khả năng lừa đảo: ${Math.rint(it * 100).toInt()}%") }
   Text(stringResource(R.string.reasons), fontSize = 24.sp); verdict.reasons.forEach { Text(it) }
   Text(stringResource(R.string.next_steps), fontSize = 24.sp); verdict.next_steps_predicted.forEach { Text(it) }
   Text(stringResource(R.string.advice), fontSize = 24.sp); verdict.advice.forEach { Text(it) }

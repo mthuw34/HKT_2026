@@ -8,6 +8,13 @@
 Lừa đảo trực tuyến tại Việt Nam ngày càng tinh vi, gây ra hơn 8.000 tỷ đồng thiệt hại năm 2025 theo Bộ Công an, trong đó người cao tuổi và các gia đình là nhóm dễ bị tổn thương nhất. FamilyShield đóng vai trò lá chắn hỗ trợ phát hiện sớm tin nhắn lừa đảo ngay trên điện thoại mà vẫn bảo vệ quyền riêng tư của người dùng.
 
 
+## 🤖 Mô hình AI phát hiện lừa đảo
+- Mô hình hồi quy logistic trên đặc trưng n-gram (băm FNV-1a), **chạy được cả trên máy chủ lẫn offline trên điện thoại** (file 1 MB).
+- Huấn luyện trên **2.394 SMS thật** (bộ dữ liệu CC BY 4.0, xem NOTICE.md) + **832 tin chat tổng hợp**.
+- Kết quả trên **597 SMS thật chưa từng thấy khi huấn luyện**: bắt được **97,5%** tin lừa đảo, báo nhầm **9,6%** (hệ thống luật ban đầu báo nhầm 68,6%). Chi tiết: [backend/data/ml/evaluation.md](backend/data/ml/evaluation.md).
+- Luật cứng vẫn là lớp an toàn cuối: tin đòi OTP, link giả ngân hàng, giả công an đòi tiền luôn 🔴 dù mô hình nói gì.
+- Huấn luyện lại: `cd backend` → `python scripts/train_model.py` → `python scripts/evaluate.py` (tự chép mô hình sang app Android).
+
 ## 🚀 Chạy nhanh bản WEB demo (Windows)
 1. Cài Python 3.11+.
 2. Bấm đúp file **`chay_web.bat`**, trình duyệt sẽ tự mở http://localhost:8000.

@@ -6,11 +6,12 @@ import org.junit.Test
 import vn.familyshield.app.data.*
 
 class LocalAnalyzerTest {
- private fun asset(name: String): String {
+ private fun assetFile(name: String): File {
   val file = listOf(File("src/main/assets/$name"), File("app/src/main/assets/$name"), File("android/app/src/main/assets/$name")).first { it.isFile }
-  return file.readText(Charsets.UTF_8)
+  return file
  }
- private val engine = RiskEngine(asset("scenarios.json"), asset("brands.json"))
+ private fun asset(name: String) = assetFile(name).readText(Charsets.UTF_8)
+ private val engine = RiskEngine(asset("scenarios.json"), asset("brands.json"), ScamModel.load(assetFile("scam_model.bin").readBytes(), asset("scam_model.json")))
  private fun request(text: String, contact: Boolean = false, mismatch: Boolean = false, source: String = "sms") =
   AnalyzeRequest("test",source,"sender","display_name",contact,text,contact_signals = ContactSignals(account_name_mismatch = mismatch),received_at = "2026-12-12T00:00:00Z")
  private fun analyze(text: String) = engine.analyze(request(text))
@@ -21,6 +22,12 @@ class LocalAnalyzerTest {
    assertNull(verdict.scenario_id); assertNull(verdict.scenario_vi)
   }
  }
+ @Test fun genuineOtpWarningIsGreen() {
+  assertEquals(Level.GREEN, analyze("Ma OTP cua quy khach la [OTP]. Tuyet doi khong cung cap ma OTP cho bat ky ai").level)
+ }
+ @Test fun publicWarningIsNotRed() {
+  assertNotEquals(Level.RED, analyze("Bộ TTTT khuyến cáo người dân không chuyển tiền cho người lạ").level)
+ }
  @Test fun hardRedRules() {
   listOf("Gui giup minh cai ma vua nhan duoc nhe", "Bạn đọc giúp mình mã xác nhận vừa gửi về máy bạn",
    "Toi la can bo cong an, ong lien quan duong day rua tien, chuyen ngay 50 trieu",
@@ -30,7 +37,7 @@ class LocalAnalyzerTest {
   }
  }
  private val money = "Em dang can gap, chuyen giup em 5 trieu vao STK 0123456789, dang hop khong nghe may duoc"
- @Test fun unknownMoneyRequestIsYellow() { assertEquals(Level.YELLOW, analyze(money).level) }
+ @Test fun unknownMoneyRequestIsRed() { assertEquals(Level.RED, analyze(money).level) }
  @Test fun mismatchedRelativeIsRedWithCallAdvice() {
   val verdict = engine.analyze(request(money, true, true))
   assertEquals(Level.RED, verdict.level); assertTrue(verdict.hacked_contact_suspected)
@@ -44,7 +51,8 @@ class LocalAnalyzerTest {
  }
  @Test fun ocrTextUsesNormalRules() { assertEquals(Level.RED, engine.analyze(request("Xin cung cap OTP", source = "shared_image")).level) }
  @Test fun officialBrandBoundaryAndLookalikes() {
-  assertEquals(Level.GREEN, analyze("https://vietcombank.com.vn").level)
+  // Official link alone: never RED. The model may still say "be careful" (YELLOW), matching the backend.
+  assertNotEquals(Level.RED, analyze("https://vietcombank.com.vn").level)
   listOf("https://vietcombank.com.vn.evil.xyz/login", "https://vcb-verify.xyz/login", "https://vіetcombank.xyz/login", "https://xn--vitcombank-2hg.xyz/login", "http://192.168.1.1/login", "https://bit.ly/abc").forEach {
    assertNotEquals(it, Level.GREEN, analyze(it).level)
   }
@@ -56,7 +64,7 @@ class LocalAnalyzerTest {
  }
  @Test fun resultContractAndBm25() {
   val verdict = analyze(money)
-  assertEquals("test",verdict.event_id); assertEquals("on-device",verdict.analyzed_by)
+  assertEquals("test",verdict.event_id); assertEquals("on-device+ml",verdict.analyzed_by); assertNotNull(verdict.ml_probability)
   assertTrue(verdict.reasons.size <= 3); assertTrue(verdict.advice.size <= 3)
   assertTrue(verdict.next_steps_predicted.size <= 2); assertTrue(verdict.unavailable_checks.isEmpty())
   val matches = engine.topK(money)

@@ -25,7 +25,7 @@ val WireJson = Json { ignoreUnknownKeys = true; encodeDefaults = true }
  val scenario_vi: String? = null, val hacked_contact_suspected: Boolean,
  val reasons: List<String>, val next_steps_predicted: List<String>, val advice: List<String>,
  val evidence: List<Evidence>, val sources: List<Reference>,
- val unavailable_checks: List<String> = emptyList(), val analyzed_by: String
+ val unavailable_checks: List<String> = emptyList(), val analyzed_by: String, val ml_probability: Double? = null
 )
 interface Api {
  @POST("v1/auth/request-otp") suspend fun requestOtp(@Body request: PhoneRequest): OtpResponse

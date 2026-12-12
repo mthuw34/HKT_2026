@@ -12,3 +12,9 @@ FamilyShield kế thừa có chọn lọc từ các dự án mã nguồn mở d�
 - Backend FastAPI: xác thực OTP/JWT, mã hóa, che dữ liệu cá nhân, so khớp kịch bản (BM25), chấm điểm rủi ro, phát hiện tài khoản người thân bị chiếm
 - Thư viện kịch bản lừa đảo tiếng Việt (`backend/data/scenarios/`)
 - Ứng dụng Android (`android/`)
+
+## Dữ liệu huấn luyện
+| Bộ dữ liệu | Giấy phép | Vị trí | Ghi chú |
+|---|---|---|---|
+| [Quality-Assured Vietnamese SMS Phishing Dataset](https://huggingface.co/datasets/trannguyenthaituan/vietnamese_sms_dataset), tác giả Trần Nguyễn Thái Tuấn, Lê Hoàng Khang, Nguyễn Minh Tài, Nguyễn Văn Thắng, Mai Hoàng Đỉnh | CC BY 4.0 | `backend/data/ml/hf_vn_sms_train.csv`, `hf_vn_sms_test.csv` | Giữ nguyên nội dung, chỉ đổi tên file |
+| `backend/data/ml/synthetic_chat.csv` | Do đội tự viết | | 1.040 tin chat tổng hợp theo 14 kịch bản và tin sinh hoạt bình thường |

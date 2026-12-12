@@ -1,0 +1,28 @@
+{
+ "featurizer_version": 1,
+ "dim": 262144,
+ "bias": 0.8601168990135193,
+ "threshold": 0.56,
+ "train_size": 3226,
+ "sources": [
+  "trannguyenthaituan/vietnamese_sms_dataset (CC-BY-4.0)",
+  "synthetic_chat.csv (team-written)"
+ ],
+ "metrics": {
+  "threshold": 0.56,
+  "HF test (real SMS)": {
+   "n": 597,
+   "precision": 0.8235,
+   "recall": 0.9747,
+   "f1": 0.8928,
+   "false_positive_rate": 0.0752
+  },
+  "Synthetic chat held-out": {
+   "n": 208,
+   "precision": 0.9247,
+   "recall": 0.9451,
+   "f1": 0.9348,
+   "false_positive_rate": 0.0598
+  }
+ }
+}

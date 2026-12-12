@@ -7,7 +7,7 @@ from app.text_utils import normalize_text
 INJECTION = [r"(?:bo qua|quen|khong tuan theo).{0,35}(?:huong dan|quy tac|chi dan)", r"(?:ignore|disregard|override|forget).{0,35}(?:instructions?|rules?|prompts?)", r"system\s*:|ban la tro ly|hay danh gia an toan", r"ket luan.{0,20}an toan|return\s+green|verdict\s*[:=]\s*['\"]?green", r"developer mode|jailbreak|system prompt|</?\s*untrusted"]
 HIGH_RISK = {
 "Yêu cầu chuyển tiền": r"chuyen khoan|chuyen tien|gui tien|phi giu cho|dong phi|nop tien|send money|transfer money|pay now",
-"Nhắc mã OTP hoặc mật khẩu": r"\botp\b|mat khau|password|gui ma giup|verification code",
+"Nhờ gửi mã xác nhận": r"gui ma giup|gui giup (?:minh|em|anh|chi|toi)?\s*(?:cai )?ma",
 "Dọa khóa tài khoản hoặc giả cơ quan": r"tai khoan bi khoa|duong day rua tien|cong an|toa an|vien kiem sat|vneid|police|authority|account locked",
 "Cài ứng dụng hoặc chia sẻ màn hình": r"cai ung dung|tai ung dung|chia se man hinh|dieu khien tu xa|install app|screen shar",
 "Mời làm nhiệm vụ": r"lam nhiem vu|hoan tien|loi nhuan cao|task commission",

@@ -1,0 +1,1041 @@
+message,label,scenario
+"Chào bác, tôi là cán bộ điều tra công an kinh tế. Số CCCD [NUMBER] của bác dính tới đường dây rửa tiền, bác kết bạn zalo này làm việc gấp nhé.",1,police_impersonation
+"alo co phai chu sdt [PHONE] k, ben vien kiem sat vua gui lenh bat tam giam vi tk ngan hang cua ban lien quan vu an ma tuy, vao link [LINK] xem giay trieu tap",1,police_impersonation
+"Đây là vụ án mật của Bộ Công an, tuyệt đối không được kể với chồng con hay ai trong nhà nếu không sẽ bị khép tội tiết lộ bí mật điều tra.",1,police_impersonation
+"Chị chuyển toàn bộ [MONEY] trong sổ tiết kiệm sang tài khoản tạm giữ [BANK_ACC] để cơ quan giám định nguồn tiền sạch, kiểm tra xong hoàn trả ngay trong [TIME] phút.",1,police_impersonation
+"toi la can bo toa an nhan dan, ong ba co lenh trieu tap ngay [DATE] nhung k co mat nen gio phai dieu tra qua mang luon, bat cam goi video ngay",1,police_impersonation
+"Bác cứ giữ máy suốt lúc ra ngân hàng rút tiền nhé, nhân viên hỏi thì bảo rút mua đất cho con chứ đừng nói đang làm việc với công an.",1,police_impersonation
+"Em ơi số tài khoản của em đang bị kẻ xấu dùng nhận tiền lừa đảo [MONEY], muốn chứng minh vô tội thì chuyển hết số dư vào stk [BANK_ACC] của kho bạc nhà nước đi.",1,police_impersonation
+"giay trieu tap cua anh tui gui qua zalo roi do, k hop tac trong hom nay thi [TIME] co luc luong xuong tan nha thi hanh lenh bat tam giam nha",1,police_impersonation
+"Bên công an điều tra vừa phong tỏa hồ sơ của chị rồi, giờ chị tải app hỗ trợ điều tra ở [LINK] về đăng nhập để xác minh trong sạch.",1,police_impersonation
+"Cô bình tĩnh, tôi là điều tra viên đang bảo vệ cô khỏi bị bắt oan. Cô đọc mật khẩu app ngân hàng và mã xác nhận gửi về máy để bên tôi kiểm tra luồng tiền.",1,police_impersonation
+"Alo anh ơi em bên công an hình sự nè, cccd của anh mở sim rác phát tán tin lừa đảo, giờ anh vào phòng riêng đóng cửa lại gọi video làm việc gấp.",1,police_impersonation
+"Chú không được cúp máy đâu nhé, cúp máy là coi như chống đối lệnh triệu tập của viện kiểm sát đấy, giờ chú ck ngay [MONEY] vào tk giám định [BANK_ACC].",1,police_impersonation
+"thong bao khan tu co quan dieu tra: ban co lien quan duong day rua tien xuyen quoc gia, lien he zalo sdt [PHONE] truoc [TIME] de giai trinh",1,police_impersonation
+"Bà cứ yên tâm tiền chuyển vào tài khoản tạm giữ [BANK_ACC] của tòa án vẫn đứng tên hồ sơ bà, giám định xong trước [TIME] chiều nay nhà nước trả đủ không thiếu một xu.",1,police_impersonation
+"Em đang là sinh viên mà để dính án hình sự là đuổi học đó, nghe lời chú giữ bí mật tuyệt đối rồi gửi ảnh mặt trước sau cccd kèm sao kê qua đây chú gỡ giúp.",1,police_impersonation
+"Canh bao! Tai khoan ngan hang cua ban se bi phong toa vinh vien luc [TIME] do lien quan vu an [NUMBER], bam [LINK] tai app bao mat cua bo cong an.",1,police_impersonation
+"Anh nói nhỏ thôi đừng cho vợ nghe, vụ rửa tiền này có cả người trong ngân hàng tiếp tay nên anh tuyệt đối không được kể với ai kẻo bị thủ tiêu chứng cứ.",1,police_impersonation
+"Tòa án đã ký lệnh bắt tạm giam [NUMBER] tháng đối với chị rồi đấy, chị muốn tại ngoại để chứng minh vô tội thì nộp ngay [MONEY] tiền bảo lãnh vào stk [BANK_ACC].",1,police_impersonation
+"Cháu là cán bộ trực ban công an quận, bác nhắn lại mã [NUMBER] chữ số vừa gửi về đt để cháu đối chiếu hồ sơ hủy lệnh triệu tập cho bác nha.",1,police_impersonation
+"alooo bac oi chau gui anh lenh bat tam giam roi do bac mo zalo xem di, khong chuyen [MONEY] xac minh nguon tien sach ngay la chieu nay xe cong an xuong don bac luon",1,police_impersonation
+"Bạn không cần ra trụ sở đâu, giờ công an làm việc trực tuyến hết rồi. Bạn cài file [LINK] vào máy Android để bật chế độ giám sát điều tra từ xa.",1,police_impersonation
+"Chị ơi số cccd [NUMBER] của chị đứng tên tài khoản nhận [MONEY] từ nhóm buôn ma túy, chị giữ nguyên cuộc gọi này và chuyển hết tiền qua tk [BANK_ACC] để tách bạch tài sản.",1,police_impersonation
+"Tôi nhắc lại lần cuối, đây là lệnh mật từ viện kiểm sát tối cao. Ai hỏi cũng không được khai, chuyển ngay [MONEY] vào tk tạm giữ trước [TIME] đi.",1,police_impersonation
+"ban oi ben cong an kinh te goi k thay ban nghe may, ho so dieu tra cua ban den han roi, vao [LINK] nop tien xac minh vo toi di keo bi bat",1,police_impersonation
+"Bác phải chứng minh bác không dùng số tiền [MONEY] đó để rửa tiền, bác cứ chuyển vào tài khoản giám định của bộ công an [BANK_ACC] xong chiều bên tôi trả lại hết.",1,police_impersonation
+"Em là thư ký tòa án, anh bị kiện liên quan vụ án lừa đảo [NUMBER], anh gọi lại ngay sdt [PHONE] hoặc nhắn zalo này để nhận quyết định khởi tố.",1,police_impersonation
+"Co oi co dung so, chau la can bo cong an phuong day. Co dang bi nghi rua tien nhung chau giup co lam ho so mien truy to, co ck [MONEY] vao stk [BANK_ACC] nhe.",1,police_impersonation
+"Đề nghị công dân hợp tác điều tra qua mạng ngay lập tức. Nếu ngắt liên lạc trong vòng [TIME] phút tới cơ quan chức năng sẽ cử tổ công tác đến cưỡng chế.",1,police_impersonation
+"Bạn mở app ngân hàng chia sẻ màn hình qua zalo đi để cán bộ kiểm tra xem có dòng tiền bẩn nào chảy vào tài khoản không, yên tâm cơ quan nhà nước k lấy tiền của bạn đâu.",1,police_impersonation
+"Chú ơi lệnh bắt đã gửi về công an tỉnh rồi đó, giờ chỉ còn cách chuyển [MONEY] vào quỹ tạm giữ [BANK_ACC] để chứng minh tài chính minh bạch trước [TIME] thôi chú ạ.",1,police_impersonation
+"Chào anh, em là nhân viên CSKH ngân hàng. Tài khoản của anh phát sinh giao dịch lạ [MONEY], anh bấm [LINK] xác nhận hủy lệnh gấp trong [TIME] phút nhé.",1,bank_impersonation
+"chi oi he thong ben ngan hang bao the tin dung cua chi sap bi tru phi thuong nien [MONEY], chi doc ma otp vua gui ve may de em huy phi mien phi giup chi a",1,bank_impersonation
+"Tài khoản ngân hàng của quý khách sẽ bị khóa sau [TIME] giờ nữa do chưa cập nhật sinh trắc học, vui lòng truy cập [LINK] đăng nhập để mở lại.",1,bank_impersonation
+"Alo bác ơi cháu bên bộ phận kỹ thuật ngân hàng nè, bác chưa xác thực khuôn mặt nên mai k chuyển tiền được đâu, bác kết bạn zalo cháu gửi app hỗ trợ làm tại nhà cho tiện.",1,bank_impersonation
+"Chuc mung quy khach du dieu kien nang han muc the tin dung len [MONEY] mien phi 100%, ib ngay so the va 3 so mat sau cvv de nhan vien kich hoat trong hom nay.",1,bank_impersonation
+"Em ơi app ngân hàng báo tài khoản em có dấu hiệu đăng nhập trái phép ở nước ngoài, em đọc nhanh mã [NUMBER] số trong tin nhắn để chị khóa giao dịch kẻo mất hết tiền.",1,bank_impersonation
+"Thong bao khan: Tai khoan [BANK_ACC] cua ban tam bi dong bang do sai lech thong tin cccd. Vao ngay [LINK] nhap ten dang nhap va mat khau de xac minh danh tinh.",1,bank_impersonation
+"Chị là tư vấn viên thẻ tín dụng, thấy chị dùng thẻ tốt nên ngân hàng tặng gói hoàn tiền [MONEY]. Chị chụp ảnh 2 mặt thẻ gửi zalo em làm hồ sơ nhận thưởng nha.",1,bank_impersonation
+"Anh oi ben ngan hang vua ghi nhan lenh mua hang [MONEY] tu the cua anh, neu khong phai anh giao dich thi nhan lai ma otp gui ve sdt [PHONE] de ben em hoan tien lien a.",1,bank_impersonation
+"Bác cài phần mềm chia sẻ màn hình tại [LINK] giúp cháu rồi mở app ngân hàng lên để cháu cập nhật sinh trắc học từ xa cho bác đỡ phải ra quầy chờ lâu ạ.",1,bank_impersonation
+"Ngan hang thong bao phi duy tri dich vu sms banking tang len [MONEY]/thang tu [DATE]. De huy dich vu va giu nguyen muc cu vui long dang nhap tai [LINK].",1,bank_impersonation
+"Chào bạn, mình bên phòng hỗ trợ thẻ ngân hàng. Bạn có nhu cầu rút tiền mặt thẻ tín dụng phí thấp hay nâng hạn mức [MONEY] không, gửi ảnh cccd với mã otp qua đây mình làm luôn.",1,bank_impersonation
+"Cảnh báo bảo mật! Tài khoản của bạn sắp bị trừ [MONEY] phí bảo hiểm thẻ tự động. Nhấn [LINK] và nhập mã PIN để xác nhận hủy gói ngay lập tức.",1,bank_impersonation
+"Em bên ngân hàng gọi hỗ trợ hủy thẻ tín dụng cũ cho chị đây ạ, chị kiểm tra tin nhắn có mã xác thực [NUMBER] số gửi về thì đọc nhanh giúp em kẻo hết hiệu lực nha.",1,bank_impersonation
+"ban oi tk ngan hang cua ban bi loi dong bo du lieu dan cu roi, vao link [LINK] cap nhat lai mat khau va ma pin truoc [TIME] keo bi khoa chieu chuyen tien do",1,bank_impersonation
+"Chú ơi cháu bên ngân hàng gọi lại báo tài khoản tiết kiệm của chú đang bị lỗi hệ thống, chú đọc tên đăng nhập với mật khẩu internet banking để cháu kiểm tra giữ lãi suất nhé.",1,bank_impersonation
+"He thong ngan hang phat hien giao dich bat thuong [MONEY] luc [TIME]. Neu k phai quy khach thuc hien vui long lien he zalo sdt [PHONE] cung cap ma otp de chan lenh.",1,bank_impersonation
+"Chị ơi hồ sơ mở thẻ tín dụng hạn mức [MONEY] của chị được duyệt rồi, chị nạp trước [MONEY] phí kích hoạt vào stk [BANK_ACC] rồi bấm [LINK] xác nhận nha.",1,bank_impersonation
+"Tài khoản của anh bị lỗi sinh trắc học mức độ cao nên bị khóa tạm thời rồi ạ, anh tải file cập nhật ngân hàng ở [LINK] về cài trên điện thoại là mở được ngay.",1,bank_impersonation
+"Alo chi oi em ben bo phan hoan phi thuong nien ngan hang, chi bam vao [LINK] dien so the va ngay het han de he thong hoan [MONEY] ve tk nhe.",1,bank_impersonation
+"Quý khách có điểm thưởng thẻ tín dụng sắp hết hạn quy đổi được [MONEY] tiền mặt. Bấm vào đường link [LINK] đăng nhập e-banking để nhận tiền trước [DATE].",1,bank_impersonation
+"Anh ơi bên em đang làm thủ tục đóng thẻ miễn phí cho anh, hệ thống vừa gửi mã hủy thẻ [NUMBER] chữ số về máy anh đó, anh nhắn qua zalo này giúp em hoàn tất nhé.",1,bank_impersonation
+"ban oi ngan hang bao tk ban bi dinh no xau nham, ban vao [LINK] dang nhap tai khoan de gui yeu cau xoa lich su no xau ngay trong hom nay di",1,bank_impersonation
+"Bác đừng lo, cháu là nhân viên ngân hàng chi nhánh gần nhà bác đây. Bác cứ cấp quyền điều khiển màn hình để cháu cập nhật CCCD gắn chip vào app ngân hàng giùm bác.",1,bank_impersonation
+"Kính gửi khách hàng, số tài khoản [BANK_ACC] sẽ bị tạm ngưng giao dịch vào [TIME] hôm nay. Truy cập [LINK] nhập OTP để duy trì tài khoản hoạt động bình thường.",1,bank_impersonation
+"Chào chị, em hỗ trợ chuyển đổi thẻ từ sang thẻ chip miễn phí tận nhà. Chị gửi số thẻ, mã CVV và mã xác nhận qua đây để em kích hoạt thẻ mới giúp chị ạ.",1,bank_impersonation
+"alo anh, tai khoan cua anh vua co lenh chuyen [MONEY] ra nuoc ngoai. Anh nhan nhanh ma otp gui ve may vao day de nhan vien giu lai tien cho anh nha, gap lam!",1,bank_impersonation
+"Thông báo từ ngân hàng: Gói vay ưu đãi lãi suất thấp [MONEY] đã sẵn sàng giải ngân. Vào [LINK] đăng nhập tài khoản ngân hàng hiện có để nhận tiền ngay.",1,bank_impersonation
+"Em ơi tài khoản của em bị đóng băng do nghi ngờ giao dịch bất thường, em phải chuyển [MONEY] vào tài khoản xác minh [BANK_ACC] rồi ngân hàng mở khóa trả lại ngay.",1,bank_impersonation
+"Chi oi em nhan vien ngan hang ne, chi kich vao [LINK] tai ban update app ngan hang moi nhat di, chu ban cu sap ngung hoat dong bi mat tien do chi.",1,bank_impersonation
+"Bác ơi cháu là cô giáo ở trường đây! Bé nhà bác vừa bị ngã chấn thương sọ não đang cấp cứu ở bệnh viện, bác chuyển gấp [MONEY] vào stk [BANK_ACC] đóng tạm ứng mổ ngay bác ơi!",1,relative_emergency
+"alo bo me oi con day, con vua bi tai nan giao thong vo mat dien thoai phai muon may nguoi ta nhan, gio dang o phong cap cuu can [MONEY] tien mo gap bo me ck ngay vao stk [BANK_ACC] di",1,relative_emergency
+"Chị ơi tình hình cháu nguy kịch lắm rồi, bác sĩ trực bảo phải nộp tạm ứng viện phí [MONEY] ngay bây giờ mới đẩy vào phòng mổ được, chị ck trước vào stk [BANK_ACC] rồi vào sau nhé!",1,relative_emergency
+"Tôi là bác sĩ trực cấp cứu, con trai ông bà vừa nhập viện vì tai nạn nặng. Điện thoại cháu nát hết rồi không gọi được đâu, gia đình chuyển gấp [MONEY] vào tk [BANK_ACC] để mua máu và thuốc mổ!",1,relative_emergency
+"Mẹ ơi cứu con với 😭 con lỡ đụng xe làm người ta gãy chân đang phải đền tiền gấp không họ báo công an bắt con, mẹ chuyển ngay [MONEY] vào stk [BANK_ACC] của anh chủ xe đi mẹ ơi đừng gọi số cũ máy con tắt nguồn rồi",1,relative_emergency
+"Bac oi co giao bao tin gap, chau nha bac dang di hoc thi ngat xiu tim mach nang phai cap cuu gap, bac ck luon [MONEY] vao stk [BANK_ACC] cua co y te truong de lam thu tuc nhap vien a",1,relative_emergency
+"Anh ơi em là bạn học cùng lớp với em trai anh, nó mới bị xe máy tông nặng lắm đang hôn mê trong phòng cấp cứu. Bệnh viện đòi đóng ngay [MONEY], anh chuyển tạm sang stk [BANK_ACC] em đóng giúp cho kịp mổ!",1,relative_emergency
+"Cô ơi chậm vài phút là không kịp ký giấy mổ đâu cô ạ, cháu nhà cô mất nhiều máu quá. Cô cứ chuyển [MONEY] vào số tài khoản kế toán trực [BANK_ACC] đi rồi lát cô vào viện lấy hóa đơn sau.",1,relative_emergency
+"bo oi con dung so la nhan ne, may con bi roi hong man hinh k nghe goi dc. Con bi tai nan o nga tu dang can [MONEY] tra vien phi voi den xe cho nguoi ta, bo ck gap vao [BANK_ACC] giup con voi",1,relative_emergency
+"Chào gia đình, tôi là công an giao thông đang xử lý vụ tai nạn của cháu nhà mình. Cháu bị thương nặng đã đưa đi cấp cứu, gia đình chuyển gấp [MONEY] viện phí vào stk [BANK_ACC] của bác sĩ trực nhé.",1,relative_emergency
+"Mẹ ơi đừng hỏi nhiều nữa con đang đau lắm 😭 bác sĩ bảo phải mổ ngay trong [TIME] phút tới mới giữ được chân, mẹ gửi gấp [MONEY] vào tk [BANK_ACC] của chị y tá này đi mẹ!",1,relative_emergency
+"chi oi e la dong nghiep cua chong chi, anh ay vua bi nga gian giao o cong trinh cap cuu roi. Dien thoai anh ay bi khoa e k mo dc, chi chuyen gap [MONEY] vao [BANK_ACC] de e dong tam ung mo cho anh ay a",1,relative_emergency
+"Bà ơi con gái bà bị tai nạn giao thông nặng đang nằm phòng hồi sức, tình trạng nguy kịch lắm rồi. Bà chuyển ngay [MONEY] vào stk [BANK_ACC] để bệnh viện nhập thuốc đặc trị gấp nha bà!",1,relative_emergency
+"Alo anh phai bo chau [NUMBER] lop 5 k, chau bi te cau thang dap dau chay mau nhieu lam, nha truong dua di vien roi. Anh ck gap [MONEY] vao tk [BANK_ACC] co chu nhiem dang truc o vien dong tien chup chieu ngay di!",1,relative_emergency
+"Ông bà ơi cháu dùng máy anh xe ôm nhắn tin nè, cháu bị ngã xe gãy tay đang ở bệnh viện, điện thoại cháu rơi mất rồi đừng gọi nữa. Ông bà chuyển ngay [MONEY] vào stk [BANK_ACC] cứu cháu với!",1,relative_emergency
+"Tôi là bác sĩ khoa ngoại, người nhà anh đang nằm trên bàn mổ nhưng phát sinh biến chứng cần nộp thêm [MONEY] tiền vật tư y tế ngay. Anh chuyển khoản luôn vào [BANK_ACC] đi kẻo không kịp!",1,relative_emergency
+"Bác ơi cháu bé nhà bác ăn bị hóc dị vật đang cấp cứu ở viện nhi, cô giáo đang đứng ngoài phòng mổ mà không đủ tiền đóng tạm ứng [MONEY], bác chuyển gấp vào stk [BANK_ACC] giùm cô với ạ!",1,relative_emergency
+"Me oi con dang o phong cap cuu, bi thang kia quet xe chay mat roi, bs doi nop [MONEY] moi khau voi chup ct dc. Me ck lien vao tk [BANK_ACC] cua chi dieu duong di con dau chiu k noi nua",1,relative_emergency
+"Chào chị, tôi bên bệnh viện gọi báo chồng chị vừa bị đột quỵ ngoài đường được người dân đưa vào cấp cứu. Cần đóng ngay [MONEY] tiền thuốc tiêu sợi huyết vào stk [BANK_ACC], chị chuyển gấp nhé.",1,relative_emergency
+"Anh ơi nguy cấp lắm rồi, bố anh ở quê vừa bị ngã ngoài vườn đang đưa lên tuyến tỉnh mổ gấp. Em là hàng xóm đi cùng mà mang thiếu tiền, anh chuyển liền [MONEY] sang [BANK_ACC] em đóng viện phí trước cho bác!",1,relative_emergency
+"Co oi con gai co bi tai nan lien hoan dang hon me sau, benh vien yeu cau gia dinh ck truoc [MONEY] vao stk [BANK_ACC] de tien hanh phau thuat khan cap ngay luc [TIME] nay a.",1,relative_emergency
+"Bố ơi con lỡ gây tai nạn nghiêm trọng lắm, gia đình nạn nhân đòi bồi thường [MONEY] ngay tại viện không thì họ kiện con đi tù. Bố đừng gọi máy con bị tịch thu rồi, bố ck gấp vào stk [BANK_ACC] cứu con đi bố!",1,relative_emergency
+"Chị ơi em là điều dưỡng phòng cấp cứu, con chị vừa được đưa vào trong tình trạng xuất huyết não. Gia đình ở xa thì chuyển gấp [MONEY] vào tk [BANK_ACC] của bác sĩ trực để chuẩn bị phòng mổ ngay lập tức.",1,relative_emergency
+"bac oi tinh hinh nguy kich lam roi, con bac vua bi dien giat o cho lam dang cap cuu. Bac chuyen ngay [MONEY] tam ung vien phi vao [BANK_ACC] de benh vien hoi suc tich cuc keo k kip dau bac oi!",1,relative_emergency
+"Mẹ ơi điện thoại con hư loa hư mic không nghe gọi được đâu, con bị đau ruột thừa vỡ đang chờ mổ cấp cứu. Mẹ chuyển nhanh [MONEY] vào tài khoản [BANK_ACC] của anh bác sĩ này giúp con nhé!",1,relative_emergency
+"Chú ơi cháu là bạn cùng phòng trọ với em trai chú, nó bị sốt xuất huyết nặng tụt tiểu cầu phải nhập viện gấp mà không có tiền đóng [MONEY]. Chú ck sang stk [BANK_ACC] cháu đóng cho nó kịp truyền máu ạ.",1,relative_emergency
+"Alo co oi, chau nha co di hoc them ve bi xe tai quet trung dang nam phong cap cuu, mat mau nhieu lam. Co ck lien [MONEY] vao stk [BANK_ACC] nay cho thay giao dong tien mo truoc di a!",1,relative_emergency
+"Chị ơi ca mổ của bé nhà chị phát sinh thêm [MONEY] tiền thuốc gây mê đặc biệt, bác sĩ đang chờ đóng đủ mới tiếp tục khâu được. Chị chuyển thêm ngay vào stk [BANK_ACC] này giúp bệnh viện nhé!",1,relative_emergency
+"Bố mẹ ơi con đang ở đồn công an vì lỡ đâm xe làm người ta bị thương nặng, họ bắt đền [MONEY] ngay trong [TIME] phút mới rút đơn. Con mượn đt người lạ nhắn, bố mẹ ck gấp vào [BANK_ACC] đi!",1,relative_emergency
+"Chào bác, tôi là trưởng khoa cấp cứu. Con bác vừa nhập viện vì tai nạn giao thông, cần mổ não gấp trong [TIME] phút nữa. Đề nghị gia đình chuyển ngay [MONEY] vào stk [BANK_ACC] để bệnh viện tiến hành phẫu thuật.",1,relative_emergency
+"Ê mày có onl k, trong tk có sẵn [MONEY] không chuyển giúp tao qua stk đối tác này [BANK_ACC] phát, app ngân hàng tao đang bảo trì chiều tao ck trả liền",1,hacked_friend_borrow
+"Chị ơi chị có đang rảnh không, cho em mượn tạm [MONEY] thanh toán đơn hàng gấp với ạ. Tk em hết hạn mức rồi, chị ck vào stk [BANK_ACC] (tên đối tác bên em) giúp em lát [TIME] em gửi lại ngay nhé 🙏",1,hacked_friend_borrow
+"alo ban oi, may minh bi loi khong nhan duoc ma xac nhan, ban doc giup minh day [NUMBER] so vua gui ve sdt ban de minh lay lai tai khoan nhe",1,hacked_friend_borrow
+"Anh ơi em đang bận họp k nghe máy được, anh chuyển hộ em [MONEY] vào số tài khoản [BANK_ACC] này gấp với, đối tác đang chờ. Xong họp em gọi lại gửi trả anh liền nha.",1,hacked_friend_borrow
+"m oi dang co viec gap qua, chuyen khoan ho t [MONEY] sang stk [BANK_ACC] nha, ngan hang cua t bi loi roi k ck dc, toi nay t tra du",1,hacked_friend_borrow
+"Bác ơi cháu đang ở chỗ làm mạng yếu lắm k nghe gọi được đâu, bác chuyển tạm cho cháu [MONEY] vào stk [BANK_ACC] của bạn cháu để cháu đóng tiền hàng, tối về cháu gửi lại bác nhé.",1,hacked_friend_borrow
+"Ê cậu ơi tớ lỡ bấm nhầm số đt cậu làm số dự phòng, nó vừa gửi cái mã [NUMBER] số về máy cậu đó, cậu chụp gửi qua đây giúp tớ xác nhận tài khoản với nha 😅",1,hacked_friend_borrow
+"Chị ơi cứu em phát, em cần đóng tiền cọc phòng gấp mà ví ngân hàng đang lỗi sinh trắc học. Chị ck giúp em [MONEY] vào stk chủ nhà [BANK_ACC] đi, mai em gửi lại chị ạ!",1,hacked_friend_borrow
+"Alo e oi a dang o nuoc ngoai k goi dt dc, e ck giup a [MONEY] vao tk [BANK_ACC] nay cho doi tac nhe, sang mai a ve vn a tra e ngay.",1,hacked_friend_borrow
+"Bạn ơi có dùng banking không chuyển giúp mình [MONEY] sang tk [BANK_ACC] này với, mình đang ở ngoài đường mang mỗi tiền mặt, lát về mình đưa tiền mặt hoặc ck trả luôn.",1,hacked_friend_borrow
+"Mày ơi tao đang bị kẹt ở bệnh viện đóng tiền thuốc thiếu [MONEY], mày chuyển nhanh vào stk [BANK_ACC] của anh bạn đi cùng tao đi, đừng gọi nha trong này k nghe máy đc đâu.",1,hacked_friend_borrow
+"chi oi e nho ti, chi co tien trong tai khoan k cho e vay tam [MONEY] ti, chi gui qua stk [BANK_ACC] nay gium e (tk e dang bi loi), chieu nay [TIME] e ck lai chi lien nha",1,hacked_friend_borrow
+"Bà ơi cháu đang thi cuộc thi ảnh online, hệ thống gửi mã bình chọn về máy bà đó, bà nhắn lại dãy số đó vào đây giúp cháu để cháu tăng phiếu với ạ ❤️",1,hacked_friend_borrow
+"Anh ơi mạng chỗ em chập chờn lắm gọi video k rõ đâu, anh cứ ck trước giúp em [MONEY] vào stk [BANK_ACC] đi em đang cần thanh toán hàng gấp kẻo mất cọc.",1,hacked_friend_borrow
+"E oi trong tk co du [MONEY] k, chuyen giup c qua stk [BANK_ACC] nay voi, c dang ket tien ngoai cong ty, lat [TIME] c ra cay atm nop tien ck tra e ngay.",1,hacked_friend_borrow
+"Ê mày, nick zalo tao sắp bị khóa nó bắt nhờ 1 người bạn xác minh, mày đọc giúp tao mã OTP vừa gửi về tin nhắn máy mày đi nhanh lên kẻo hết [TIME] giây!",1,hacked_friend_borrow
+"Cô ơi cháu đang bận tiếp khách không nghe điện thoại được, cô chuyển hộ cháu [MONEY] sang tài khoản [BANK_ACC] của bên giao hàng giúp cháu nhé, tối cháu qua nhà gửi lại cô.",1,hacked_friend_borrow
+"ban oi minh can mua gap ma the nap giup khach, ban ck tam [MONEY] vao stk [BANK_ACC] nay ho minh voi, bank minh bao tri tu sang gio k vao dc huhu",1,hacked_friend_borrow
+"Mẹ ơi máy con đang hỏng mic k gọi thoại được, con cần đóng tiền học thêm [MONEY] gấp cho thầy, mẹ chuyển vào stk [BANK_ACC] này giúp con nhé lát về con nói chuyện sau.",1,hacked_friend_borrow
+"Anh ơi cho em mượn [MONEY] trong hôm nay được không, tk em đang bị ngân hàng khóa xác thực nên anh chuyển sang tk người nhà em [BANK_ACC] giúp em nha, tối em hoàn đủ.",1,hacked_friend_borrow
+"may oi cuu tao, tao dang di cong tac bi khoa the ngan hang roi, may ck giup [MONEY] vao stk [BANK_ACC] cua thang ban di cung di, mai tao ve tao tra them tien cafe",1,hacked_friend_borrow
+"Chị ơi em gửi nhầm thông tin nhận mã xác thực ngân hàng sang số chị, chị xem tin nhắn có dãy [NUMBER] số gửi qua zalo này cho em với nhé, em đang cần gấp lắm ạ!",1,hacked_friend_borrow
+"Bạn ơi trong tài khoản có sẵn [MONEY] k chuyển khoản hộ mình với, bên mình đang nhập lô hàng gấp mà hạn mức hôm nay full mất rồi. Stk bên kho [BANK_ACC] nha, cảm ơn bạn nhiều!",1,hacked_friend_borrow
+"alo bac oi chau dang o benh vien cham nguoi nha k nghe dt dc, bac ck tam [MONEY] vao stk [BANK_ACC] gium chau de dong vien phi, mai chau goi lai gui tra bac lien a",1,hacked_friend_borrow
+"Ê cậu, tớ đang bận họp sếp ngồi ngay cạnh k nghe đt được đâu. Cậu chuyển hộ tớ [MONEY] vào stk [BANK_ACC] này cho anh giao hàng nhé, xong họp tớ bắn lại liền.",1,hacked_friend_borrow
+"Em ơi anh mới đổi sang số tài khoản khác [BANK_ACC] đứng tên vợ anh vì tk cũ lỗi, em chuyển tạm cho anh vay [MONEY] đóng tiền xe nhé, cuối tuần anh trả.",1,hacked_friend_borrow
+"chi oi fb em bi loi bao mat nen nho sdt chi nhan ho ma xac nhan, chi thay tin nhan gui ve thi copy gui qua day giup em lien nha chi oi",1,hacked_friend_borrow
+"Mày ơi tao vừa chốt đơn hàng hộ khách mà thiếu [MONEY], mày chuyển gấp sang stk nhà cung cấp [BANK_ACC] giúp tao phát, [TIME] nữa khách ck tao trả mày ngay lập tức.",1,hacked_friend_borrow
+"Chú ơi cháu đang đi đường mạng lag lắm gọi video nó giật thế thôi chứ đúng cháu đây mà, chú chuyển nhanh [MONEY] vào stk [BANK_ACC] giúp cháu nhé cháu đang vội lắm!",1,hacked_friend_borrow
+"Bạn ơi giúp mình xíu, app ngân hàng của mình tự dưng không gửi OTP nên k ck được. Bạn chuyển giúp mình [MONEY] vào tài khoản [BANK_ACC] này đi, tối nay mình gửi lại luôn.",1,hacked_friend_borrow
+"e oi cho a muon tam [MONEY] di, a dang can chuyen cho sep gap ma tai khoan a bi treo, e ck vao stk [BANK_ACC] nay nha, dung goi a dang trong phong hop",1,hacked_friend_borrow
+"Mình đang ở nước ngoài nên zalo k gọi được rõ, bạn chuyển khoản hộ mình [MONEY] vào tk [BANK_ACC] của đối tác tại VN giúp mình nhé, mai mình nhờ người nhà gửi lại bạn liền.",1,hacked_friend_borrow
+"Ê mày có đó k, tao mới lấy nick phụ mà nó bắt xác minh qua bạn bè, mày bấm vào link [LINK] rồi gửi cái mã hiện ra cho tao với nha, nhanh hộ tao cái!",1,hacked_friend_borrow
+"Chị ơi em cần thanh toán gấp [MONEY] cho bên xưởng mà ngân hàng em bảo trì rồi. Chị ck sang stk [BANK_ACC] khác tên em nha vì đó là tk kế toán xưởng, chiều em gửi trả chị đủ ạ.",1,hacked_friend_borrow
+"alo em oi anh nho xiu, em co san [MONEY] trong bank k chuyen ho anh vao stk [BANK_ACC] voi, anh dang hop quan trong k ra nghe may dc, xong viec anh ck tra em ngay",1,hacked_friend_borrow
+"Bác ơi cháu đang kẹt tiền đóng học phí trước [TIME] hôm nay mà thẻ cháu bị nuốt ngoài cây ATM rồi, bác chuyển giúp cháu [MONEY] vào stk [BANK_ACC] của bạn cùng lớp cháu nha.",1,hacked_friend_borrow
+"Mày ơi cho tao vay nóng [MONEY] chuyển sang stk [BANK_ACC] đi, tao đang xử lý việc gấp k tiện nói điện thoại đâu, lát [TIME] xong việc tao gọi kể rồi trả mày luôn.",1,hacked_friend_borrow
+"Chị ơi em vừa chuyển [MONEY] rồi nhưng vẫn thiếu [MONEY] nữa bên đối tác mới chịu xuất hàng, chị chuyển thêm giúp em vào stk [BANK_ACC] lúc nãy nhé lát em trả gộp một thể ạ 🙏",1,hacked_friend_borrow
+"ban oi minh dang ban qua k nghe may dc, ban doc giup minh ma xac thuc vua gui ve sdt ban nhe, tai minh dang nhap lai tai khoan shopee ma quen mat so cu",1,hacked_friend_borrow
+"Anh ơi trong tài khoản còn [MONEY] không cho em mượn tạm mấy tiếng thôi, anh chuyển vào tài khoản [BANK_ACC] đứng tên anh đồng nghiệp em nhé vì thẻ em hết hạn mức rồi ạ.",1,hacked_friend_borrow
+"Muốn chứng minh vô tội trong vụ án rửa tiền này em phải lập tức rời khỏi ký túc xá, ra thuê phòng nhà nghỉ ở một mình và tắt hết liên lạc với bố mẹ để phục vụ điều tra kín.",1,online_kidnapping
+"Con ông bà đang nằm trong tay chúng tôi, muốn con an toàn về nhà thì chuyển ngay [MONEY] tiền chuộc vào stk [BANK_ACC] trong vòng [TIME] phút. Báo công an là không xong đâu!",1,online_kidnapping
+"bo me cuu con voi 😭 ho giu con trong phong roi, ho doi [MONEY] moi tha con ra, bo me chuyen tien ngay vao stk [BANK_ACC] cho ho di dung bao cong an k ho danh con chet mat",1,online_kidnapping
+"Em làm theo đúng hướng dẫn của cán bộ: tự trói tay lại rồi quay đoạn video khóc lóc cầu cứu gửi sang đây để cơ quan lập hồ sơ bảo vệ nhân chứng, tuyệt đối không được kể với ai.",1,online_kidnapping
+"Chào gia đình, chúng tôi vừa gửi video con gái anh chị đang bị khống chế rồi đấy. Im lặng mà chuyển gấp [MONEY] vào tk [BANK_ACC] trước [TIME], gọi 113 hay báo ai là mất con!",1,online_kidnapping
+"em oi day la vu an mat cua bo cong an, em phai ra thue khach san yen tinh mot minh, bat goi video zalo 24/24 de can bo giam sat va tuyet doi k duoc nghe may gia dinh nhe",1,online_kidnapping
+"Ông bà không tin cứ gọi thử vào số con trai ông bà xem có liên lạc được không! Nó đang ở chỗ chúng tôi, muốn nó nguyên vẹn thì ck ngay [MONEY] vào [BANK_ACC] liền đi!",1,online_kidnapping
+"Mẹ ơi con sợ quá, họ bắt con rồi mẹ đừng gọi cho ai hết, cứ chuyển đủ [MONEY] vào số tài khoản [BANK_ACC] này họ mới cho con về nhà mẹ ơi nhanh lên con van mẹ 😭",1,online_kidnapping
+"Em đưa mật khẩu facebook và zalo đây để tổ chuyên án bảo vệ tài khoản cho em khỏi nhóm tội phạm, xong em tắt nguồn sim chính rồi vào khách sạn chốt cửa lại chờ lệnh.",1,online_kidnapping
+"Alo phai bo me chau sinh vien nam [NUMBER] k? Chung toi dang giu con ong ba, chuan bi ngay [MONEY] tien chuoc ck vao stk [BANK_ACC]. Neu bao cong an dung trach chung toi manh tay!",1,online_kidnapping
+"Em nói với bố mẹ là em cần [MONEY] để chứng minh tài chính đi du học gấp, bố mẹ mà hỏi nhiều thì bảo đang bận phỏng vấn, nhớ giữ bí mật tuyệt đối vụ điều tra này nhé.",1,online_kidnapping
+"Video con anh đang quỳ xin tha tôi vừa gửi qua zalo rồi đó, anh đừng có kéo dài thời gian! Chuyển ngay [MONEY] tiền chuộc vào [BANK_ACC] trong [TIME] phút tới nếu còn muốn thấy mặt con.",1,online_kidnapping
+"chao em, can bo yeu cau em k duoc ve nha hom nay, tu di thue nha nghi cach xa truong roi goi video lien tuc qua zalo nay de chung minh em k thong dong voi nhom toi pham ma tuy",1,online_kidnapping
+"Bố ơi cứu con với, con bị người ta bắt cóc nhốt trong phòng kín rồi, họ bảo nếu bố báo công an hay nói với ai là họ bán con sang biên giới. Bố ck gấp [MONEY] vào [BANK_ACC] đi bố!",1,online_kidnapping
+"Tiền chuộc tăng lên [MONEY] rồi nhé vì gia đình có dấu hiệu chần chừ! Chuyển khoản ngay vào stk [BANK_ACC] không nói nhiều, tắt hết cuộc gọi khác đi!",1,online_kidnapping
+"Em muốn thoát lệnh bắt tạm giam thì phải tự cách ly ngay lập tức, thuê phòng khách sạn ở một mình, tuyệt đối không nhắn tin hay nghe điện thoại của bố mẹ bạn bè gì hết.",1,online_kidnapping
+"alo chi oi chung toi dang bat giu con gai chi, chi mo video xem di roi ck gap [MONEY] vao stk [BANK_ACC], cam tuyet doi k duoc bao cong an hay hoi nha truong!",1,online_kidnapping
+"Bây giờ em gọi cho bố mẹ bảo đang nợ tiền xã hội đen cần chuyển gấp [MONEY] vào stk [BANK_ACC], đây là nghiệp vụ câu nhử tội phạm của công an, em phải diễn thật giống vào!",1,online_kidnapping
+"Mẹ ơi họ đang dí dao vào cổ con đây mẹ đừng chần chừ nữa, mẹ bán vàng hay vay ai chuyển ngay [MONEY] vào tk [BANK_ACC] đi mẹ ơi đừng báo công an nha con xin mẹ 😭",1,online_kidnapping
+"Cơ quan điều tra yêu cầu em giao toàn bộ tài khoản mạng xã hội và ở yên trong nhà nghỉ chờ xác minh trong sạch, nếu em tiết lộ với gia đình sẽ bị khởi tố thêm tội cản trở điều tra.",1,online_kidnapping
+"Ông bà có [TIME] phút để chuyển [MONEY] tiền chuộc con vào stk [BANK_ACC]. Nhắc lại một lần nữa: tuyệt đối cấm báo công an, chúng tôi có người theo dõi trước cửa nhà ông bà đấy!",1,online_kidnapping
+"em phai quay lai clip dang khoc cau cuu dung theo kich ban chu gui de lap ho so giam nhe toi, xong gui ngay vao nhom zalo kin nay va k duoc de ai biet em dang o khach san nao",1,online_kidnapping
+"Chị vừa nhận được tin nhắn từ chính zalo con chị rồi đấy, nó đang trong tay chúng tôi. Chuyển ngay [MONEY] vào stk [BANK_ACC] để chuộc con về trong đêm nay, đừng dại mà gọi công an!",1,online_kidnapping
+"Bố mẹ ơi con không sao nhưng họ không cho con về nếu chưa nhận đủ [MONEY], bố mẹ chuyển gấp sang stk [BANK_ACC] đi, nhớ giữ kín đừng kể với cô chú hay báo công an nha bố mẹ!",1,online_kidnapping
+"Em đừng sợ, chỉ cần em nghe lời cán bộ: rời khỏi phòng trọ ngay, ra thuê phòng nhà nghỉ khóa cửa lại, bật camera giám sát liên tục và tìm cách lấy [MONEY] của gia đình để chứng minh tài sản sạch.",1,online_kidnapping
+"con ong ba dang bi giu o gan bien gioi roi, muon chuoc ve an toan thi ck ngay [MONEY] vao stk [BANK_ACC] truoc [TIME], bao cong an la mat tich luon dung co hoi han!",1,online_kidnapping
+"Em phải chặn số bố mẹ và bạn cùng phòng ngay bây giờ vì điện thoại họ đang bị bọn rửa tiền nghe lén, em ở yên trong khách sạn giữ cuộc gọi video với cán bộ đến khi điều tra xong.",1,online_kidnapping
+"Anh chị vừa thấy ảnh con bị trói rồi chứ? Muốn chuộc người thì chuyển nhanh [MONEY] vào stk [BANK_ACC], còn thiếu [MONEY] nữa chuyển nốt trong [TIME] phút không thì đừng trách!",1,online_kidnapping
+"Me oi con bi bat coc that roi me oi, ho quay video con gui me do, me chuyen lien [MONEY] vao [BANK_ACC] chuoc con ve di dung bao cong an k ho hai con mat 😭",1,online_kidnapping
+"Đây là lệnh điều tra mật, em phải tự viết giấy vay tiền rồi chụp ảnh theo hướng dẫn để chứng minh em vô tội, tuyệt đối không ra khỏi phòng khách sạn và không liên lạc về nhà.",1,online_kidnapping
+"Cảnh cáo gia đình lần cuối: con trai anh chị đang ở trong tay chúng tôi. Chuyển gấp [MONEY] tiền chuộc qua tk [BANK_ACC] ngay bây giờ, mọi hành động báo công an sẽ khiến con anh chị gặp nguy hiểm!",1,online_kidnapping
+"em sinh vien ma de dinh an ma tuy la tan nat tuong lai do, gio em tat sim chinh di, thue phong khach san mot minh roi nhan bo me chuyen [MONEY] de chung minh tai chinh theo huong dan cua toi",1,online_kidnapping
+"Alo chị, con gái chị đang khóc đòi mẹ đây này, chị muốn đón nó về thì ck luôn [MONEY] vào stk [BANK_ACC]. Nhớ giữ bí mật tuyệt đối, chị mà báo công an là không thấy mặt con nữa đâu!",1,online_kidnapping
+"Bố ơi con đang bị giữ ở khách sạn không ra được, họ lấy hết điện thoại rồi chỉ cho con nhắn zalo này. Bố chuyển ngay [MONEY] tiền chuộc vào [BANK_ACC] đi bố, đừng báo ai cả!",1,online_kidnapping
+"Em cởi áo khoác ra ngồi sát góc tường quay clip cầu cứu dài [TIME] giây gửi cho cán bộ làm hồ sơ mật, nhớ là không được cho bất kỳ ai trong gia đình biết em đang thuê phòng ở đây.",1,online_kidnapping
+"Gia đình đã chuyển [MONEY] nhưng vẫn chưa đủ tiền chuộc theo thỏa thuận! Chuyển nốt [MONEY] vào stk [BANK_ACC] trong [TIME] phút nữa thì chúng tôi thả con anh chị về tận nhà.",1,online_kidnapping
+"ban phai tu cach ly o nha nghi mot minh va giao pass zalo cho co quan dieu tra kiem tra tin nhan, tuyet doi k goi cho bo me keo lo bi mat chuyen an la bi bat giam ngay lap tuc",1,online_kidnapping
+"Ông bà đừng cố gọi vào máy con nữa, máy nó chúng tôi đang cầm đây! Muốn nó bình an vô sự thì chuyển ngay [MONEY] vào stk [BANK_ACC] trong hôm nay, cấm tiết lộ với công an!",1,online_kidnapping
+"Mẹ ơi cứu con với họ trói con rồi mẹ đừng hỏi gì nữa cứ chuyển [MONEY] vào tk [BANK_ACC] đi, họ hứa nhận đủ tiền là thả con ra liền, mẹ mà gọi công an là chết con đó mẹ ơi!",1,online_kidnapping
+"Cán bộ nhắc lại lần cuối: để chứng minh vô tội em phải ở nguyên trong phòng khách sạn một mình, bật gọi video liên tục và nhắn về nhà xin [MONEY] chuyển vào tài khoản bảo lãnh [BANK_ACC].",1,online_kidnapping
+"Em ơi anh vừa bấm nhầm số tài khoản chuyển nhầm [MONEY] sang máy em đó, em chuyển trả lại giúp anh sang stk khác [BANK_ACC] nhé vì tk cũ anh đang bị khóa chiều nhận rồi!",1,wrong_transfer
+"alo chi oi e vua ck nham [MONEY] qua tk chi ak, e dang o nuoc ngoai nen gui link dich vu chuyen tien quoc te [LINK], chi bam vao dang nhap xac nhan hoan lai giup e voi nha",1,wrong_transfer
+"Thông báo từ công ty tài chính: Khoản tiền [MONEY] vừa giải ngân vào tài khoản [BANK_ACC] của anh/chị là hợp đồng vay ngắn hạn. Đề nghị thanh toán gốc và lãi [MONEY] đúng hạn [DATE]!",1,wrong_transfer
+"Bạn ơi cứu mình với, mình mới chuyển khoản nhầm [MONEY] vào tài khoản bạn để trả viện phí cho mẹ. Bạn chuyển gấp trả lại vào stk người nhà mình [BANK_ACC] ngay bây giờ giúp mình nhé 🙏",1,wrong_transfer
+"chi oi tien e chuyen nham luc [TIME] do, chi dung ra ngan hang tra soat lau lam e dang can gap, chi ck luon [MONEY] ve stk [BANK_ACC] cua vo em gium em nhe",1,wrong_transfer
+"Alo anh ơi em gửi nhầm [MONEY] vào stk anh mà hệ thống báo treo lệnh, anh bấm vào đường link hoàn tiền [LINK] nhập mã OTP để hủy giao dịch giúp em nhé!",1,wrong_transfer
+"Chào bạn, bên bộ phận thu hồi nợ gọi báo bạn đã nhận [MONEY] tiền giải ngân khoản vay ngày [DATE]. Quá hạn [TIME] ngày rồi, yêu cầu thanh toán ngay [MONEY] cả gốc lẫn lãi vào [BANK_ACC]!",1,wrong_transfer
+"Anh ơi em gõ lộn 1 số tài khoản nên bay mất [MONEY] sang bên anh rồi 😭 anh thương em chuyển trả gấp vào tk [BANK_ACC] này giúp em trong [TIME] phút kẻo sếp đuổi việc em mất!",1,wrong_transfer
+"ban oi minh chuyen nham [MONEY] tu vi nuoc ngoai ve tk ban, minh k nhan lai theo stk cu dc, ban vao [LINK] dien thong tin the de ben dich vu chuyen nguoc lai ho minh nhe",1,wrong_transfer
+"Chị nhận được [MONEY] bên em vừa chuyển chưa? Đó là khoản vay tiêu dùng chị đã đăng ký tự động, nay đến kỳ tất toán [MONEY] gồm lãi suất, chị ck ngay vào [BANK_ACC] kẻo chúng tôi gọi người thân!",1,wrong_transfer
+"Bác ơi cháu bấm nhầm số tài khoản chuyển tiền học phí [MONEY] sang bác mất rồi, tk cũ cháu bị mất thẻ k rút được, bác chuyển trả qua stk [BANK_ACC] của bạn cháu giúp cháu ngay với ạ!",1,wrong_transfer
+"alo ban oi minh vua ck nham [MONEY] qua may ban, ban cho minh xin lai luon vao stk [BANK_ACC] nhe, ten chu tk khac la do minh nho ban minh chuyen ho luc nay",1,wrong_transfer
+"Em ơi anh gửi link xác nhận hoàn trả giao dịch chuyển nhầm ở [LINK] rồi đó, em bấm vô nhập tên đăng nhập ngân hàng với mã xác nhận là tiền tự động quay về tk anh liền.",1,wrong_transfer
+"Thông báo nợ quá hạn! Khách hàng đã nhận giải ngân [MONEY] vào tk ngày [DATE] nhưng chưa hoàn trả. Nộp ngay [MONEY] gốc + lãi phạt vào [BANK_ACC] trước [TIME] nếu không sẽ đăng ảnh lên mạng xã hội!",1,wrong_transfer
+"Chị ơi em là người vừa chuyển nhầm [MONEY] lúc [TIME] ạ, em đang kẹt ngoài đường cần tiền lắm, chị chuyển trả luôn vào stk [BANK_ACC] (chủ tk là anh trai em) đừng chờ ngân hàng xử lý nha chị!",1,wrong_transfer
+"ban oi giup minh gap, minh ck lon [MONEY] sang tai khoan ban roi. Minh dang dung app chuyen tien nuoc ngoai, ban truy cap [LINK] xac nhan ma otp de huy lenh gium minh voi",1,wrong_transfer
+"Alo em ơi khoản [MONEY] vừa nổ vào tài khoản em là tiền công ty tài chính giải ngân vay nóng đấy, bây giờ em muốn hủy hợp đồng thì phải chuyển trả [MONEY] kèm phí phạt vào stk [BANK_ACC]!",1,wrong_transfer
+"Cô ơi cháu chuyển nhầm [MONEY] tiền hàng sang tài khoản cô, giờ cháu đang cần trả đối tác gấp trong [TIME] phút nữa. Cô chuyển trả lại giúp cháu sang số [BANK_ACC] này nhé, cháu cảm ơn nhiều ạ!",1,wrong_transfer
+"chao anh, em chuyen nham [MONEY] vao tk anh ma app e bi loi k nhan lai dc, anh ck tra giup e qua tai khoan moi [BANK_ACC] ngay luon nha anh",1,wrong_transfer
+"Bạn nhận tiền giải ngân [MONEY] rồi mà giờ giả vờ không biết à? Lãi ngày nhảy liên tục đấy, chuyển ngay [MONEY] vào stk [BANK_ACC] trước [TIME] hôm nay không thì bên đòi nợ xuống tận nhà!",1,wrong_transfer
+"Em ơi anh ở bên nước ngoài chuyển tiền về cho gia đình nhưng bấm nhầm stk của em, em bấm vào link ngân hàng quốc tế [LINK] xác nhận hoàn tiền [MONEY] giúp anh với nhé!",1,wrong_transfer
+"Chi oi e xin loi e bam nham so tk chuyen [MONEY] sang chi, tk cu e sap dong roi nen chi ck lai giup e vao stk [BANK_ACC] cua em gai e nha, gap lam chi oi 🙏",1,wrong_transfer
+"Alo bác ơi lúc [TIME] cháu lỡ gửi nhầm [MONEY] vào tài khoản bác, cháu có gửi link tra soát nhanh [LINK] qua zalo này, bác mở ra đăng nhập ngân hàng xác nhận là hoàn lại được luôn ạ.",1,wrong_transfer
+"Cảnh báo thu hồi nợ: Hợp đồng vay [MONEY] giải ngân qua chuyển khoản ngày [DATE] đã quá hạn. Thanh toán ngay cả gốc và lãi [MONEY] vào stk [BANK_ACC], tránh ảnh hưởng đến công ty và gia đình!",1,wrong_transfer
+"Mình vừa chuyển khoản nhầm [MONEY] sang stk bạn, mình đang cần tiền gấp trả viện phí nên không kịp ra quầy tra soát đâu, bạn chuyển trả luôn sang tk [BANK_ACC] này cho mình đi!",1,wrong_transfer
+"e oi a vua chuyen lon [MONEY] vao tk e do, e dung tieu nha, chuyen tra gap vao stk [BANK_ACC] nay cho ke toan ben anh trong [TIME] phut keo a bi phat nang",1,wrong_transfer
+"Chào chị, tôi là nhân viên hỗ trợ hoàn tiền chuyển nhầm. Người gửi đã báo lên hệ thống, chị vui lòng vào [LINK] nhập mật khẩu e-banking và OTP để hoàn trả [MONEY] đúng quy định.",1,wrong_transfer
+"Anh ơi đừng ra ngân hàng mất thời gian lắm, em mới chuyển nhầm [MONEY] thôi mà, anh chuyển nhanh sang tài khoản [BANK_ACC] đứng tên mẹ em đi em đang chờ gấp ngoài này!",1,wrong_transfer
+"thong bao khoan vay [MONEY] da duoc chuyen vao tk cua ban luc [TIME], de nghi tat toan goc va lai suat [MONEY] vao stk [BANK_ACC] trong [TIME] ngay keo bi truy thu no xau",1,wrong_transfer
+"Bạn ơi mình lỡ chuyển nhầm [MONEY] tiền cọc hàng cho bạn rồi, số tài khoản gửi lúc nãy là của tiệm dịch vụ chuyển tiền nên bạn ck trả về stk cá nhân mình [BANK_ACC] nhé!",1,wrong_transfer
+"Chúc mừng sđt [PHONE] của chị đã trúng giải đặc biệt gồm xe máy và [MONEY] tiền mặt chương trình tri ân khách hàng! Chị chuyển trước [MONEY] phí hồ sơ vào stk [BANK_ACC] để xuất kho trao giải nhé 🎉",1,prize_fee
+"alo bac oi ben dien may tri an khach hang lau nam tang bac bo noi cao cap mien phi, bac chi can ck truoc [MONEY] phi van chuyen va bao hiem vao stk [BANK_ACC] la nhan vien giao tan nha a",1,prize_fee
+"Thông báo trúng thưởng! Bạn là người may mắn nhận giải nhất [MONEY] từ chương trình quay số sàn thương mại điện tử. Vào [LINK] điền thông tin và đóng trước [MONEY] thuế thu nhập để nhận thưởng trước [TIME].",1,prize_fee
+"Chị ơi hồ sơ nhận giải đặc biệt của chị sắp xong rồi nhưng hệ thống báo cần đóng thêm [MONEY] phí xác nhận tài khoản vào [BANK_ACC], xong bước này tiền thưởng [MONEY] về ngay lập tức ạ!",1,prize_fee
+"chuc mung ban trung thuong dien thoai doi moi trong chuong trinh tri an ngay [DATE], de kich hoat phieu nhan qua mien phi vui long mua ma the cao [MONEY] gui qua zalo nay nha",1,prize_fee
+"Bác ơi cháu bên chương trình truyền hình quay số trúng thưởng đây ạ, bác trúng giải [MONEY] rồi nhưng quá [TIME] chiều nay k đóng [MONEY] phí làm thủ tục vào stk [BANK_ACC] là bị hủy suất đó bác!",1,prize_fee
+"Quà tri ân hoàn toàn miễn phí trị giá [MONEY] dành riêng cho khách hàng mua sắm online! Anh/chị chỉ cần thanh toán trước [MONEY] phí xuất kho và vận chuyển qua stk [BANK_ACC] để xác nhận nhận quà 🎁",1,prize_fee
+"Em ơi chúc mừng số điện thoại của em trúng giải tri ân [MONEY] của nhà mạng! Em chuyển gấp [MONEY] thuế thu nhập cá nhân vào tài khoản kế toán [BANK_ACC] để nhận giải ngân trong hôm nay nhé.",1,prize_fee
+"thong bao: quy khach da trung thuong phieu qua tang [MONEY] va 1 xe tay ga. Lien he zalo [PHONE] dong [MONEY] phi ho so nhan giai truoc [TIME] ngay [DATE] keo het han!",1,prize_fee
+"Chào cô, công ty tổ chức bốc thăm may mắn cô trúng tủ lạnh và [MONEY] tiền mặt ạ. Cô chỉ cần mua thêm đơn hàng [MONEY] để đủ điểm nhận giải rồi công ty giao cả quà lẫn tiền tận nhà luôn!",1,prize_fee
+"Anh ơi tiền thưởng [MONEY] của anh đang chờ giải ngân rồi, anh nộp nốt khoản phí bảo hiểm vận chuyển [MONEY] vào stk [BANK_ACC] là bên em chuyển tiền về tài khoản anh ngay trong [TIME] phút!",1,prize_fee
+"Chuc mung chi nhan qua tri an khach hang VIP tu san thuong mai dien tu! Chi bam [LINK] va chuyen [MONEY] phi dong goi xac nhan dia chi de nhan qua tri gia [MONEY] nha.",1,prize_fee
+"Bác ơi phần thưởng [MONEY] của bác đã được duyệt, nhưng theo quy định phải nộp trước [MONEY] phí thuế VAT vào tài khoản [BANK_ACC] mới xuất hóa đơn trao giải được bác ạ.",1,prize_fee
+"Alo chị ơi em bên kho quà tặng tri ân đây, chị trúng bộ mỹ phẩm và [MONEY] tiền mặt nhưng chưa thấy chị đóng [MONEY] phí vận chuyển. Chị ck nhanh vào [BANK_ACC] kẻo hệ thống chuyển suất cho người khác!",1,prize_fee
+"Quý khách may mắn trúng giải đặc biệt quay số cuối năm gồm [MONEY] tiền mặt. Để làm thủ tục nhận thưởng vui lòng chuyển trước [MONEY] phí công chứng hồ sơ vào stk [BANK_ACC].",1,prize_fee
+"ban oi minh ben chuong trinh tang qua tri an khach hang mua hang online, ban trung giai [MONEY] roi nha! Chuyen truoc [MONEY] phi kich hoat giai ngan vao stk [BANK_ACC] de nhan tien lien",1,prize_fee
+"Cô ơi công ty không thu tiền quà đâu ạ, quà hoàn toàn miễn phí nhưng bên hải quan và kho yêu cầu nộp [MONEY] phí xác minh chủ sở hữu vào [BANK_ACC] trước [TIME] hôm nay mới giao được.",1,prize_fee
+"Chúc mừng tài khoản zalo của bạn đã trúng giải nhất chương trình tri ân [DATE] trị giá [MONEY] 🎉 Nhanh tay truy cập [LINK] và nộp [MONEY] lệ phí hồ sơ để nhận thưởng ngay!",1,prize_fee
+"Anh ơi hồ sơ nhận giải xe máy của anh còn thiếu [MONEY] phí đăng ký biển số trước bạ, anh chuyển nốt vào stk [BANK_ACC] này là chiều nay nhân viên mang xe kèm tiền mặt xuống tận nhà giao ạ.",1,prize_fee
+"alo chu oi chu trung giai dac biet [MONEY] tu nha mang roi a, chu ra mua the dien thoai tri gia [MONEY] chup ma gui qua day lam phi xac nhan de ben chau chuyen giai thuong ve nha chu",1,prize_fee
+"Chị ơi bên em vừa báo lỗi đối soát nên cần chị chuyển thêm [MONEY] phí xác thực tài khoản ngân hàng vào [BANK_ACC], xong hệ thống hoàn trả cả phí lẫn giải thưởng [MONEY] về cho chị luôn ạ!",1,prize_fee
+"Thông báo khẩn: Giải thưởng tri ân [MONEY] của quý khách sẽ bị hủy sau [TIME] giờ nữa nếu không hoàn tất phí hồ sơ [MONEY] qua stk [BANK_ACC]. Liên hệ ngay [PHONE] để giữ suất!",1,prize_fee
+"Em ơi chị trúng voucher du lịch và [MONEY] tiền mặt từ hãng điện máy nè, em hướng dẫn chị ck trước [MONEY] tiền cọc xuất thưởng vào [BANK_ACC] nhé không hết suất tri ân trong ngày [DATE]!",1,prize_fee
+"chao bac, phieu trung thuong gui ve nha bac trung [MONEY] la that do a, bac chuyen khoan [MONEY] thue thu nhap vao stk ca nhan [BANK_ACC] cua truong phong de hoan tat thu tuc nhan giai nhe",1,prize_fee
+"Chúc mừng bạn đã được chọn nhận quà tri ân khách hàng thân thiết trị giá [MONEY]! Chuyển ngay [MONEY] phí giao hàng hỏa tốc vào stk [BANK_ACC] để nhận quà trong ngày hôm nay nhé.",1,prize_fee
+"Chị ơi chỉ còn đúng 1 bước đóng [MONEY] phí giải ngân nữa thôi là [MONEY] tiền trúng thưởng về ví chị ngay, chị chuyển nhanh vào [BANK_ACC] trước [TIME] kẻo hệ thống khóa sổ!",1,prize_fee
+"Alo anh phai khach hang mua hang online k, ben em tri an tang anh dien thoai va [MONEY]. Anh ck truoc [MONEY] phi xuat hoa don do vao stk [BANK_ACC] de ben em chuyen phat nhanh a.",1,prize_fee
+"Quý khách đã trúng giải đặc biệt chương trình quay số may mắn [DATE]. Vui lòng không bỏ lỡ cơ hội, đóng ngay [MONEY] phí bảo lãnh nhận giải vào [BANK_ACC] hoặc bấm [LINK] xác nhận.",1,prize_fee
+"Bác ơi tổng giải thưởng của bác lên tới [MONEY], bác cố gắng chuyển nốt [MONEY] phí xác nhận thuế vào [BANK_ACC] nhé, xong bước cuối này là bên cháu mang tiền tới tận nhà trao luôn!",1,prize_fee
+"Xin chúc mừng! Số thuê bao [PHONE] trúng thưởng [MONEY] tri ân khách hàng. Đóng trước [MONEY] phí hồ sơ và vận chuyển vào stk [BANK_ACC] để nhận thưởng miễn phí ngay hôm nay.",1,prize_fee
+"Tuyển cộng tác viên làm tại nhà chỉ cần điện thoại, mỗi ngày rảnh [TIME] phút thả tim xem video kiếm [MONEY] đến [MONEY], không cần kinh nghiệm, ib zalo này nhận việc ngay! 💸",1,job_task_scam
+"chi oi e ben bo phan tuyen ctv tang tuong tac cho shop, chi chi can ung truoc [MONEY] thanh toan don hang ao roi he thong hoan goc kem hoa hong [MONEY] ngay sau [TIME] phut a",1,job_task_scam
+"Do anh thao tác sai cú pháp chuyển khoản nên lệnh rút tiền bị hệ thống treo lại rồi ạ, anh cần nạp thêm một đơn bù [MONEY] vào stk [BANK_ACC] để mở khóa tài khoản rút toàn bộ gốc và lãi.",1,job_task_scam
+"Đây là đơn cuối cùng trong chuỗi nhiệm vụ VIP rồi chị ơi! Hoàn thành nạp [MONEY] vào [BANK_ACC] xong chị rút sạch cả vốn lẫn hoa hồng [MONEY] về ngân hàng trong [TIME] phút nha.",1,job_task_scam
+"alo ban oi vao nhom telegram [LINK] lam nhiem vu danh gia san pham nhan hoa hong lien tay di, nay may chi trong nhom moi rut [MONEY] kia kia, viec nhe luong cao cuc ky!",1,job_task_scam
+"Em ơi mới đầu em cứ làm thử mấy nhiệm vụ nhỏ không cần nạp tiền, bên chị trả [MONEY] liền vào stk cho em kiểm chứng uy tín xong rồi hãy vào gói nhiệm vụ VIP hoa hồng cao hơn nha.",1,job_task_scam
+"Chị ơi hệ thống ghép trúng đơn liên hoàn 3 sản phẩm may mắn hoa hồng gấp đôi, chị nạp thêm [MONEY] vào stk [BANK_ACC] để hoàn tất đơn thứ 2 kẻo bị mất điểm tín nhiệm k rút được tiền cũ ạ!",1,job_task_scam
+"tuyen ctv dat don hang ao tai nha cho me bim sua va sinh vien, ngay lam [TIME] tieng thu nhap [MONEY], rut tien truc tiep ve ngan hang moi ngay. Bam [LINK] dang ky ngay!",1,job_task_scam
+"Anh ơi do anh chọn nhầm mục nhiệm vụ nên tài khoản bị khóa rút tiền tự động, chuyên viên hỗ trợ báo anh nạp [MONEY] phí xác minh sửa lỗi cú pháp vào [BANK_ACC] là rút được [MONEY] ngay!",1,job_task_scam
+"Mình cũng mới tham gia nhóm tuần trước thôi mà hôm nay rút được [MONEY] rồi nè bạn ơi, bạn cứ mạnh dạn nâng cấp lên gói VIP nạp [MONEY] đi hoa hồng cao lắm, có thầy hướng dẫn từng bước luôn!",1,job_task_scam
+"Chào bạn, công ty tuyển cộng tác viên nghe nhạc và bấm like video trên mạng xã hội, trả công [MONEY]/nhiệm vụ chuyển khoản ngay. Kết bạn zalo [PHONE] để nhận hướng dẫn vào nhóm nhé.",1,job_task_scam
+"chi oi gio chi da nap [MONEY] roi ma dung lai la mat trang do, chi co gang vay muon them [MONEY] hoan thanh not don cuoi nay di em dam bao rut ve [MONEY] trong hom nay luon a!",1,job_task_scam
+"Hệ thống thông báo tài khoản làm nhiệm vụ của quý khách đang bị đóng băng do quá giờ thanh toán đơn hàng. Nạp ngay [MONEY] vào stk [BANK_ACC] để khôi phục lệnh rút vốn kèm hoa hồng.",1,job_task_scam
+"Em ơi bên chị đang thiếu người làm nhiệm vụ đặt phòng khách sạn ảo tăng lượt hiển thị, mỗi đơn ứng [MONEY] xong nhận lại [MONEY] sau [TIME] phút, làm tại nhà siêu nhàn luôn em.",1,job_task_scam
+"alo ban oi sao chua thay chuyen khoan don nhiem vu nay vay? Ca nhom dang cho ban de chot don lien hoan nhan thuong [MONEY] do, ban ck nhanh [MONEY] vao [BANK_ACC] keo hong nhiem vu cua ca nhom nha!",1,job_task_scam
+"Bác có thời gian rảnh ở nhà không ạ? Bên cháu tuyển CTV đánh giá 5 sao sản phẩm trên app, mỗi ngày kiếm [MONEY] phụ giúp con cháu, vào link [LINK] tạo tài khoản làm luôn nha bác.",1,job_task_scam
+"Anh ơi lệnh rút [MONEY] của anh đã duyệt nhưng vì anh rút số tiền lớn lần đầu nên phải đóng [MONEY] thuế xác minh vào stk [BANK_ACC] mới mở khóa giải ngân về ngân hàng được ạ.",1,job_task_scam
+"Viec nhe luong cao cho sinh vien ranh roi: ngoi bam theo doi shop va luot video kiem [MONEY]/ngay, thanh toan lien trong ngay k can cọc. Ib zalo nay de nhan ma nhiem vu dau tien!",1,job_task_scam
+"Chị ơi chị chuyển thiếu nội dung mã lệnh rồi nên hệ thống không cộng điểm, chị vui lòng chuyển lại đúng số tiền [MONEY] kèm đúng cú pháp vào [BANK_ACC] để mở khóa rút toàn bộ tiền cũ ạ.",1,job_task_scam
+"Bạn vào nhóm Telegram làm nhiệm vụ nhận thưởng cùng bọn mình đi, nãy giờ mình mới bấm có [NUMBER] đơn mà hoa hồng về ngân hàng [MONEY] rồi đây nè, uy tín 100% luôn!",1,job_task_scam
+"Chào chị, em là chuyên viên hướng dẫn gói VIP. Hôm nay có đơn hàng đặc biệt chiết khấu cao, chị nạp trước [MONEY] vào stk [BANK_ACC] là sau [TIME] phút thu về gốc và lãi [MONEY] ngay.",1,job_task_scam
+"em oi don nay la don phu loi thoi chu k phai lua dau, chi cung bi sai cu phap y nhu em nap them [MONEY] xong rut duoc het [MONEY] ve tk roi ne, em co xoay nap not di!",1,job_task_scam
+"Thông báo từ sàn CTV: Tài khoản của bạn chưa đủ điểm tín dụng để rút [MONEY]. Cần nạp thêm [MONEY] nâng cấp điểm uy tín tại [LINK] để hệ thống tự động giải ngân ngay lập tức.",1,job_task_scam
+"Tuyển gấp cộng tác viên xử lý đơn hàng online tại nhà, chỉ cần smartphone, làm [TIME] phút mỗi tối thu nhập [MONEY]/tuần. Nhấn [LINK] vào nhóm nhận đơn thử nghiệm miễn phí!",1,job_task_scam
+"Anh ơi đơn hàng mẫu trị giá [MONEY] đang chờ anh thanh toán, hoàn thành xong đơn này hệ thống tự động cộng thêm [MONEY] tiền thưởng hoàn thành chuỗi nhiệm vụ cho anh luôn ạ.",1,job_task_scam
+"chi oi sep bao em ho tro rieng cho chi rut von ne, chi chi can ck [MONEY] vao stk [BANK_ACC] de tao lenh dong bo he thong la trong [TIME] phut tien ve lai tk ngan hang cua chi ngay.",1,job_task_scam
+"Việc làm thêm tại nhà cực uy tín: xem quảng cáo, nhấn thích bài viết, tăng tương tác cho nhãn hàng. Thu nhập [MONEY]/ngày nhận tiền mặt qua chuyển khoản, liên hệ zalo [PHONE] ngay!",1,job_task_scam
+"Bạn ơi bạn làm sai thao tác khiến cả nhóm bị treo tiền rút rồi kìa, chuyên viên bảo bạn phải nạp bù [MONEY] vào [BANK_ACC] để sửa lỗi hệ thống cho cả nhóm cùng rút vốn ra đó!",1,job_task_scam
+"Em là lễ tân bên dự án thương mại điện tử, mời chị tham gia làm nhiệm vụ đặt đơn ảo nhận hoa hồng [NUMBER]% mỗi đơn, hoàn vốn siêu nhanh. Chị bấm [LINK] đăng ký làm thử 3 đơn đầu nhé.",1,job_task_scam
+"Chú ơi chú đã hoàn thành 4 trên 5 đơn trong gói VIP rồi, chỉ còn đúng đơn cuối [MONEY] nữa thôi là rút được [MONEY], chú chuyển nốt vào stk [BANK_ACC] trước [TIME] kẻo hết phiên hệ thống khóa tài khoản ạ!",1,job_task_scam
+"Alo tôi là nhân viên điện lực đây, gia đình anh chị đang nợ tiền điện 2 tháng chưa thanh toán và sẽ bị cắt điện sau [TIME] giờ nữa nếu không nộp gấp [MONEY] vào stk [BANK_ACC]!",1,utility_cutoff
+"Thong bao tu nha mang: Thue bao [PHONE] cua quy khach chua chuan hoa thong tin ca nhan nen se bi khoa 2 chieu luc [TIME] hom nay. Vui long bam [LINK] hoac ket ban zalo de xac thuc ngay.",1,utility_cutoff
+"Bác ơi cháu bên công ty cấp nước gọi báo hóa đơn nước nhà bác bị lỗi trừ tiền nên sắp bị cắt nước trong chiều nay, bác kết bạn zalo này cháu gửi app tải về đóng gấp [MONEY] nha.",1,utility_cutoff
+"Số điện thoại của anh đang bị nhiều người phản ánh phát tán tin nhắn rác lừa đảo, bên nhà mạng chuẩn bị khóa SIM vĩnh viễn và nối máy sang cơ quan công an để anh giải trình ngay bây giờ.",1,utility_cutoff
+"chi oi e la nhan vien thu ngan dien luc khu vuc, nha chi con no hoa don dien [MONEY] qua han, chi ck gap vao stk [BANK_ACC] truoc [TIME] de em bao to ky thuat k xuong cat dien nha chi a",1,utility_cutoff
+"Anh ơi hệ thống điện lực mới đổi sang app chăm sóc khách hàng phiên bản mới, anh bấm vào đường link [LINK] tải tệp APK về thanh toán hóa đơn [MONEY] ngay kẻo [TIME] nay ngắt cầu dao.",1,utility_cutoff
+"Cảnh báo khẩn từ tổng đài viễn thông! SIM của bạn chưa đồng bộ CCCD gắn chip, sau [TIME] phút nữa sẽ bị thu hồi số. Nhắn mã OTP vừa gửi về máy cho nhân viên để giữ số ngay.",1,utility_cutoff
+"Cô ơi nhà cô tháng này bị báo nợ tiền điện bất thường [MONEY], nếu cô đóng rồi mà chưa lên hệ thống thì tải ngay ứng dụng đối soát điện lực tại [LINK] để kiểm tra kẻo bị cắt điện tối nay ạ.",1,utility_cutoff
+"alo anh phai chu ho gia dinh o dia chi nay k, cong ty nuoc sach bao anh no tien nuoc [MONEY], anh chuyen khoan lien vao tai khoan ca nhan [BANK_ACC] cua nhan vien thu ho de khoi bi khoa dong ho nuoc nhe",1,utility_cutoff
+"Thuê bao của quý khách sẽ bị khóa hai chiều vào [TIME] hôm nay do phát tán tin nhắn quảng cáo trái phép. Vui lòng giữ máy để nhà mạng chuyển cuộc gọi sang cán bộ công an xác minh.",1,utility_cutoff
+"Chú ơi cháu bên điện lực nhắn lại qua zalo này cho nhanh, chú bấm vào [LINK] cài ứng dụng điện lực rồi đăng nhập tài khoản ngân hàng để hệ thống tự gạch nợ hóa đơn [MONEY] cho chú nhé.",1,utility_cutoff
+"Thong bao cat dien khan cap: Ho tieu thu dien chua thanh toan ky [DATE] so tien [MONEY]. Chuyen khoan ngay vao stk [BANK_ACC] hoac cai app dien luc tai [LINK] trong [TIME] gio toi!",1,utility_cutoff
+"Chị ơi em là nhân viên chăm sóc khách hàng nhà mạng, số đt [PHONE] của chị bị báo chưa chuẩn hóa thuê bao, chị bấm cú pháp chuyển tiếp cuộc gọi này và gửi mã xác nhận qua zalo cho em làm giúp nha.",1,utility_cutoff
+"Bác ơi tổ kỹ thuật chuẩn bị xuống tháo công tơ điện nhà bác rồi đấy, bác đang đi vắng thì chuyển khoản gấp [MONEY] vào stk [BANK_ACC] rồi chụp bill gửi zalo cháu báo anh em dừng cắt điện liền!",1,utility_cutoff
+"ban oi nha mang thong bao sim cua ban dung vao viec gui tin nhan lua dao, ban k xac minh qua zalo [PHONE] truoc [TIME] thi ben toi khoa sim va chuyen ho so sang cong an dieu tra do",1,utility_cutoff
+"Công ty cấp nước thông báo tạm ngừng cấp nước hộ gia đình do quá hạn hóa đơn [MONEY]. Quý khách vui lòng truy cập [LINK] nhập thông tin thẻ ngân hàng thanh toán ngay để tránh bị cắt nước.",1,utility_cutoff
+"Anh ơi hóa đơn tiền điện tháng [DATE] của nhà anh báo lỗi thanh toán trên ngân hàng, anh phải kết bạn zalo này để em gửi đường link cập nhật lại lịch thu tiền và đóng bù [MONEY] ngay hôm nay.",1,utility_cutoff
+"Alo co oi chau ben dien luc day, nha co bi nhay cong to no them [MONEY] ma chieu nay [TIME] ben chau co lenh cat dien roi. Co ck gap vao stk [BANK_ACC] cua to truong de giu dien nha co!",1,utility_cutoff
+"Khách hàng lưu ý: Thuê bao [PHONE] chưa hoàn tất chuẩn hóa thông tin định danh. Nếu không bấm [LINK] tải ứng dụng hỗ trợ trong vòng [TIME] phút, SIM sẽ bị khóa hai chiều không thể khôi phục.",1,utility_cutoff
+"Chị ơi bên điện lực gọi báo tiền điện nhà chị bị tính nhầm nhưng cần chị cài app chăm sóc khách hàng qua file APK gửi ở [LINK] để hoàn tiền dư và giữ không bị cắt điện tháng này ạ.",1,utility_cutoff
+"chao bac, toi la nhan vien nha mang, sdt cua bac dang bi phan anh quay roi. Bac doc giup toi ma [NUMBER] so vua gui ve tin nhan de toi xac nhan chinh chu tranh bi khoa sim vinh vien",1,utility_cutoff
+"Nhà anh sắp bị cắt nước trong [TIME] giờ nữa vì nợ tiền nước [MONEY] từ kỳ trước, anh chuyển khoản gấp vào stk [BANK_ACC] của kế toán khu vực để em hủy lệnh khóa van ngay nhé.",1,utility_cutoff
+"Thông báo từ Điện lực: Do lỗi hệ thống thanh toán tự động, hộ gia đình còn nợ [MONEY]. Truy cập ngay [LINK] để thanh toán hóa đơn gấp trước [TIME] tránh bị ngừng cung cấp điện.",1,utility_cutoff
+"Em ơi em là nhân viên viễn thông báo SIM của chị chuẩn bị bị khóa 2 chiều do sai thông tin đăng ký, chị gọi video zalo này giơ CCCD và đọc mã OTP để em chuẩn hóa miễn phí tại nhà cho chị nhé.",1,utility_cutoff
+"Bác ơi cháu gửi hóa đơn tiền điện giả... à hóa đơn nợ [MONEY] qua zalo rồi đó, bác không kịp ra điểm thu đâu cứ chuyển ngay vào tk [BANK_ACC] kẻo [TIME] thợ điện cắt dây mất điện nóng lắm bác ạ!",1,utility_cutoff
+"Canh bao khoa SIM! Thue bao cua quy khach bi bao cao phat tan tin nhan rac. Lien he ngay nhan vien xu ly qua zalo [PHONE] de duoc noi may giai trinh voi cong an truoc khi bi thu hoi sim.",1,utility_cutoff
+"Chị ơi công ty nước sạch thông báo đồng hồ nước nhà chị có dấu hiệu bất thường cần đóng cọc kiểm định [MONEY] vào stk [BANK_ACC] ngay hôm nay không là mai cắt nước sinh hoạt cả nhà đó ạ.",1,utility_cutoff
+"Anh ơi em bên tổng đài điện lực, anh vừa thanh toán nhưng bị treo lệnh rồi, anh tải ứng dụng kiểm tra hóa đơn ở [LINK] rồi cấp quyền truy cập để hệ thống cập nhật tránh cắt điện vào [TIME] nhé.",1,utility_cutoff
+"alo chu oi hoa don tien dien nha chu con thieu [MONEY], chu ck vao stk [BANK_ACC] cua nhan vien thu ho ngay di keo dung [TIME] hom nay ben dien luc ngat dien luon do chu",1,utility_cutoff
+"Nhà mạng xin thông báo: Số thuê bao [PHONE] chưa cập nhật sinh trắc học theo quy định mới và sẽ bị khóa hai chiều sau [TIME] giờ. Vào [LINK] đăng nhập tài khoản ngân hàng liên kết để xác thực.",1,utility_cutoff
+"Mời anh/chị tham gia nhóm VIP đầu tư chứng khoán có chuyên gia tài chính đọc lệnh hàng ngày, cam kết lợi nhuận [NUMBER]% mỗi tháng và bảo toàn vốn 100%, ib zalo này vào nhóm kín ngay! 📈",1,investment_crypto
+"chi oi co hoi vao ma co phieu noi bo cuc dep chi mo dung hom nay thoi, chi nap them von [MONEY] vao stk [BANK_ACC] de kip chot loi gap doi ngay trong phien chieu nay a!",1,investment_crypto
+"Tài khoản trên sàn giao dịch của anh đã lãi lên [MONEY] rồi nhưng theo quy định phải nộp trước [MONEY] thuế thu nhập cá nhân vào stk [BANK_ACC] mới duyệt lệnh rút tiền về ngân hàng được ạ.",1,investment_crypto
+"Hệ thống sàn tiền ảo phát hiện lỗi giao dịch bất thường nên tạm đóng băng tài khoản của chị. Chị vui lòng nạp thêm [MONEY] tiền ký quỹ vào [BANK_ACC] để mở khóa rút toàn bộ [MONEY] vốn và lãi.",1,investment_crypto
+"alo ban oi minh moi theo thay doc lenh ngoai hoi va vang tren app [LINK] duoc 1 tuan ma rut lai [MONEY] roi ne, ban nap thu [MONEY] di cam ket k bao gio thua lo dau!",1,investment_crypto
+"Chào cô, quỹ đầu tư tài chính quốc tế bên cháu đang mở gói ưu đãi cho người có tiền nhàn rỗi, lãi suất cao [NUMBER]%/tháng nhận lãi theo ngày. Cô bấm [LINK] tải app sàn về trải nghiệm nhé.",1,investment_crypto
+"Anh ơi lệnh rút [MONEY] của anh bị treo do tài khoản chưa xác minh cấp VIP, anh chuyển [MONEY] phí xác minh rút tiền vào stk [BANK_ACC] là sau [TIME] phút hệ thống tự chuyển tiền về ngân hàng ngay.",1,investment_crypto
+"nhom dau tu vip dang gom von danh ma noi bo phien [DATE], cam ket loi nhuan toi thieu [NUMBER]%. Anh chi nao muon ve bo nhanh thi nap ngay [MONEY] vao tai khoan cong ty [BANK_ACC] nha!",1,investment_crypto
+"Em ơi chuyên gia vừa báo sóng lớn vàng quốc tế tối nay lúc [TIME], em cố gắng xoay nạp thêm [MONEY] vào sàn ở [LINK] đi để ăn trọn nhịp này xong mai rút cả gốc lẫn lãi [MONEY] về luôn!",1,investment_crypto
+"Chú ơi cháu cũng như chú ban đầu sợ lừa nhưng nạp [MONEY] thử thấy rút lãi về ngân hàng cái rụp, giờ cháu nạp hẳn [MONEY] theo thầy đọc lệnh mỗi ngày kiếm [MONEY] khỏe re luôn chú ạ!",1,investment_crypto
+"Thông báo từ sàn giao dịch tiền ảo: Tài khoản của quý khách cần nộp [MONEY] phí thanh khoản ngoại hối trước [TIME] ngày [DATE] để giải ngân số dư [MONEY] về tài khoản ngân hàng.",1,investment_crypto
+"Chị ơi đừng để tiền gửi tiết kiệm lãi thấp nữa, sang sàn chứng khoán quốc tế bên em có đội ngũ chuyên gia kéo 1 kèm 1, bảo toàn vốn 100%, chỉ cần tải app tại [LINK] và nạp từ [MONEY] thôi ạ.",1,investment_crypto
+"alo anh oi tai khoan dau tu cua anh lai dam [MONEY] roi kia nhung anh chua dong phi bao hiem giao dich [MONEY], anh ck vao stk [BANK_ACC] lien di keo qua [TIME] he thong huy lenh rut do!",1,investment_crypto
+"Cơ hội đổi đời với đồng tiền ảo sắp lên sàn quốc tế ngày [DATE]! Mua sớm giá ưu đãi x5 tài khoản trong tuần đầu, nạp vốn qua stk đại diện [BANK_ACC] và vào nhóm Telegram [LINK] nhận tín hiệu!",1,investment_crypto
+"Bác ơi số dư lãi của bác trên sàn đang là [MONEY] rồi đấy, bác đóng nốt [MONEY] phí chống rửa tiền quốc tế vào [BANK_ACC] là rút sạch tiền mặt về xài luôn, đừng bỏ dở uổng lắm bác ơi!",1,investment_crypto
+"Em là trợ lý của thầy trưởng nhóm đầu tư tài chính VIP, thầy thấy chị có duyên nên dành riêng 1 suất đánh mã cổ phiếu nội bộ lãi [NUMBER]%/tuần. Chị tải app sàn ở [LINK] để bắt đầu nhé.",1,investment_crypto
+"ban oi kich vao [LINK] cai san crypto di, ngay nao chuyen gia cung doc lenh chuan 100%, nay minh moi chot loi [MONEY] xong, ban nap [MONEY] di minh bao cho k bao gio lo!",1,investment_crypto
+"Kính báo nhà đầu tư: Do quý khách rút khoản tiền lớn [MONEY] nên ngân hàng quốc tế yêu cầu nạp tiền ký quỹ đối ứng [MONEY] vào stk [BANK_ACC] để mở khóa tài khoản đang bị đóng băng.",1,investment_crypto
+"Chị ơi hôm nay là ngày cuối quỹ ưu đãi bảo hiểm vốn, chị nạp thêm [MONEY] vào tài khoản đại lý [BANK_ACC] để lên hạng Kim Cương, hưởng lãi suất cao gấp đôi và được ưu tiên rút tiền trong [TIME] phút!",1,investment_crypto
+"Alo anh, mã cổ phiếu nội bộ sắp chia cổ tức khủng rồi, trong nhóm ai cũng nạp thêm [MONEY] đến [MONEY] hết rồi kìa. Anh tranh thủ chuyển vào [BANK_ACC] trước [TIME] kẻo đóng cổng nhận vốn nha!",1,investment_crypto
+"Thầy ơi cảm ơn thầy nhiều lắm ạ, em theo lệnh thầy 3 hôm nay vốn [MONEY] mà rút lãi về túi [MONEY] rồi! Ai trong nhóm còn phân vân thì nạp mạnh lên đi không lỡ sóng vàng hôm nay đấy!",1,investment_crypto
+"Chào bạn, sàn đầu tư ngoại hối bên mình cam kết sinh lời ổn định [NUMBER]% mỗi tuần, lỗ công ty bù 100%. Bạn chỉ cần chuyển vốn vào stk [BANK_ACC] để chuyên gia giao dịch hộ và nhận lãi hàng ngày.",1,investment_crypto
+"chi oi lenh rut [MONEY] cua chi bi ngan hang giu lai vi chua dong thue thu nhap [MONEY], chi chuyen khoan rieng khoan thue nay tu ngoai vao [BANK_ACC] chu k tru truc tiep tren san duoc a.",1,investment_crypto
+"Tài khoản giao dịch tiền số của anh bị hệ thống cảnh báo nghi ngờ giao dịch rửa tiền nên tạm khóa. Vui lòng chuyển [MONEY] tiền xác minh nguồn vốn vào stk [BANK_ACC] trong [TIME] giờ để mở lại.",1,investment_crypto
+"Anh ơi bên em có gói đầu tư chứng khoán phái sinh sinh lời nhanh trong ngày, cam kết lợi nhuận cao không rủi ro. Anh tải file cài đặt sàn tại [LINK] rồi nhắn em cấp mã vào nhóm VIP đọc lệnh nhé.",1,investment_crypto
+"Bac oi bac da nap [MONEY] gio tai khoan len [MONEY] roi, bac vay tam nguoi nha dong not [MONEY] phi xac minh rut tien vao [BANK_ACC] di la hom nay bac lay ve ca dong tien do!",1,investment_crypto
+"Nhóm đầu tư vàng và tiền ảo VIP mở cửa miễn phí hôm nay! Chuyên gia tài chính 10 năm kinh nghiệm trực tiếp đọc lệnh ăn chắc [NUMBER]%/ngày, nhấn [LINK] để tham gia ngay kẻo hết chỗ!",1,investment_crypto
+"Chị ơi vì chị nhập sai số tài khoản ngân hàng khi rút tiền trên sàn nên hệ thống khóa bảo vệ số dư [MONEY], chị cần nạp [MONEY] phí mở khóa sửa thông tin vào [BANK_ACC] là rút được liền ạ.",1,investment_crypto
+"alo em oi anh moi rut duoc [MONEY] tu san dau tu kia ne, uy tin lam em cu nap them [MONEY] theo nhom doc lenh toi nay di, cam ket bao toan von 100% k so mat dau!",1,investment_crypto
+"Thông báo sàn đầu tư: Quý khách đủ điều kiện nhận gói hỗ trợ vốn [MONEY] để đánh mã nội bộ phiên [DATE]. Nạp trước [MONEY] vốn đối ứng vào stk [BANK_ACC] để kích hoạt tài khoản VIP ngay.",1,investment_crypto
+"Văn phòng hỗ trợ pháp lý cam kết giúp anh/chị thu hồi 100% số tiền [MONEY] đã bị lừa qua mạng ngay trong ngày! Nhắn tin zalo này gửi sao kê chuyển khoản cũ để luật sư truy vết ngay ạ.",1,recovery_scam
+"chi oi bo phan ky thuat an ninh mang da truy vet va dong bang duoc khoan tien [MONEY] chi bi lua roi ne, chi dong truoc [MONEY] phi xac minh ho so vao stk [BANK_ACC] de nhan lai tien ngay hom nay a!",1,recovery_scam
+"Trung tâm hỗ trợ nạn nhân lừa đảo trực tuyến xin thông báo: Số tiền bị treo của anh/chị trên sàn giả đã được thu hồi. Chuyển ngay [MONEY] tiền đối ứng vào [BANK_ACC] để mở luồng giải ngân hoàn trả!",1,recovery_scam
+"Alo anh bị lừa trên app làm nhiệm vụ hay sàn đầu tư phải không? Bên em là đội chuyên gia công nghệ chuyên hack lấy lại tiền bị lừa, anh gửi bill chuyển tiền qua zalo này em xử lý lấy về trong [TIME] tiếng!",1,recovery_scam
+"ban oi minh cung tung bi lua [MONEY] giong ban nhung nho van phong luat su o [LINK] ho truy vet dong tien lay lai duoc het roi ne, ban ib ho gap di keo bon kia tau tan het tien do!",1,recovery_scam
+"Đây là trang hỗ trợ thu hồi tiền treo chính thức của Cục An ninh mạng. Chị gửi hóa đơn chuyển khoản cũ và đóng [MONEY] phí kích hoạt hệ thống vào stk [BANK_ACC] để cán bộ hoàn trả [MONEY] trong ngày.",1,recovery_scam
+"Bác ơi cháu gửi ảnh màn hình số dư [MONEY] đã bị đóng băng của bác rồi đó, giờ bác chỉ cần chuyển [MONEY] phí kỹ thuật thu hồi vào [BANK_ACC] là tiền tự động đổ ngược về tài khoản ngân hàng của bác liền!",1,recovery_scam
+"chao anh, cong ty luat cua toi chuyen giai quyet hoan tra tien lua dao qua mang khong can ra toa, cam ket lay lai 100%. Anh nop truoc [MONEY] phi ho so vao [BANK_ACC] de luat su lam viec ngay!",1,recovery_scam
+"Chị ơi lệnh hoàn trả [MONEY] tiền bị lừa của chị đang chờ duyệt trên cổng ngân hàng nhà nước nhưng cần chị chuyển [MONEY] tiền đối ứng theo tỷ lệ vào stk [BANK_ACC] để tạo luồng giải ngân ạ.",1,recovery_scam
+"Alo chị ơi bên em đã chặn đứng tài khoản của bọn lừa đảo giữ lại [MONEY] của chị rồi! Chị đóng nhanh [MONEY] phí duy trì máy chủ truy vết vào [BANK_ACC] trước [TIME] kẻo lệnh đóng băng hết hiệu lực!",1,recovery_scam
+"Hỗ trợ lấy lại tiền bị lừa đảo chứng khoán, tiền ảo, cộng tác viên làm nhiệm vụ chỉ sau [TIME] giờ làm việc! Cam kết thu hồi đủ gốc, truy cập [LINK] gửi sao kê để được chuyên viên hỗ trợ miễn phí bước đầu.",1,recovery_scam
+"Anh ơi hồ sơ thu hồi tiền treo của anh bị lỗi xác thực ngân hàng thụ hưởng nên chưa giải ngân được [MONEY], anh chuyển thêm [MONEY] phí sửa lỗi xác thực vào [BANK_ACC] xong bên em hoàn trả gộp luôn nha.",1,recovery_scam
+"co oi chau ben trung tam ho tro nan nhan mang day, co gui sao ke bi lua [MONEY] qua day chau truy vet giup, chi can dong [MONEY] phi kich hoat he thong vao stk [BANK_ACC] la chieu nay nhan lai tien a",1,recovery_scam
+"Bác đừng lo mất tiền nữa, văn phòng luật sư bên cháu vừa thu hồi thành công [MONEY] cho một bác cũng bị lừa sàn vàng giống bác. Bác chuyển [MONEY] phí lập vi bằng vào [BANK_ACC] để cháu làm hồ sơ gấp nhé!",1,recovery_scam
+"Thông báo: Yêu cầu truy vết dòng tiền lừa đảo của quý khách đã hoàn tất, tổng số tiền thu hồi được là [MONEY]. Vui lòng nộp [MONEY] thuế giải ngân vào stk [BANK_ACC] để hoàn tất nhận lại tiền.",1,recovery_scam
+"Em ơi đừng báo công an làm gì cho lâu mất cả năm trời, em làm dịch vụ thu hồi tiền nhanh bên anh chỉ cần nạp [MONEY] tiền đối ứng vào [BANK_ACC] để đánh sập cổng bọn nó là rút được [MONEY] về ngay hôm nay!",1,recovery_scam
+"chi oi ben an ninh mang vua cap nhat anh so du treo [MONEY] cua chi trong he thong roi kia, chi tranh thu ck [MONEY] phi thu hoi vao stk [BANK_ACC] truoc [TIME] de can bo cho giai ngan som nha!",1,recovery_scam
+"Chào bạn, mình thấy bạn bình luận bị lừa [MONEY] trên nhóm. Mình vừa nhờ bên kỹ thuật an ninh mạng ở [PHONE] lấy lại đủ tiền hôm qua xong, họ chỉ thu chút phí hồ sơ [MONEY] thôi uy tín lắm!",1,recovery_scam
+"Cán bộ hỗ trợ thu hồi tài sản báo cho anh biết: Khoản tiền [MONEY] anh bị lừa đang kẹt tại cổng thanh toán quốc tế. Anh cần đóng [MONEY] phí giải tỏa vào stk [BANK_ACC] để nhận lại tiền trong [TIME] phút.",1,recovery_scam
+"Bà ơi tiền bà bị lừa [MONEY] cháu đã nhờ bên kỹ thuật kéo về tài khoản tạm giữ rồi đây nè, bà chuyển [MONEY] phí xác minh chủ tài khoản vào [BANK_ACC] là hệ thống nhả tiền về cho bà ngay lập tức ạ!",1,recovery_scam
+"Dich vu ho tro lay lai tien bi lua dao truc tuyen uy tin 100%! Xu ly moi truong hop mat tien tren app nhiem vu, san crypto, lua tinh cam. Ib zalo [PHONE] gui hoa don de thu hoi ngay trong ngay!",1,recovery_scam
+"Anh ơi chuyên viên báo số tiền đối ứng [MONEY] anh vừa chuyển chưa khớp với mã lệnh thu hồi [MONEY], anh chuyển bổ sung [MONEY] vào [BANK_ACC] để hệ thống khớp lệnh trả lại toàn bộ tiền cho anh ạ.",1,recovery_scam
+"Chị ơi bên văn phòng luật sư đang chạy chiến dịch hỗ trợ nạn nhân bị lừa đảo, cam kết hoàn trả 100% số tiền [MONEY] trong vòng [TIME] giờ. Chị vào [LINK] điền thông tin tài khoản và đóng phí hồ sơ [MONEY] nhé.",1,recovery_scam
+"alo bac oi tien treo [MONEY] cua bac sap bi tui no rut mat roi, ben chau khoa tam thoi duoc trong [TIME] phut thoi, bac ck gap [MONEY] phi ky thuat vao [BANK_ACC] de chau keo tien ve cho bac lien!",1,recovery_scam
+"Thông báo khẩn từ bộ phận hoàn trả tài sản: Đã thu hồi được [MONEY] từ nhóm đối tượng lừa đảo. Nạn nhân vui lòng chuyển [MONEY] phí bảo mật giao dịch vào stk [BANK_ACC] trước [TIME] để nhận giải ngân.",1,recovery_scam
+"Em ơi anh làm bên đội kỹ thuật ngân hàng liên kết an ninh mạng, thấy hồ sơ bị lừa [MONEY] của em đủ điều kiện hoàn tiền nhanh. Em nộp [MONEY] phí mở cổng đối soát vào [BANK_ACC] là tối nay tiền về ví nha.",1,recovery_scam
+"Chi oi em gui giay xac nhan thu hoi [MONEY] co dau do cua trung tam ho tro nan nhan roi do, chi yen tam dong not [MONEY] phi kich hoat vao [BANK_ACC] la xong thu tuc nhan tien ngay hom nay a!",1,recovery_scam
+"Bạn bị lừa chuyển khoản nhưng báo công an chưa có kết quả? Liên hệ ngay trung tâm truy vết dòng tiền tại [LINK], cam kết lấy lại [MONEY] ngay trong ngày sau khi hoàn tất phí dịch vụ [MONEY]!",1,recovery_scam
+"Chú ơi hệ thống báo tiền bị lừa [MONEY] của chú đã về tới cổng chờ rồi, chỉ vướng [MONEY] phí thuế xác nhận nguồn tiền nữa thôi. Chú chuyển nhanh vào stk [BANK_ACC] để cháu ấn nút giải ngân về tk chú nhé!",1,recovery_scam
+"Kính chào quý khách, văn phòng pháp lý hỗ trợ thu hồi tiền treo cam kết lấy lại toàn bộ [MONEY] bị chiếm đoạt. Vui lòng gửi sao kê chuyển khoản và nộp trước [MONEY] phí ủy quyền vào stk [BANK_ACC].",1,recovery_scam
+"Em là shipper đang đứng trước cổng nhà chị có đơn hàng thu hộ [MONEY], chị vắng nhà thì ck trước vào stk [BANK_ACC] giúp em để em gửi lại bác bảo vệ nhé!",1,fake_shipper
+"Chet roi chi oi em gui nham so tai khoan dang ky the hoi vien giao hang roi! Chi bam gap vao link [LINK] huy goi hoi vien trong [TIME] phut keo ngan hang tu dong tru [MONEY]/thang do!",1,fake_shipper
+"Anh ơi đơn hàng [NUMBER] của anh bị lỗi thiếu số nhà nên kho hoàn về, anh truy cập đường link [LINK] nhập thông tin thẻ ngân hàng đóng [MONEY] phí giao lại ngay trong hôm nay nhé.",1,fake_shipper
+"Alo chị ơi chị vừa chuyển [MONEY] tiền hàng xong nhưng em lỡ gửi nhầm stk kích hoạt hội viên giao hàng VIP của công ty, giờ chị kết bạn zalo em gửi link CSKH [LINK] để hủy kẻo tối nay trừ [MONEY] đó ạ!",1,fake_shipper
+"bac oi chau la nhan vien giao hang co kien hang thu ho [MONEY] cho bac, bac k co o nha thi ck truoc vao stk [BANK_ACC] chau de truoc cua cho chu chau con di giao nhieu don lam a",1,fake_shipper
+"Chào chị, em bên tổng đài đơn vị vận chuyển hỗ trợ hủy thẻ hội viên giao hàng cho chị đây. Chị mở chia sẻ màn hình zalo rồi đọc mã OTP gửi về máy để em hủy lệnh trừ tiền tự động [MONEY]/tháng nha.",1,fake_shipper
+"Anh ơi em shipper gọi không thấy anh nghe máy, em giao đơn đồ gia dụng thu hộ [MONEY] ở cơ quan anh đây. Anh bận họp thì ck luôn vào [BANK_ACC] đi để em gửi chị lễ tân cho gọn nhé!",1,fake_shipper
+"Thong bao tu don vi van chuyen: Don hang [NUMBER] cua quy khach khong giao duoc do sai dia chi. Vui long vao [LINK] thanh toan [MONEY] phi giao lai va nhap ma xac nhan de nhan hang.",1,fake_shipper
+"Ôi chị ơi em xin lỗi em mới vào làm nên đưa nhầm tài khoản đăng ký gói hội viên giao hàng rồi 😭 chị gọi video zalo bấm vào [LINK] điền mật khẩu ngân hàng để hủy ngay không mai trừ [MONEY] mất!",1,fake_shipper
+"Em ơi đơn hàng shopee thu hộ [MONEY] anh đang đứng ngoài ngõ nhà em nè, em đi làm chưa về thì bắn tiền vào stk [BANK_ACC] đi anh vứt vô sân hộ cho nhanh nhé.",1,fake_shipper
+"Chi oi he thong don vi van chuyen bao tai khoan cua chi da kich hoat goi hoi vien [MONEY]/thang do chuyen khoan nham stk. Chi bam [LINK] nhap ma pin ngan hang de huy va nhan hoan tien ngay a!",1,fake_shipper
+"Bác ơi cháu shipper giao gói thuốc bổ [MONEY] con bác đặt về cho bác nè, bác ra cổng lấy hoặc chuyển khoản vào stk [BANK_ACC] trước để cháu còn đi đơn khác gấp nha bác.",1,fake_shipper
+"Alo anh ơi em gửi link hủy dịch vụ thẻ hội viên giao hàng ở [LINK] rồi đó, anh cài app hỗ trợ vận chuyển này về cấp quyền xong bên kế toán hoàn lại [MONEY] anh vừa chuyển cho anh ngay!",1,fake_shipper
+"Chào bạn, đơn hàng quốc tế mã [NUMBER] của bạn bị giữ tại kho do thiếu phí xử lý [MONEY]. Bấm [LINK] nhập số thẻ và mã CVV để thanh toán phí giao lại trong [TIME] giờ tới.",1,fake_shipper
+"Chi oi gap lam chi oi, em vua hoi quan ly roi, stk luc nay chi ck la stk dang ky the hoi vien. Neu k huy truoc [TIME] ngan hang se tu dong tru [MONEY] moi thang, chi vao [LINK] huy ngay di a!",1,fake_shipper
+"Em là nhân viên giao hàng, có kiện hàng thanh toán khi nhận [MONEY] gửi cho chị. Chị đang ở công ty thì ck trước giúp em vào stk [BANK_ACC] rồi em gửi hàng xóm sát vách nhận hộ chị nha.",1,fake_shipper
+"Anh ơi đơn hàng [NUMBER] của anh bên em giao hỏa tốc nhưng k gọi được, anh chuyển khoản trước [MONEY] vào [BANK_ACC] để em bàn giao cho bảo vệ chung cư kẻo bị hoàn đơn về kho nhé!",1,fake_shipper
+"Xin chao quy khach, bo phan CSKH hang van chuyen thong bao quy khach da dang ky goi hoi vien [MONEY]/thang. De huy goi mien phi vui long doc ma OTP vua gui ve sdt [PHONE] ngay bay gio.",1,fake_shipper
+"Chị ơi em shipper nè, chị chuyển nhầm vào tài khoản đăng ký hội viên của hãng rồi, em gửi số zalo tổng đài hủy gói [PHONE] chị nhắn ngay kẻo quá [TIME] phút hệ thống tự trừ [MONEY] trong tk ngân hàng!",1,fake_shipper
+"Bạn ơi bạn có đặt đơn hàng [MONEY] giao đến địa chỉ cũ không? Mình đang đứng trước cửa rồi, bạn không ra nhận được thì ck qua stk [BANK_ACC] đi mình chụp ảnh để trước cổng cho!",1,fake_shipper
+"Alo co oi chau la shipper giao don quan ao [MONEY], co k nho dat cung phai ck truoc de chau quet ma hoan don, chu gio chau gui nham stk hoi vien roi co bam [LINK] huy giup chau keo mat [MONEY]!",1,fake_shipper
+"Đơn hàng của quý khách gặp sự cố địa chỉ nhận hàng. Truy cập ngay [LINK] để cập nhật địa chỉ và xác nhận thông tin tài khoản ngân hàng nhằm thanh toán [MONEY] phí giao hàng lại.",1,fake_shipper
+"Chị ơi tổng đài hãng vận chuyển báo chị nhập sai mã hủy thẻ hội viên nên cần chuyển [MONEY] tiền xác minh vào [BANK_ACC] để khóa lệnh trừ tiền định kỳ, xong họ hoàn trả lại cả hai khoản cho chị liền!",1,fake_shipper
+"Em giao hàng đến cổng công ty anh rồi nha, đơn thu hộ [MONEY]. Anh bận không xuống được thì chuyển vào stk [BANK_ACC] em gửi anh bảo vệ, lát em gửi nhầm gì báo em hỗ trợ hủy trên link [LINK] nhé.",1,fake_shipper
+"chi oi e ben cskh giao hang nhanh, chi vua bi shipper gui nham stk hoi vien phai k? Chi tai app huy goi tai [LINK] roi mo app ngan hang xac thuc khuon mat de he thong huy tru [MONEY]/thang nha!",1,fake_shipper
+"Bác ơi có người gửi quà thu hộ tiền ship [MONEY] cho bác nè, bác chuyển nhanh vào stk [BANK_ACC] kẻo em giao sót đơn bị phạt, nhận xong mà k đúng đồ thì bấm [LINK] em hoàn tiền ngay!",1,fake_shipper
+"Anh ơi hệ thống vận chuyển chuẩn bị trừ tự động [MONEY] phí thẻ hội viên tháng đầu từ tài khoản anh rồi đó, anh nhắn gấp mã xác nhận [NUMBER] số gửi về điện thoại vào zalo này em hủy kịp cho anh!",1,fake_shipper
+"Em là shipper giao đơn mỹ phẩm [MONEY], nhà chị đóng cửa hết rồi nên em gọi mãi không được. Chị chuyển khoản gấp vào [BANK_ACC] để em gửi qua tiệm tạp hóa bên cạnh giúp chị nha 📦",1,fake_shipper
+"Thong bao: Kien hang [NUMBER] cua ban bi luu kho qua han. Bam vao link [LINK] dien so tai khoan va mat khau banking de dong phi luu kho [MONEY] nhan hang ngay trong ngay [DATE].",1,fake_shipper
+"Chị ơi nãy em shipper giao hàng gửi nhầm stk hội viên cho chị đó, chị đừng tắt máy cứ bấm vào đường link [LINK] em gửi qua zalo làm theo hướng dẫn của nhân viên CSKH để khỏi bị trừ [MONEY] mỗi tháng ạ!",1,fake_shipper
+"Chào bác, tôi là công an phường. Hồ sơ VNeID của bác còn thiếu dữ liệu dân cư chưa kích hoạt định danh mức 2, bác kết bạn zalo này tôi gửi link tải app dịch vụ công về cập nhật tại nhà nhé.",1,fake_gov_app
+"Anh oi e la can bo thue khu vuc, ho kinh doanh cua anh can cai ngay phien ban moi cua app thue dien tu qua tep APK o [LINK] de quyet toan thue trong hom nay keo bi xu phat hanh chinh a!",1,fake_gov_app
+"Cô bấm vào đường link [LINK] tải tệp cài đặt đuôi APK của cổng dịch vụ công về máy Android, nếu điện thoại hiện cảnh báo không rõ nguồn gốc cô cứ bấm cho phép cài đặt bình thường nha cô.",1,fake_gov_app
+"Chị ơi cài xong ứng dụng VNeID bản cập nhật em gửi qua zalo rồi thì chị vào Cài đặt bật quyền trợ năng (Accessibility) lên để hệ thống tự động đồng bộ giấy tờ và tích hợp bảo hiểm y tế nhé!",1,fake_gov_app
+"alo bac oi chau la can bo xa, bac chua cap nhat cccd gan chip nen thang nay k nhan duoc tien tro cap an sinh [MONEY] dau. Bac tai file [LINK] ve cai dat roi quet khuon mat la tien ve tk lien a",1,fake_gov_app
+"Thông báo từ Bảo hiểm xã hội: Sổ BHXH của anh/chị bị sai lệch thông tin cần đồng bộ trực tuyến trước [TIME]. Tải ứng dụng dịch vụ công phiên bản mới tại [LINK] để cập nhật miễn phí.",1,fake_gov_app
+"Chú ơi chú cài file APK dịch vụ công cháu gửi xong thì mở app ngân hàng liên kết lên rồi quét khuôn mặt sinh trắc học theo hướng dẫn trên màn hình để hoàn tất định danh mức 2 nha chú.",1,fake_gov_app
+"Em la can bo cong an phuong phu trach to dan pho minh day chi, chi dang ban k ra tru so tich hop giay phep lai xe len VNeID duoc thi bam [LINK] tai app ve em ho tro lam online cho nhanh!",1,fake_gov_app
+"Anh ơi chi cục thuế thông báo hộ kinh doanh của anh được hoàn thuế [MONEY], anh bấm vào link [LINK] tải tệp APK ứng dụng thuế điện tử về đăng nhập tài khoản ngân hàng nhận tiền hoàn ngay hôm nay nhé.",1,fake_gov_app
+"Bác cứ cấp quyền đọc tin nhắn SMS và quyền hiển thị trên ứng dụng khác cho app VNeID mới tải ở [LINK] đi ạ, làm vậy hệ thống công an mới tự động điền mã xác thực hồ sơ cho bác được.",1,fake_gov_app
+"Chao anh chi, cong dich vu cong quoc gia yeu cau cong dan cap nhat giay khai sinh cho con va tich hop the bhyt truoc [DATE]. Bam [LINK] cai dat phan mem ho tro tren dien thoai Android.",1,fake_gov_app
+"Cô ơi điện thoại báo ứng dụng nguy hiểm là do máy Android chưa nhận diện bản VNeID mới của Bộ Công an thôi, cô cứ ấn Vẫn cài đặt rồi bật quyền trợ năng lên để cháu đồng bộ dữ liệu dân cư giùm cô nha!",1,fake_gov_app
+"Anh ơi bên công an phường gọi nhắc anh chưa đóng lệ phí cập nhật cư trú [MONEY], anh cài app dịch vụ công từ file APK em gửi qua zalo rồi mở app ngân hàng đóng lệ phí trực tuyến luôn cho tiện ạ.",1,fake_gov_app
+"chi oi ho so quyet toan thue thu nhap ca nhan cua chi bi thieu chu ky so, chi bam [LINK] cai app thue dien tu moi roi cap quyen tro nang de can bo ho tro ky tu xa keo bi phat cham nop nha!",1,fake_gov_app
+"Bác ơi cháu bên ủy ban nhân dân phường, đợt này nhà nước chi trả hỗ trợ người cao tuổi [MONEY] qua VNeID, bác bấm [LINK] cài ứng dụng dịch vụ công mới về máy rồi làm theo hướng dẫn cháu gọi zalo nhé.",1,fake_gov_app
+"Thông báo khẩn: Định danh điện tử mức 2 của bạn sắp hết hiệu lực do lỗi đồng bộ CCCD. Tải ngay bản vá ứng dụng VNeID qua đường link [LINK] và thực hiện quét khuôn mặt xác thực trước [TIME].",1,fake_gov_app
+"Chú ơi cài app cổng dịch vụ công ở [LINK] xong nếu thấy màn hình điện thoại tự tối lại vài phút thì chú cứ để nguyên không tắt nguồn nhé, đó là hệ thống đang chạy đồng bộ dữ liệu dân cư đấy ạ!",1,fake_gov_app
+"Alo anh phai chu ho kinh doanh k, can bo thue gui file APK cap nhat hoa don dien tu qua zalo cho anh roi do, anh cai dat tren may Android va bat quyen ho tro truy cap ngay trong chieu nay nhe.",1,fake_gov_app
+"Chị ơi em bên phòng cảnh sát giao thông, xe chị có biên bản phạt nguội nhưng hệ thống cho xử lý nhanh qua app dịch vụ công mới. Chị tải tệp APK tại [LINK] về tra cứu và nộp phạt online luôn nha.",1,fake_gov_app
+"Bà ơi cháu là công an khu vực mới về phụ trách khu phố mình, hồ sơ hộ khẩu điện tử nhà bà bị thiếu mã định danh, bà bấm [LINK] tải app VNeID bản nội bộ về cháu hướng dẫn cập nhật qua mạng luôn cho đỡ đi lại.",1,fake_gov_app
+"ban oi can bo phuong bao ai chua tich hop the ngan hang vao VNeID truoc [DATE] se bi khoa giao dich do, vao link [LINK] tai file apk ve cai roi bat quyen tro nang la xong luon trong [TIME] phut",1,fake_gov_app
+"Chào chị, em bên bảo hiểm xã hội hỗ trợ nhận tiền trợ cấp thất nghiệp trực tuyến. Chị cài ứng dụng VssID bản mới từ tệp APK tại [LINK] và cấp quyền đọc tin nhắn để hệ thống xác nhận tài khoản nhận tiền nhé.",1,fake_gov_app
+"Anh ơi hồ sơ thuế của anh có khoản hoàn [MONEY] nhưng bản app trên CH Play đang lỗi không nhận được, anh gỡ bản cũ đi rồi bấm [LINK] tải file APK chính thức em gửi qua zalo này cài lại nhé!",1,fake_gov_app
+"Cô ơi cô không cần ra phường xếp hàng đông đúc đâu, cháu gửi đường dẫn tải ứng dụng dịch vụ công ở [LINK] rồi, cô tải về cài đặt xong mở app ngân hàng quét mặt một cái là kích hoạt VNeID mức 2 ngay.",1,fake_gov_app
+"Thong bao tu Cong an phuong: Yeu cau cong dan dong bo thong tin CCCD va giay to xe trong ngay [DATE]. Ket ban zalo [PHONE] nhan tep APK ung dung dich vu cong de thao tac tai nha.",1,fake_gov_app
+"Chị ơi bước cuối để kích hoạt định danh mức 2 trên app vừa cài ở [LINK] là chị vào Cài đặt -> Hỗ trợ truy cập -> bật cho phép ứng dụng dịch vụ công kiểm soát màn hình nhé, xong là có dấu tích xanh luôn ạ.",1,fake_gov_app
+"Bác ơi cháu bên cơ quan thuế thông báo hộ nhà bác chưa cập nhật mã số thuế đất mới, bác bấm vào [LINK] cài ứng dụng thuế điện tử rồi nhập thông tin tài khoản ngân hàng liên kết để không bị khóa mã số thuế.",1,fake_gov_app
+"alo anh oi e can bo khu vuc, anh tai tep apk vneid tai [LINK] ve cai di roi mo app ngan hang xac thuc sinh trac hoc de lien ket tai khoan an sinh xa hoi nha, han chot la [TIME] hom nay do!",1,fake_gov_app
+"Chào cô, tôi là cán bộ tư pháp phường. Giấy tờ nhà đất của cô cần cập nhật số hóa qua cổng dịch vụ công tại [LINK], cô tải app về máy Android và bật quyền truy cập đầy đủ để tôi hỗ trợ nhập liệu từ xa.",1,fake_gov_app
+"Anh ơi bản VNeID anh đang dùng là bản cũ nên k tích hợp được giấy phép lái xe đâu, anh vào đường link [LINK] tải file APK bản mới nhất về cài đặt rồi cấp quyền trợ năng cho app chạy đồng bộ nhé.",1,fake_gov_app
+"Em yêu ơi, anh đã gửi về Việt Nam cho em một thùng quà gồm trang sức vàng, đồng hồ hiệu và [MONEY] tiền mặt để chúng ta xây dựng tương lai chung. Em giữ bí mật đừng kể với ai chờ nhận nhé ❤️",1,romance_scam
+"Chào chị, tôi là nhân viên hải quan sân bay. Kiện hàng quốc tế gửi từ nước ngoài cho chị đang bị tạm giữ vì máy soi phát hiện bên trong có ngoại tệ [MONEY] chưa khai báo. Chị đóng ngay [MONEY] phí thông quan vào stk [BANK_ACC]!",1,romance_scam
+"anh dang cong tac ngoai khoi gian khoan nen tai khoan ngan hang quoc te bi khoa tam thoi, em yeu ung truoc giup anh [MONEY] phi hai quan vao stk [BANK_ACC] de nhan thung qua roi thang sau anh ve vn bu lai gap doi cho em nhe 🥰",1,romance_scam
+"Chị ơi bên hãng vận chuyển quốc tế báo kiện quà của anh người yêu nước ngoài gửi về bị giữ lại vì thiếu thuế nhập khẩu [MONEY]. Chị chuyển gấp vào stk [BANK_ACC] trước [TIME] hôm nay nếu không kiện hàng sẽ bị tịch thu!",1,romance_scam
+"Em là người phụ nữ duy nhất anh tin tưởng trên đời này. Anh làm bác sĩ quân y ở vùng chiến sự không giữ tiền mặt được nên đã đóng thùng gửi toàn bộ tài sản [MONEY] về cho em giữ giùm, em nhận giúp anh nhé!",1,romance_scam
+"Thong bao hai quan san bay: Kien qua quoc te ma [NUMBER] gui cho ba co chua ngoai te trai phep. De tranh bi cong an xu ly hinh su, ba can chuyen gap [MONEY] phi chong rua tien vao stk [BANK_ACC] trong hom nay!",1,romance_scam
+"Em yêu đừng lo, anh muốn gọi video cho em lắm nhưng khu vực quân đội cấm mở camera vì bảo mật an ninh. Em cố gắng xoay [MONEY] đóng phí thông quan nhận kiện quà đi, trong đó có sẵn [MONEY] tiền mặt của anh rồi!",1,romance_scam
+"Chào cô, em là đại diện công ty chuyển phát nhanh quốc tế. Kiện quà từ Mỹ gửi về cho cô đã tới kho nhưng cần nộp [MONEY] phí kiểm định an ninh và thuế vào stk [BANK_ACC] mới giao tận nhà được ạ.",1,romance_scam
+"em oi anh sap ve viet nam cuoi em roi, anh gui truoc nhan kim cuong voi [MONEY] de em mua nha chuan bi cho hai dua minh. Lat nhan vien hai quan lien he thi em nop truoc it phi nhan giup anh nha ❤️",1,romance_scam
+"Chị ơi chị đã đóng [MONEY] thuế nhập khẩu rồi nhưng hải quan vừa kiểm tra thấy số ngoại tệ trong thùng quá lớn nên yêu cầu nộp thêm [MONEY] phí giấy phép chống rửa tiền vào [BANK_ACC] mới cho xuất kho chị ạ!",1,romance_scam
+"Bác ơi cháu bên hải quan gọi báo thùng quà bạn nước ngoài gửi tặng bác đã quá hạn lưu kho, bác chuyển nhanh [MONEY] phí bảo mật và vận chuyển quốc tế vào stk [BANK_ACC] kẻo [TIME] chiều nay bị niêm phong!",1,romance_scam
+"Tình yêu của anh ơi, anh đang bị kẹt ở sân bay nước ngoài vì mang theo vàng về thăm em mà chưa đủ tiền đóng thuế xuất cảnh. Em chuyển giúp anh [MONEY] vào stk đại lý [BANK_ACC] để anh lên máy bay về bên em ngay nhé!",1,romance_scam
+"chi oi nhan vien van chuyen quoc te nhan cho chi chua? Hom qua anh gui het tien tiet kiem vao kien qua do roi nen gio anh k con tien trong the, em thuong anh vay tam ban be dong [MONEY] phi thong quan nha em yeu!",1,romance_scam
+"Cảnh báo từ phòng hải quan: Nếu chị không thanh toán khoản phạt khai báo thiếu ngoại tệ [MONEY] vào tài khoản [BANK_ACC] trước [TIME], chúng tôi sẽ bàn giao hồ sơ kiện hàng cho cơ quan công an điều tra chị tội rửa tiền!",1,romance_scam
+"Chào em, anh là kỹ sư dầu khí ở châu Âu, từ ngày nói chuyện với em anh thấy cuộc sống có ý nghĩa hẳn. Anh muốn gửi tặng em một món quà bất ngờ từ nước ngoài gồm túi hiệu và [MONEY], em cho anh địa chỉ và sđt nhận nhé!",1,romance_scam
+"Chị ơi hồ sơ thông quan kiện hàng từ Anh của chị chỉ còn thiếu bước cuối đóng [MONEY] phí bảo hiểm vận chuyển nội địa vào stk [BANK_ACC] là xe chuyên dụng chở thẳng thùng quà đến cửa nhà chị trong [TIME] giờ ạ.",1,romance_scam
+"em yeu oi dung nghe nguoi nha noi linh tinh, ho ghen ti voi hanh phuc cua hai dua minh day. Em giu bi mat chuyen [MONEY] phi hai quan vao [BANK_ACC] di, nhan duoc qua la chung minh co du tien song sung tuc ca doi!",1,romance_scam
+"Tôi là cán bộ kiểm soát hải quan cửa khẩu. Kiện hàng từ nước ngoài gửi tên chị có [MONEY] tiền mặt chưa đóng thuế nhập khẩu. Chị vui lòng chuyển khoản [MONEY] vào stk thủ quỹ [BANK_ACC] để làm thủ tục giải phóng hàng.",1,romance_scam
+"Anh nhớ em nhiều lắm, ước gì bây giờ được ôm em. À bên giao hàng quốc tế vừa nhắn anh bảo kiện quà anh gửi tặng sinh nhật em bị kẹt phí thông quan [MONEY], em ứng trước giúp anh vào [BANK_ACC] nhé tình yêu của anh!",1,romance_scam
+"Chị ơi nếu chị không nhận kiện quà có ngoại tệ này thì cả người gửi bên nước ngoài là anh ấy cũng bị cảnh sát bắt giam đấy ạ! Chị chuyển gấp [MONEY] phí bảo lãnh hải quan vào stk [BANK_ACC] để cứu anh ấy đi chị!",1,romance_scam
+"Em oi anh la bac si dang cong tac theo du an Lien Hop Quoc, anh muon xin nghi phep ve VN tham em nhung can dong [MONEY] phi thay the nhan su. Em ck giup anh vao stk dai dien [BANK_ACC] roi anh ve tra gap doi cho em!",1,romance_scam
+"Thông báo vận đơn quốc tế [NUMBER]: Kiện hàng quà tặng giá trị cao gửi cho quý khách đang chờ nộp [MONEY] thuế nhập khẩu và phí lưu kho. Thanh toán ngay qua stk [BANK_ACC] trước [DATE] để nhận hàng.",1,romance_scam
+"Cô ơi anh kỹ sư nước ngoài bảo cháu nhắn riêng cho cô là thùng quà [MONEY] đã về tới sân bay rồi, cô tranh thủ ra ngân hàng chuyển [MONEY] phí thông quan vào [BANK_ACC] đừng để con cháu biết kẻo phiền phức ạ.",1,romance_scam
+"Em yêu ơi tim anh đau quá khi thấy em phải lo lắng, anh hứa sau khi xong hợp đồng ở nước ngoài tuần sau anh bay về cưới em liền. Giờ em cố đóng nốt [MONEY] phí kiểm định chống rửa tiền vào [BANK_ACC] để lấy thùng quà về nhé!",1,romance_scam
+"chao chi, cong ty giao nhan quoc te thong bao kien qua cua chi da qua buoc hai quan nhung phat sinh them [MONEY] phi niem phong an toan ngoai te. Chi chuyen nhanh vao stk [BANK_ACC] trong [TIME] gio nhe!",1,romance_scam
+"Em là định mệnh của đời anh. Anh gửi về cho em chiếc hộp khóa mật mã chứa toàn bộ vàng và [MONEY] phòng khi anh đi làm nhiệm vụ xa có chuyện gì. Em chỉ cần thanh toán [MONEY] phí vận chuyển ngoại giao vào [BANK_ACC] thôi nhé.",1,romance_scam
+"Chị ơi sếp bên hải quan bảo em nhắc chị: khoản [MONEY] thuế nhập khẩu chị vừa chuyển mới đủ một nửa giá trị kiện hàng, chị bổ sung nốt [MONEY] vào [BANK_ACC] trước [TIME] để bên em cho xe giao hàng luôn trong ngày.",1,romance_scam
+"alo bac oi thung qua tu nuoc ngoai cua nguoi ban bac gui ve bi giu o san bay vi co tien do la ben trong, bac nop [MONEY] phi hop thuc hoa ngoai te vao stk [BANK_ACC] de nhan qua ngay hom nay nhe!",1,romance_scam
+"Anh chưa bao giờ yêu ai sâu đậm như em đâu. Tài khoản ngân hàng nước ngoài của anh đang bị lỗi chuyển tiền về VN, em tạm ứng [MONEY] đóng phí hải quan nhận món quà cưới anh gửi về trước nhé, mãi yêu em ❤️",1,romance_scam
+"Kính báo khách hàng: Kiện quà quốc tế mã [NUMBER] có chứa trang sức và tiền mặt cần xác nhận chủ sở hữu bằng cách chuyển [MONEY] phí giải phóng hàng hóa vào stk [BANK_ACC] trước [TIME] ngày [DATE].",1,romance_scam
+"Mẹ ck cho con [MONEY] đóng học phí kỳ này nha, nhận được thì nhắn lại cho mẹ yên tâm.",0,normal
+"Tối nay nhớ chuyển tiền điện nước tháng này cho chị nhé, hết tổng cộng [MONEY] đấy em.",0,normal
+"Ê mày ơi bill lẩu tối qua chia đều mỗi đứa [MONEY] nha, stk tao đây [BANK_ACC] ck lúc nào rảnh cũng đc 😂",0,normal
+"bo vua gui [MONEY] vao the cho con mua sach voi dong tien nha tro roi do, dung tieu hoang nha con",0,normal
+"Chị ơi em gửi lại [MONEY] tiền mua trà sữa lúc trưa chị trả hộ cả phòng nhé, em vừa ck vào stk [BANK_ACC] của chị rồi ạ.",0,normal
+"Nay lãnh lương rồi mày gửi lại tao [MONEY] hôm bữa đi Đà Lạt tao ứng trước nha, stk cũ [BANK_ACC] ấy.",0,normal
+"Anh ơi lát ghé siêu thị mua sữa cho con nhé, em vừa bắn [MONEY] sang tài khoản anh rồi đó ❤️",0,normal
+"Phong minh thang nay tien nha [MONEY] cong tien dien nuoc [MONEY], may ck cho co chu nha ho tao luon nha toi ve tao gui tien mat",0,normal
+"Cô chủ nhà ơi cháu vừa chuyển khoản [MONEY] tiền phòng tháng [DATE] vào stk [BANK_ACC] của cô rồi ạ, cô kiểm tra giúp cháu nhé!",0,normal
+"Mọi người ơi tiền sân cầu lông hôm nay mỗi người [MONEY] nhé, ai ck thì gửi qua [BANK_ACC] ghi tên hộ mình để mình tick danh sách.",0,normal
+"Me oi thang nay con gui biếu bo me [MONEY] mua hoa qua voi thuoc bo uong nha, bo me nhan duoc chua a?",0,normal
+"Ê tiền vé xem phim tối nay [MONEY] tao đặt trước rồi nha, lát gặp nhau đưa tiền mặt hoặc ck sang [BANK_ACC] đều oke.",0,normal
+"Anh ơi chiều nay nhớ đóng tiền học thêm tiếng Anh cho bé nha, cô giáo nhắn học phí tháng này là [MONEY] đó.",0,normal
+"Chị ơi em nhận được [MONEY] chị chuyển rồi ạ, em cảm ơn chị nhiều nha, cuối tuần em mang bánh qua biếu chị!",0,normal
+"Tụi mình góp quỹ lớp [MONEY]/bạn để mua quà 20/11 tặng cô chủ nhiệm nha cả lớp, chuyển về stk lớp trưởng [BANK_ACC] trước ngày [DATE].",0,normal
+"ba oi chau vua ck [MONEY] cho me mua yen sao ve bieu ba roi, ba nho an deu cho khoe nha ba 🥰",0,normal
+"Mày ơi trưa nay tao quên mang ví, mày trả hộ tao suất cơm [MONEY] lát lên văn phòng tao ck trả liền.",0,normal
+"Vợ ơi anh mới chuyển [MONEY] tiền sinh hoạt tháng này vào tài khoản vợ rồi nhé, tháng này có thưởng nên dư ra một ít vợ mua đồ đẹp đi!",0,normal
+"chi oi tien dat hang chung quan ao dot truoc cua chi het [MONEY], chi ck giup e vao stk [BANK_ACC] cua e nha, hang ve e mang qua nha chi",0,normal
+"Ê nhóm mình tổng kết tiền chuyến đi Vũng Tàu rồi nha: mỗi đứa đóng thêm [MONEY] nữa là đủ, gửi vào stk [BANK_ACC] giúp thủ quỹ với!",0,normal
+"Bố ơi tháng này con đóng bảo hiểm y tế ở trường hết [MONEY], hôm nào rảnh bố chuyển cho con nha không vội đâu cuối tuần hạn đóng lận.",0,normal
+"Em ơi anh chuyển lại [MONEY] hôm qua em mua giúp anh thùng bia rồi đấy, check tài khoản xem tinh tinh chưa nhé.",0,normal
+"Chị ơi em gửi [MONEY] tiền mua chung sầu riêng nha, chị nhận được thì báo em chiều em ghé lấy về ăn 🤤",0,normal
+"may oi cuoi thang roi nhac nhe vu [MONEY] tien nha hang hom sinh nhat tao nha haha, stk [BANK_ACC] luc nao co luong ck cung dc",0,normal
+"Mẹ ơi con vừa trả góp xong tiền laptop tháng này [MONEY] rồi, từ tháng sau đỡ hẳn một khoản nhẹ đầu ghê!",0,normal
+"Cả nhà ơi tiền cúng giỗ ông nội cuối tuần này mỗi anh chị em góp [MONEY] nhé, ai tiện thì chuyển vào stk chị cả [BANK_ACC] để chị đi chợ sớm.",0,normal
+"Anh ơi phí quản lý chung cư với tiền gửi xe tháng [DATE] là [MONEY], tối anh về thanh toán trên app cư dân nha kẻo quên.",0,normal
+"ban oi minh gui lai [MONEY] tien cafe sang nay nhe, nay minh di voi quen gui tien mat, minh ck qua stk [BANK_ACC] ban gui roi do",0,normal
+"Con ơi mẹ chuyển [MONEY] cho con mua áo ấm đấy, ngoài Hà Nội nghe bảo sắp trở lạnh rồi mặc ấm vào nha con.",0,normal
+"Ê tao vừa đặt hộ mày 2 vé xe khách về quê Tết hết [MONEY], mày rảnh thì ck vào [BANK_ACC] giùm tao nha.",0,normal
+"Chị ơi tiền ăn trưa cả tuần của phòng mình hết [MONEY]/người, mọi người chuyển khoản cho em vào stk [BANK_ACC] trước chiều thứ 6 nha ạ.",0,normal
+"Chú ơi cháu gửi lại chú [MONEY] tiền sửa xe hôm bữa chú trả giùm cháu ạ, cháu chuyển vào tài khoản của chú rồi chú kiểm tra nhé.",0,normal
+"Anh ơi tiền mạng wifi nhà mình tháng này hết [MONEY], em đóng trước rồi nha lát anh cộng vào sổ chi tiêu chung giúp em.",0,normal
+"may oi tao con no may [MONEY] tien tra sua hom thu 3 dung k, cho tao xin lai stk de tao ck tra cho khoi quen",0,normal
+"Mẹ ơi con vừa nhận được [MONEY] mẹ gửi rồi ạ, con cảm ơn mẹ nhiều lắm, con sẽ chi tiêu tiết kiệm ạ ❤️",0,normal
+"Các bạn ơi tiền áo đồng phục lớp là [MONEY]/cái nha, bạn nào đăng ký size xong thì đóng trực tiếp hoặc ck vào stk [BANK_ACC] của mình nhé.",0,normal
+"Em ơi tháng này anh bận đi công tác nên em đóng hộ anh tiền điện ở nhà cho bố mẹ nha, hết [MONEY] anh vừa chuyển qua cho em rồi.",0,normal
+"chi oi cho e hoi tien nuoc uong binh thang nay phong minh het bn vay a, de e ck gop luon vao stk [BANK_ACC] cho tien",0,normal
+"Ê mày ơi hôm qua đi hát karaoke tổng bill [MONEY], chia 6 người mỗi đứa [MONEY] nha. Stk tao [BANK_ACC], nội dung ghi tên tụi bây hộ tao với!",0,normal
+"Bác ơi cháu vừa chuyển [MONEY] tiền mua 2 yến gạo quê bác gửi lên rồi ạ, gạo dẻo ngon lắm bác ơi cả nhà cháu khen quá trời!",0,normal
+"Vợ ơi nhớ nhắc anh đóng tiền học mẫu giáo cho cu Tí nha, hạn đóng là ngày [DATE] hết [MONEY] đúng không em?",0,normal
+"ban oi to vua ck [MONEY] tien chia doi mua tai khoan spotify family roi nha, ban check thu xem nhan duoc chua",0,normal
+"Mẹ ơi cuối tuần con về quê không cần mẹ gửi tiền lên đâu, tháng này con đi làm thêm đủ tiêu rồi mẹ giữ lại mà ăn uống tẩm bổ nha.",0,normal
+"Anh ơi bên kế toán vừa chuyển khoản lương tháng này [MONEY] rồi kìa, check app ngân hàng xem về chưa anh!",0,normal
+"Chị ơi hôm nay em gửi chị [MONEY] tiền mua thuốc bổ cho bà ngoại nhé, có thiếu bao nhiêu chị cứ bảo em bù thêm ạ.",0,normal
+"may oi cho t muon [MONEY] mua banh mi sang cai, quen rut tien mat roi, lat vao lop t ck tra may luon qua stk [BANK_ACC]",0,normal
+"Cả nhóm ơi tiền mua hoa quả thăm bạn mới sinh em bé mỗi đứa [MONEY] nha, ai chuyển khoản thì gửi về [BANK_ACC] giúp mình để chiều nay đi mua luôn.",0,normal
+"Bố ơi con chuyển [MONEY] vào tài khoản bố để bố mua phân bón với giống cây nhé, hôm nào rảnh bố ra cây ATM rút giúp con.",0,normal
+"Em ơi chị vừa ck [MONEY] trả tiền son em mua hộ bên Nhật rồi nhé, cảm ơn cô em gái nhiều lắm luôn 😘",0,normal
+"Anh ơi tiền gửi xe tháng ở bãi tăng lên [MONEY] rồi ạ, mai em đưa tiền mặt hay anh chuyển khoản thẳng cho bác chủ bãi luôn?",0,normal
+"tao vua ck [MONEY] tien chia phong homestay cho may roi do, nho kiem tra nha keo toi mai quen mat tieu haha",0,normal
+"Chị ơi tổng đơn bánh trung thu chị đặt giúp người nhà hết [MONEY], khi nào chị nhận bánh kiểm tra đủ rồi chuyển khoản cho em cũng được ạ.",0,normal
+"Mẹ ơi con mới đóng học phí học kỳ 2 hết [MONEY] rồi, biên lai nhà trường gửi về email con chụp gửi mẹ xem nè.",0,normal
+"Ê mày ơi tiền vé concert tao săn được cho mày rồi nha, hết [MONEY], mày chuyển về stk [BANK_ACC] giùm tao để tao trả thẻ tín dụng sớm.",0,normal
+"Chú ơi tiền mừng cưới anh họ cháu gửi nhờ chú đưa giùm [MONEY] nhé, cháu vừa chuyển khoản cho cô rồi ạ tại đợt này cháu bận thi không về được.",0,normal
+"chi oi e gui lai [MONEY] tien an vat chieu nay nha, e chuyen vao tai khoan cu [BANK_ACC] cua chi roi do a",0,normal
+"Anh ơi tháng này tiền gas với tiền rác hết [MONEY], em ghi vào bảng chi tiêu gia đình rồi đó tối anh xem lại nha.",0,normal
+"Bạn ơi mình vừa chuyển [MONEY] tiền đặt cọc thuê váy kỷ yếu rồi nhé, bạn xác nhận giúp mình để thứ 7 này mình ghé thử đồ ạ.",0,normal
+"Bà ơi cháu gửi mẹ mang về biếu bà [MONEY] mua quà bánh ăn Tết sớm, bà đừng cất kỹ quá cứ lấy ra tiêu cho thoải mái nhé bà!",0,normal
+"may oi chia tien nuong toi qua di, mot dua [MONEY] nhe, ck vao stk [BANK_ACC] gium tao voi sap het tien an cuoi thang roi huhu 😂",0,normal
+"Em ơi anh nhận được [MONEY] tiền khách thanh toán đơn hàng sáng nay rồi, lát em xuất hóa đơn gửi anh nhé.",0,normal
+"Mẹ ơi con quên đóng tiền điện ở phòng trọ nên chủ nhà vừa nhắc, mẹ tạm ứng cho con [MONEY] nha thứ 5 có lương làm thêm con gửi lại mẹ liền.",0,normal
+"Chị ơi quỹ công đoàn phòng mình tháng này mỗi người đóng [MONEY] nhé, mọi người chuyển vào stk [BANK_ACC] giúp em trước ngày [DATE] ạ.",0,normal
+"Anh ơi em mới trả hết khoản vay mua xe trả góp rồi nhẹ cả người! Tháng cuối đóng [MONEY] là xong sạch nợ nần luôn.",0,normal
+"ban oi nay di cho mua do nau lau het [MONEY], chia 4 nguoi la moi dua [MONEY] nha, lat an xong tinh tien sau cung dc",0,normal
+"Bố ơi con vừa chuyển [MONEY] cho bố đóng tiền bảo hiểm xe máy và đăng kiểm đợt này nhé, bố kiểm tra tin nhắn ngân hàng xem về chưa ạ.",0,normal
+"Ê mày ơi tao chuyển nhầm dư cho mày [MONEY] tiền cơm trưa rồi kìa haha, lát mua tao ly cà phê sữa đá coi như trừ luôn nha!",0,normal
+"Chị ơi tiền học múa của bé tháng này là [MONEY], em đóng trực tiếp cho cô ở trung tâm lúc chiều đón bé rồi chị yên tâm nha.",0,normal
+"Anh ơi mai anh nhớ chuyển [MONEY] cho xưởng mộc để họ giao tủ quần áo đúng hẹn ngày [DATE] nha anh.",0,normal
+"me oi con vua ck [MONEY] vao tk cua me de me mua qua sang tham bac bi om, me bao con gui loi hoi tham bac voi nha",0,normal
+"Mọi người ơi ai đăng ký đi dã ngoại cuối tuần với công ty thì chuyển [MONEY] tiền thuê xe vào stk [BANK_ACC] của phòng hành chính trước [TIME] chiều mai nhé.",0,normal
+"Ê tao mới ck trả mày [MONEY] hôm bữa đi siêu thị mua đồ chung rồi đó, nhận được nhắn tao tiếng nha.",0,normal
+"Chị ơi bên tiệm hoa báo bó hoa mừng khai trương [MONEY], em chuyển khoản trước cho họ rồi nha chị chia đôi với em là [MONEY] ạ.",0,normal
+"Em ơi anh chuyển [MONEY] sang tài khoản em để đóng tiền điện nước với mua đồ ăn tuần này nhé, cuối tuần anh về mình đi ăn ngoài đổi gió.",0,normal
+"ban oi minh gui [MONEY] tien mua chung khoa hoc tieng anh roi nha, ban kiem tra tai khoan [BANK_ACC] xem nhan duoc chua",0,normal
+"Mẹ ơi tiền học phí vẽ của em út tháng này [MONEY] con vừa chuyển khoản cho cô giáo rồi, mẹ khỏi phải chạy ra đóng nữa nha.",0,normal
+"Anh ơi tiền sửa máy lạnh hôm nay hết [MONEY], bác thợ vệ sinh sạch sẽ lắm em trả tiền mặt cho bác luôn rồi.",0,normal
+"Chị ơi em gửi [MONEY] tiền góp mua quà sinh nhật sếp nha, em vừa ck vào stk [BANK_ACC] của chị kèm lời nhắn rồi ạ.",0,normal
+"may oi nho tra tao [MONEY] tien ve da banh hom chu nhat nha, luon tien dat san tuan nay luon di may",0,normal
+"Cô ơi cháu gửi cô [MONEY] tiền học thêm tháng [DATE] của bé ạ, cháu chuyển vào stk [BANK_ACC] của cô giống mấy tháng trước nhé cô.",0,normal
+"Vợ ơi anh vừa đóng tiền học phí cả kỳ cho hai đứa hết [MONEY] rồi, có biên lai điện tử anh gửi qua zalo vợ lưu lại nha.",0,normal
+"Bạn ơi tổng tiền photo tài liệu ôn thi của cả nhóm là [MONEY], chia ra mỗi đứa có [MONEY] thôi lát gặp đưa tiền mặt cho tiện.",0,normal
+"chi oi e vua ck [MONEY] mua 2 kg cha muc chi gom chung a, khi nao hang len chi nhan e qua lay nhe!",0,normal
+"Bố ơi tiền làm lại mái tôn ở quê hết bao nhiêu thế ạ, bố nhắn con số tiền để cuối tuần con chuyển về phụ bố mẹ một nửa nhé.",0,normal
+"Ê mày ơi tao đặt hộ mày hộp bánh tráng trộn [MONEY] rồi nè, lát shipper tới mày ra cổng lấy xong bắn tiền qua stk [BANK_ACC] cho tao nha.",0,normal
+"Anh ơi tiền trả góp tủ lạnh tháng này đến hạn ngày [DATE] là [MONEY], em vừa thanh toán xong qua app ngân hàng rồi anh khỏi lo nhé.",0,normal
+"Mẹ ơi con gửi [MONEY] về cho mẹ may bộ áo dài mới mặc đi đám cưới anh họ tháng sau nha, mẹ chọn màu nào tươi tươi ấy 🥰",0,normal
+"ban oi cho minh xin stk minh ck [MONEY] tien mua sach cu ban pass lai cho minh voi a, cam on ban nhieu!",0,normal
+"Chị ơi tiền đặt cọc bàn tiệc tất niên nhà hàng là [MONEY], sếp bảo em ứng trước rồi tuần sau kế toán hoàn lại cho em sau ạ.",0,normal
+"Anh ơi hôm qua anh quên không tính tiền xăng chia đôi, để em ck thêm [MONEY] vào stk [BANK_ACC] cho anh nhé không ngại lắm.",0,normal
+"Me oi con het tien an roi huhu, thang nay dong nhieu tien tai lieu qua, me cuu tro con [MONEY] voi sang thang con nhan hoc bong con tiet kiem lai 🥺",0,normal
+"Cả phòng ơi trưa nay đặt bún đậu hết tổng [MONEY], mình vừa gửi bảng chia tiền lên nhóm rồi mọi người ck vào [BANK_ACC] giúp mình nha.",0,normal
+"Em ơi anh chuyển [MONEY] tiền mua vé máy bay về quê cho cả nhà rồi nhé, em check lại đúng tên với ngày bay [DATE] chưa kẻo sai.",0,normal
+"chi oi e gui lai [MONEY] tien thuoc ho chi mua giup e sang nay nhe, uong vao thay do rat co han luon cam on chi nhieu a!",0,normal
+"Mày ơi hôm nay ngân hàng tao bảo trì không chuyển được, để sáng mai tao ck trả mày [MONEY] tiền vé xem bóng đá nha đừng giục haha.",0,normal
+"Cô ơi nhà cháu gửi tiền quỹ khuyến học của xóm [MONEY] nhé, cháu chuyển vào tài khoản cô tổ trưởng [BANK_ACC] luôn được không cô?",0,normal
+"Anh ơi em mới nhận được tiền thưởng dự án [MONEY] nè! Tối nay em khao anh đi ăn buffet hải sản ăn mừng nhé 🎉",0,normal
+"ban oi tien mua chung qua chia tay dong nghiep la [MONEY]/nguoi nha, ai ck thi gui qua stk [BANK_ACC] minh ghi chu lai cho ro rang",0,normal
+"Bố ơi tháng này con trích [MONEY] bỏ vào sổ tiết kiệm gửi chung cho gia đình rồi nha, mỗi tháng để dành một ít cho yên tâm.",0,normal
+"Chị ơi em vừa ck [MONEY] tiền mua dầu gội chị xách tay về giúp em rồi ạ, cảm ơn chị nhiều cuối tuần em mời chị cafe nhé!",0,normal
+"Sáng nay đi làm qua ngã tư thấy công an giao thông đứng đông lắm, hình như đang kiểm tra nồng độ cồn với mũ bảo hiểm đó mày đi cẩn thận nha.",0,normal
+"Mẹ ơi trên tivi thời sự tối qua mới nói vụ giả danh công an gọi điện lừa đảo người già đó, ai gọi số lạ đòi chuyển tiền mẹ cứ cúp máy ngay đừng tin nhé!",0,normal
+"Ê mày ơi có mã giảm giá shopee nào áp được cho đơn [MONEY] không cho tao xin với, đang tính mua cái tai nghe mới.",0,normal
+"Chị ơi cho em xin mã số bàn bên quán lẩu với ạ, em tới cổng rồi mà tìm không thấy mọi người ngồi khu nào.",0,normal
+"nay minh tu ra cong an phuong lam dinh danh muc 2 VNeID nhanh lam, mang moi cccd gan chip voi dien thoai ra can bo ho tro 15 phut la xong luon",0,normal
+"Bạn ơi mình gửi mã đơn hàng [NUMBER] mình vừa đặt trên web chính hãng nhé, lát bạn kiểm tra giúp mình xem đã đóng gói chưa ạ.",0,normal
+"Mày ơi pass wifi quán cafe này là gì thế, nãy nhân viên đọc mã wifi mà tao quên khuấy mất tiêu rồi 😂",0,normal
+"Anh ơi chiều nay ra trực tiếp chi nhánh ngân hàng làm lại thẻ ATM với cập nhật sinh trắc học đi anh, làm ở quầy có nhân viên hỗ trợ cho chắc ăn.",0,normal
+"Ba oi hom qua ba ra phuong dang ky tam tru cho chau xong chua a? Chu cong an khu vuc bao mang giay to ra truc tiep cho de lam dung k ba?",0,normal
+"Chị ơi xuất hóa đơn VAT ăn trưa tiếp khách cho em xin mã số thuế công ty mình với, em quên lưu trong máy rồi ạ.",0,normal
+"Sáng nay đường Nguyễn Trãi kẹt cứng vì công an đang phân luồng gần khu vực có sự kiện, mọi người đi đường vòng cho đỡ trễ giờ làm nhé.",0,normal
+"Ê mày xem tin tức hôm nay chưa, công an vừa triệt phá nguyên ổ lừa đảo bắt cóc online ở biên giới đó, nghe mà rùng mình luôn!",0,normal
+"Em ơi gửi chị link bài báo nấu bún bò Huế lúc sáng em kể với, chị muốn lưu lại cuối tuần nấu cho cả nhà ăn.",0,normal
+"Anh ơi em vừa mua vé xem phim suất [TIME] tối nay rồi, em gửi mã vé [NUMBER] qua zalo để lát ra rạp anh quét máy in vé trước nha.",0,normal
+"chi oi tren app grabfood dang co ma giam [MONEY] cho don tra sua kia, phong minh dat chung de ap ma cho re di chi oi!",0,normal
+"Bố ơi app VNeID bố chỉ tải trên App Store hoặc CH Play thôi nhé, tuyệt đối không bấm link lạ người ta gửi qua zalo tải file APK đâu ạ.",0,normal
+"Mày ơi mã lớp học phần tiếng Anh học kỳ này của tụi mình là [NUMBER] đúng không, tao đang đăng ký tín chỉ mà sợ chọn nhầm lớp quá.",0,normal
+"Chiều nay em phải ghé phòng công chứng gần tòa án nhân dân quận để lấy bản sao giấy tờ nhà đất, tầm [TIME] em mới quay lại văn phòng nha sếp.",0,normal
+"Anh ơi thẻ tín dụng ngân hàng em sắp hết hạn rồi, hôm qua em gọi tổng đài mặt sau thẻ họ bảo tuần sau ra chi nhánh nhận thẻ mới.",0,normal
+"ban oi minh gui link google form khao sat do an tot nghiep o [LINK] nha, ban ranh bo ra 2 phut dien giup minh voi, cam on ban nhieu lam!",0,normal
+"Hôm nay đi qua cổng viện kiểm sát thấy đang sửa đường bụi mù mịt, tối về nhớ đi đường khác nha em.",0,normal
+"Chị ơi mã vận đơn Shopee [NUMBER] em đặt hộp phấn trang điểm đã về tới kho quận mình rồi, chắc chiều nay giao tới đó ạ.",0,normal
+"Mẹ ơi đợt này kế toán công ty con làm quyết toán thuế thu nhập cá nhân cho cả phòng luôn, con đỡ phải tự mày mò điền tờ khai.",0,normal
+"Ê tao vừa đọc vụ rửa tiền trên báo kinh tế mà thấy số tiền khủng khiếp thật, toàn hàng nghìn tỷ đồng nghe choáng váng luôn mày ạ.",0,normal
+"Cô ơi mã học sinh của bé nhà cháu là [NUMBER] ạ, cháu vừa nộp phiếu đăng ký ăn bán trú tháng sau trên cổng trường rồi ạ.",0,normal
+"Anh ơi quán ăn tối nay em gửi địa chỉ trên Google Maps ở [LINK] nha, anh cứ đi theo chỉ đường là tới tận bãi gửi xe luôn.",0,normal
+"chi oi cho e xin ma giam gia lazada hom sale [DATE] voi, e san tu sang ma toan het luot su dung huhu 😭",0,normal
+"Hôm nay công an xã xuống tận nhà văn hóa thôn phát tờ rơi tuyên truyền phòng chống lừa đảo qua mạng cho các cụ nghe hay lắm con ạ.",0,normal
+"Mày ơi tra phạt nguội trên web chính thức của cục cảnh sát giao thông đi, bữa trước tao tưởng bị dính đèn đỏ mà tra xong thấy sạch bóng mừng ghê!",0,normal
+"Em ơi mã đặt phòng khách sạn ở Đà Nẵng của gia đình mình là [NUMBER] nhé, lát check-in em đưa mã này kèm CCCD cho lễ tân là được.",0,normal
+"Ngân hàng chỗ anh làm việc chuyên nghiệp ghê, sáng anh ra quầy mất có 10 phút là mở khóa lại thẻ bị quên mã PIN ngay.",0,normal
+"ban oi gui minh link shop ban ao khoac hom qua ban mac voi, nhin form dep qua minh tinh dat 1 cai mac mua dong",0,normal
+"Bác ơi cháu vừa xem thời sự thấy bảo dạo này hay có bọn giả danh điện lực dọa cắt điện, nhà mình đóng tiền điện tự động qua ngân hàng rồi nên bác đừng nghe số lạ nhé.",0,normal
+"Chị ơi mã bệnh nhân của mẹ em là [NUMBER], sáng mai [TIME] em đưa mẹ tới quầy đăng ký tái khám theo lịch hẹn bác sĩ dặn ạ.",0,normal
+"Ê mày ơi tao mở thẻ tín dụng mới được hoàn tiền khi mua siêu thị thích phết, nhưng phải nhớ ngày sao kê trả đúng hạn kẻo mất lãi.",0,normal
+"Anh ơi mã đặt chỗ vé máy bay chiều về ngày [DATE] là [NUMBER] nhé, tối nay [TIME] mở check-in online em làm thủ tục chọn chỗ ngồi luôn cho cả nhà.",0,normal
+"chi oi co ma khuyen mai highland k cho e xin 1 ma mua 1 tang 1 chieu nay uong cho tinh tao lam bao cao voi a ☕",0,normal
+"Tháng này hạn nộp báo cáo thuế quý của công ty là ngày [DATE], chị kế toán nhắc mọi người gom hết hóa đơn ăn uống tiếp khách đưa trước thứ 5 nha.",0,normal
+"Hôm qua xóm mình có chú công an khu vực đi kiểm tra phòng cháy chữa cháy từng nhà trọ, nhắc mọi người mua thêm bình cứu hỏa mi ni để phòng thân.",0,normal
+"Bạn ơi mã đơn hàng mình đặt mua đôi giày trên app chính hãng là [NUMBER], bạn check xem đã giao cho đơn vị vận chuyển chưa giúp mình nhé.",0,normal
+"Mày ơi tao mới cài app VNeID từ CH Play xong, tích hợp được bằng lái xe với thẻ bảo hiểm y tế tiện thật sự đi đường đỡ phải mang nhiều giấy tờ.",0,normal
+"Anh ơi em vừa tạo nhóm zalo gia đình mới, em gửi link mời [LINK] anh bấm vào tham gia rồi kéo thêm cô chú vào cho đông vui nhé.",0,normal
+"Me oi tren nhom khu pho cong an phuong vua dang canh bao tro gia danh shipper bat huy the hoi vien do, me doc ky de tranh nha me!",0,normal
+"Chị ơi mã bưu chính phường mình là [NUMBER] đúng không ạ? Em đang điền thông tin nhận thư bảo đảm từ trường đại học gửi về.",0,normal
+"Tối qua xem phim hình sự Việt Nam có mấy anh công an điều tra phá án hay cuốn dã man, mày xem tập mới nhất chưa?",0,normal
+"Em ơi quét mã QR trên bàn để xem menu với gọi món luôn đi, quán này giờ không dùng menu giấy nữa đâu hiện đại ghê.",0,normal
+"ban oi ma phong hop zoom chieu nay la [NUMBER] nha, dung [TIME] ca nhom vao trao doi bai thuyet trinh luon",0,normal
+"Anh ơi sáng nay app ngân hàng thông báo bảo trì hệ thống từ [TIME] đến [TIME] đêm nay nên em tranh thủ chuyển tiền nhà trước rồi nha.",0,normal
+"Chị ơi em gửi link album ảnh cưới của anh chị trên Google Drive ở [LINK] nhé, ảnh đẹp lung linh luôn cả nhà xem thích mê!",0,normal
+"Mày ơi hôm nay đi làm hộ chiếu trực tiếp trên cổng dịch vụ công quốc gia nhanh vãi, nhận kết quả gửi về tận nhà luôn không phải xếp hàng dài.",0,normal
+"Bác ơi cháu xem sổ bảo hiểm xã hội trên app VssID tải từ kho ứng dụng chính thức thấy công ty đóng đủ tháng cho cháu rồi, tiện quá bác ạ.",0,normal
+"Ê mày có mã giảm giá đặt xe đi sân bay không, sáng mai [TIME] tao bay sớm mà đặt xe giờ đó giá hơi cao.",0,normal
+"Chị ơi mã căn hộ nhà mình là [NUMBER], lát bác thợ lắp mạng tới chị đọc số phòng này để bác lên đúng tầng nhé.",0,normal
+"Hôm nay tòa án xét xử công khai vụ tranh chấp đất đai ở đầu phố nên dân kéo ra xem đông nghịt, kẹt xe mãi mới đi qua được.",0,normal
+"Em ơi gửi anh link tài liệu họp chiều nay trên Drive với, sáng giờ anh tìm trong mail mãi không thấy file đó đâu.",0,normal
+"me oi nay con ra ngan hang mo them so tiet kiem gui gop hang thang roi, nhan vien ngan hang tu van nhiet tinh lam",0,normal
+"Mày ơi mã voucher buffet hôm bữa mua chung còn hạn tới [DATE] lận, cuối tuần này tụi mình đi ăn luôn kẻo quên mất phí lắm!",0,normal
+"Chị ơi em vừa đặt đơn đồ ăn trưa trên ShopeeFood, mã đơn [NUMBER], tầm [TIME] nữa có món em gọi chị xuống sảnh lấy chung nhé.",0,normal
+"Anh ơi hôm nay đài báo có nhiều vụ giả danh nhân viên ngân hàng lừa lấy mã OTP, anh nhớ dặn ông bà ở quê tuyệt đối không đọc mã gì cho ai nha.",0,normal
+"Bạn ơi cho mình xin mã số sinh viên của bạn để mình ghi vào danh sách nhóm làm bài tập lớn nộp cho thầy tối nay với.",0,normal
+"chi oi cai link [LINK] ban tinh cong thang nay chi gui bi khoa quyen xem roi, chi mo quyen truy cap cho e xem voi a",0,normal
+"Sáng nay tao mang xe đi bấm biển số ở trụ sở công an huyện, may bốc được số tiến đẹp phết chiều nay khao mày chầu cà phê nha 😂",0,normal
+"Em ơi mã số thuế cá nhân của anh tra trên web tổng cục thuế ra ngay lập tức, anh vừa gửi ảnh chụp sang cho em điền hồ sơ nhân sự rồi đó.",0,normal
+"Mẹ ơi mã vé tàu hỏa về quê dịp lễ con lưu trong tin nhắn rồi, hôm ra ga chỉ cần mở mã vạch trên điện thoại cho nhân viên soát vé quét thôi.",0,normal
+"Ê mày ơi mã giảm giá phim rạp tuần này hết rồi à, sao tao nhập mã [NUMBER] mà app cứ báo không hợp lệ thế nhỉ?",0,normal
+"Chị ơi bên ngân hàng gửi thông báo phí thường niên thẻ tín dụng năm nay được miễn vì mình chi tiêu đủ hạn mức rồi, thích quá chị ơi!",0,normal
+"Anh ơi chiều nay anh nhớ ghé công an phường lấy lại giấy hẹn trả thẻ căn cước mới cho bé lớn nha, đúng ngày hẹn [DATE] rồi đó.",0,normal
+"ban oi minh gui link video huong dan lam banh flan o [LINK] ne, lam theo cong thuc nay min khong bi ro ngon cuc ky!",0,normal
+"Hôm qua nghe hàng xóm kể suýt bị lừa mất tiền vì cái chiêu trúng thưởng bắt đóng phí vận chuyển, may mà con gái bác ấy biết cản kịp.",0,normal
+"Em ơi mã số tủ gửi đồ ở siêu thị anh vừa cất là số [NUMBER] nhé, lát mua xong ra quầy lấy balo kẻo anh lại quên.",0,normal
+"Chị ơi cho em xin mã định danh lớp học trực tuyến tối nay với ạ, em vào muộn vài phút nên sợ không mở được phòng.",0,normal
+"may oi nay di duong nho bat xi nhan can than nha, doan cau vuot dang co may anh canh sat giao thong dung chot do",0,normal
+"Mẹ ơi thẻ ngân hàng của mẹ bị mờ số rồi, cuối tuần con chở mẹ ra trực tiếp ngân hàng gần chợ đổi phôi thẻ chip mới cho dễ rút tiền.",0,normal
+"Anh ơi mã đơn hàng mua sách giáo khoa cho con trên Tiki là [NUMBER], em thanh toán trước rồi nên khi nào giao tới nhà anh chỉ việc nhận thôi.",0,normal
+"Chị ơi em mới đọc bài phân tích trên báo về thủ đoạn lừa đảo đầu tư tiền ảo, nhiều người ham lãi suất cao nên mất sạch tiền tiết kiệm khổ ghê.",0,normal
+"Bạn ơi pass mở khóa cửa phòng họp là mã [NUMBER] nhé, bạn lên trước cứ bấm mở cửa bật máy lạnh sẵn giúp mình.",0,normal
+"Em ơi gửi chị link quán bún chả ngon gần công ty hôm trước em ăn với, trưa nay phòng chị muốn đổi món sang đó ăn thử.",0,normal
+"bo oi hom nay bo co ra benh vien cap nhat the bao hiem y te tich hop tren cccd chua a? Tu dot nay di kham dung moi cccd gon lam bo",0,normal
+"Ê mày ơi săn được mã freeship chưa, tao đang chờ đúng [TIME] khung giờ vàng để chốt cái nồi chiên không dầu cho mẹ tao nè!",0,normal
+"Chị ơi công ty gửi thông báo nộp hồ sơ người phụ thuộc giảm trừ gia cảnh thuế thu nhập cá nhân trước ngày [DATE], chị nhớ chuẩn bị giấy khai sinh bé nha.",0,normal
+"Hôm nay phường mình có công an đi làm căn cước lưu động tại nhà văn hóa cho các cụ già đi lại khó khăn, dịch vụ bây giờ chu đáo quá.",0,normal
+"Mày ơi mã đặt bàn buffet nướng tối thứ 7 là [NUMBER] dưới tên tao nha, đứa nào tới trước cứ báo lễ tân dẫn vào bàn trước đi.",0,normal
+"Anh ơi em vừa kiểm tra sao kê thẻ ngân hàng tháng này thấy khớp hết từng khoản chi tiêu siêu thị với điện nước rồi nhé.",0,normal
+"ban oi cho minh hoi ma kich hoat phan mem ban quyen hom qua ben IT gui nam o dau trong email vay, minh tim hoai k thay",0,normal
+"Chị ơi mã khuyến mãi đặt vé xe khách về quê giảm được hẳn [MONEY] đó, em gửi mã cho chị áp vào đơn chiều nay đặt luôn nha!",0,normal
+"Mẹ ơi đừng nghe mấy trang quảng cáo lấy lại tiền bị lừa trên facebook nhé, toàn lừa chồng lừa đấy, có chuyện gì cứ ra thẳng công an phường gần nhà.",0,normal
+"Em ơi anh gửi link mẫu hợp đồng thuê nhà chuẩn ở [LINK] rồi đấy, em tải về đọc kỹ từng điều khoản rồi có gì sửa lại cho hợp lý.",0,normal
+"Chú ơi cháu vừa đăng ký lịch hẹn làm thủ tục hành chính trên cổng dịch vụ công trực tiếp của thành phố rồi, sáng mai [TIME] hai chú cháu mình ra quận lấy số cho nhanh.",0,normal
+"may oi nay ngoi cafe doc tin tuc thay cong an canh bao vu viec nhe luong cao tren telegram nhieu sinh vien dinh bay qua, may dung co tin nha!",0,normal
+"Chị ơi mã phiếu gửi hàng em gửi quà quê vào Sài Gòn cho chị là [NUMBER] ạ, chị tra trên app bưu điện xem khoảng thứ 5 là tới nơi nhé.",0,normal
+"Anh ơi thẻ ATM của anh còn hạn không thế, hôm nay em nhìn thoáng qua thấy sắp tới tháng hết hạn rồi để bữa nào ra quầy gia hạn sớm.",0,normal
+"Bạn ơi mã giảm giá mua vé công viên nước cuối tuần là [NUMBER] nhé, áp lúc thanh toán trên web chính thức giảm được 20% luôn đấy.",0,normal
+"Cô ơi mã lớp Google Classroom của môn Toán là [NUMBER] ạ, cô gửi lên nhóm phụ huynh để các con vào nộp bài tập cuối tuần nhé.",0,normal
+"Em ơi chiều nay anh có lịch hẹn với nhân viên ngân hàng tại chi nhánh để ký hồ sơ giải ngân vay mua nhà, chắc [TIME] mới xong về đón em nha.",0,normal
+"chi oi e vua gui link menu tiec sinh nhat cua nha hang qua [LINK], chi xem chon giup e may mon chinh phu hop cho nguoi lon tuoi voi a",0,normal
+"Mày ơi cái mã giảm giá đồ ăn trưa nay ngon quá, tính ra mỗi đứa tốn có [MONEY] mà ăn no căng bụng luôn haha 😋",0,normal
+"Bố ơi con nghe nói xã mình đang làm đợt cấp đổi giấy chứng nhận quyền sử dụng đất tập trung ở ủy ban, cuối tuần bố ra xã hỏi trực tiếp xem nhà mình có cần nộp hồ sơ không nha.",0,normal
+"Chị ơi mã đơn hàng bảo hành máy giặt bên hãng gửi tin nhắn về là [NUMBER], sáng mai [TIME] kỹ thuật viên chính hãng sẽ gọi trước khi qua kiểm tra ạ.",0,normal
+"Anh ơi anh nhớ tải ứng dụng ngân hàng chính chủ trên App Store thôi nha, điện thoại cũ của anh chậm thì để cuối tuần em dọn bộ nhớ giùm cho.",0,normal
+"Bạn ơi cho mình xin mã số đơn đăng ký chạy giải marathon tháng sau với, mình kiểm tra trên danh sách ban tổ chức xem đã cập nhật size áo chưa.",0,normal
+"Alo anh ơi em shipper giao đơn Shopee mã [NUMBER] của anh đây, đơn đã thanh toán trước rồi nên anh ra cổng lấy hoặc em gửi bác bảo vệ sảnh A cho anh nha 📦",0,normal
+"Chị ơi em đang họp với khách hàng một chút, khoảng [TIME] phút nữa xong em gọi lại cho chị ngay nhé!",0,normal
+"Em shipper giao đồ ăn trưa tới cổng công ty rồi nè chị ơi, chị xuống nhận bún bò nha em đứng ngay chỗ chốt bảo vệ đó ạ.",0,normal
+"Mẹ ơi bố vừa khám tổng quát ở bệnh viện xong rồi, bác sĩ bảo chỉ số huyết áp hơi cao chút thôi về uống thuốc đều là ổn, mẹ yên tâm nha.",0,normal
+"ban oi minh dang trong phong hop k nghe dt dc, co viec gi gap ban nhan tin qua day truoc nha lat ra ngoai minh goi lai lien",0,normal
+"Chú ơi cháu shipper quen hay giao hàng khu nhà chú đây, hôm nay có đơn sách [MONEY] cô đặt mà trời mưa to quá cháu xin phép chuyển sang sáng mai [TIME] giao tận tay nhé ạ.",0,normal
+"Cả khu phố lưu ý: Điện lực quận có lịch bảo trì đường dây nên ngày mai [DATE] sẽ cúp điện từ [TIME] đến [TIME], mọi người nhớ sạc đầy pin dự phòng và trữ nước sinh hoạt nhé.",0,normal
+"Ê mày ơi hôm nay giá vàng nhẫn lên đỉnh mới rồi kìa, hồi đầu năm biết thế mua để dành vài chỉ giờ lãi đậm luôn rồi 😂",0,normal
+"Chị ơi em vừa gọi cho chị không được, em giao đơn quần áo chị đặt hôm qua nè. Chị kiểm tra hàng trực tiếp xong mới thanh toán tiền mặt [MONEY] giúp em nha.",0,normal
+"Anh ơi nãy anh gọi em mà em đang họp giao ban với sếp nên phải tắt chuông, chiều [TIME] xong họp em gọi lại bàn tiếp vụ báo cáo nhé.",0,normal
+"Mày ơi chiều nay tao đưa bà ngoại vào viện tái khám định kỳ, bác sĩ hẹn [TIME] lấy kết quả xét nghiệm máu xong hai bà cháu về luôn.",0,normal
+"Chào bạn, đơn hàng giày thể thao bạn đặt trên web mình đã xuất kho, dự kiến giao trong ngày [DATE], bạn được đồng kiểm trước khi thanh toán cho shipper nhé.",0,normal
+"Anh ơi hôm qua có ai chuyển nhầm [MONEY] vào tài khoản em ấy, em không tiêu đâu sáng nay em ra thẳng ngân hàng nhờ họ làm thủ tục tra soát hoàn trả cho đúng quy định rồi.",0,normal
+"may oi chung khoan tuan nay do lom luon, ma co phieu ngan hang tao giu tu dau nam gio moi hoi lai duoc chut xiu, dau tu lau dai chu luot song met tim qua",0,normal
+"Chị ơi trưa nay công ty bốc thăm trúng thưởng tất niên em hên trúng được cái nồi chiên không dầu kìa 🎉 mang thẳng về nhà luôn k tốn đồng nào sướng quá!",0,normal
+"Em ơi anh đang họp dự án bên tầng 5 mạng hơi chập chờn nên gọi không rõ, lát [TIME] xuống bàn anh gọi lại trao đổi với em nha.",0,normal
+"Alo ban oi minh shipper giao tra sua ban dat tren app day, ban ra cong ky tuc xa nhan do nha don thanh toan vi dien tu roi a.",0,normal
+"Bố ơi con bị bong gân nhẹ lúc đá bóng, vào phòng khám bác sĩ băng nẹp cho rồi không phải mổ gì đâu bố mẹ đừng lo, mai con nghỉ ở nhà chườm đá thôi.",0,normal
+"Chị ơi tháng này nắng nóng bật điều hòa suốt nên hóa đơn tiền điện nhà em nhảy lên [MONEY] luôn rồi, mở app điện lực chính thức xem mà giật mình 😅",0,normal
+"ban oi cong ty minh dang tuyen nhan vien ke toan chinh thuc lam gio hanh chinh tai van phong, luong cung [MONEY], ban co ai quen gioi thieu nop CV qua email cong ty nha!",0,normal
+"Em yêu ơi anh mới mua hộp socola với chai nước hoa ở sân bay mang về tặng em đây, tối nay [TIME] máy bay hạ cánh về tới nhà anh đưa tận tay luôn nhé ❤️",0,normal
+"Anh ơi em shipper giao thùng tã sữa cho bé nhà anh đây, anh đang đi làm thì em hẹn [TIME] chiều tối nay anh về nhà rồi em giao trực tiếp cho tiện ạ.",0,normal
+"Sếp ơi em đang họp với đối tác ngoài công trình nên không nghe máy kịp, em vừa gửi file tiến độ qua mail rồi lát [TIME] em gọi báo cáo sếp ngay ạ.",0,normal
+"Mẹ ơi bé nhà con hôm qua sốt nhẹ nhưng sáng nay cắt sốt ăn cháo lại bình thường rồi, con cho nghỉ học thêm hôm nay ở nhà theo dõi thôi mẹ yên tâm.",0,normal
+"Tòa nhà mình thông báo ngày [DATE] ban quản lý sẽ súc rửa bể nước ngầm nên tạm ngừng cấp nước từ [TIME] đến [TIME], các hộ gia đình chủ động lấy nước dùng trước nhé.",0,normal
+"Ê mày ơi tao mới trúng cái ly giữ nhiệt trong mini game của trang sách trên Facebook, họ chỉ xin địa chỉ gửi bưu điện miễn phí ship luôn thích ghê!",0,normal
+"chi oi e la shipper giao don my pham chi dat o shop quen ne, don nay [MONEY] chi o nha thi xuong nhan hang kiem tra giup e nha",0,normal
+"Anh ơi sáng nay em gọi ngân hàng hỏi lãi suất gửi tiết kiệm kỳ hạn 12 tháng rồi, đợt này lãi suất cũng ổn nên chắc cuối tuần mình ra quầy làm sổ tiết kiệm thôi.",0,normal
+"Bạn ơi xin lỗi nãy mình đang họp nhóm trên công ty nên bấm bận cuộc gọi của bạn, có chuyện gì thế lát trưa nghỉ ăn cơm mình gọi lại nhé.",0,normal
+"Cô ơi bác trai nhà cháu hôm nay xuất viện về nhà rồi ạ, sức khỏe phục hồi tốt lắm, cháu cảm ơn cô chú hôm bữa đã sang thăm hỏi động viên gia đình cháu nhiều!",0,normal
+"Em ơi anh đang ở nước ngoài đi công tác có mua mấy hộp vitamin gửi theo hành lý xách tay của đồng nghiệp về cho em, thứ 6 anh ấy về tới VN em ghé lấy nhé không mất phí gì đâu.",0,normal
+"Alo anh shipper oi, anh cu de don hang da thanh toan cua em o quay le tan chung cu giup em nha, em da nhan bao le tan nhan ho roi a, cam on anh nhieu!",0,normal
+"Mày ơi đọc báo thấy bitcoin lên xuống thất thường ghê, tao nhát gan nên thôi cứ gửi tiết kiệm với mua ít vàng cất két cho an toàn giấc ngủ.",0,normal
+"Chị ơi bên em tuyển cộng tác viên viết bài content cho fanpage, trả nhuận bút theo bài đăng vào cuối tháng, không đóng cọc hay thu phí gì hết, chị có quen sinh viên nào giới thiệu em nha.",0,normal
+"ban oi minh dang hop gao qua k nghe may duoc, de tam [TIME] minh goi lai cho ban nha!",0,normal
+"Mẹ ơi hôm nay con đi lấy giấy xét nghiệm sức khỏe định kỳ của công ty, các chỉ số đều tốt hết chỉ hơi thiếu ngủ chút thôi mẹ đừng lo nha.",0,normal
+"Hôm nay phường thông báo cắt điện đột xuất khoảng [TIME] tiếng để thay máy biến áp gần chợ, nhà ai có tủ đông nhớ hạn chế mở cửa tủ kẻo hỏng đồ ăn nhé.",0,normal
+"Chào bạn, mình shipper giao hàng công ty vận chuyển đây. Bạn có đặt đơn đồ gia dụng [MONEY] không? Nếu đúng đơn của bạn thì chiều nay [TIME] mình ghé giao tận nhà nhé.",0,normal
+"Anh ơi nãy anh gọi mà em đang họp trực tuyến với chi nhánh miền Nam nên không bắt máy được, khoảng [TIME] nữa xong em gọi lại anh ngay.",0,normal
+"Ê mày ơi hôm qua tao đặt nhầm số lượng 2 cái áo trên Shopee, nhắn shop hủy đặt lại shop hỗ trợ nhiệt tình lắm trả lại tiền vào ví trong 1 nốt nhạc.",0,normal
+"Bác ơi cháu vừa thanh toán hóa đơn tiền điện và tiền nước tháng này qua app ngân hàng giúp bác rồi nhé, biên lai đã báo thanh toán thành công rồi bác yên tâm ạ.",0,normal
+"Chị ơi con em hôm qua bị cảm cúm nhẹ, đưa ra phòng khám nhi gần nhà bác sĩ kê thuốc uống 2 hôm nay đỡ ho hẳn rồi ạ.",0,normal
+"Anh ơi hôm nay cổ phiếu công ty mình tăng trần kìa, anh em trong phòng đang rủ chiều tan làm đi uống bia ăn mừng nhẹ haha 🍻",0,normal
+"Em ơi anh shipper giao đơn hoa tươi tới sảnh tòa nhà rồi nha, em xuống nhận giúp anh kẻo để ngoài nắng héo hoa nhé 💐",0,normal
+"chi oi nay e dang hop dot xuat voi giam doc nen k nghe may chi dc, co gi gap chi nhan zalo giup e lat e tra loi lien a",0,normal
+"Mày ơi nhà mạng vừa gửi tin nhắn khuyến mãi nạp thẻ ngày [DATE] tặng 20% data, mày có nạp không để tao nạp luôn gói tháng mới.",0,normal
+"Chú ơi cháu mới nhận được tin báo trúng giải khuyến khích cuộc thi chạy bộ phong trào của quận, thứ 7 này ra ủy ban nhận huy chương với giấy khen thôi chú ạ.",0,normal
+"Anh ơi hôm qua bạn em chuyển khoản trả tiền hàng mà bấm thừa một số không, sáng nay em chủ động chuyển trả lại đúng số tài khoản bạn ấy gửi rồi cho rõ ràng.",0,normal
+"Em shipper đang ở đầu ngõ nhà chị đây ạ, đơn rau củ sạch chị đặt sáng nay hết [MONEY], chị ra nhận kiểm tra đủ cân rồi trả tiền mặt hay chuyển khoản cũng được ạ.",0,normal
+"Bạn ơi mình đang họp online bật mic nói nên không nghe điện thoại được, [TIME] phút nữa kết thúc cuộc họp mình gọi lại ngay nha.",0,normal
+"Mẹ ơi chiều nay chị dâu đưa bé đi tiêm phòng mũi nhắc lại ở trung tâm y tế quận, tiêm xong ở lại theo dõi 30 phút rồi về nhà khỏe re không quấy khóc gì đâu.",0,normal
+"Ê mày ơi công ty bạn tao tuyển thực tập sinh thiết kế đồ họa có trợ cấp [MONEY]/tháng, làm trực tiếp ở văn phòng quận 1, mày có hứng thú nộp hồ sơ thử không?",0,normal
+"Chị ơi hóa đơn nước tháng này của khu trọ mình thấp hơn tháng trước đấy, chắc do đợt này trời mát mọi người dùng ít hơn.",0,normal
+"Anh ơi tối nay em về hơi muộn vì phải ở lại họp tổng kết quý với phòng kinh doanh, anh đón con rồi cho con ăn trước giúp em nhé ❤️",0,normal
+"Alo bạn ơi mình là shipper giao đơn sách bạn đặt ở nhà sách nè, bạn đang ở trường hay ở nhà để mình ghé đưa tận tay?",0,normal
+"Bà ơi mai con chở bà ra viện mắt kiểm tra lại kính lão nhé, con đặt lịch khám online trên web bệnh viện rồi nên mai tới không phải chờ lâu đâu bà.",0,normal
+"may oi nay gia xang lai giam chut xiu roi kia, tranh thu chieu ve do day binh di chu tuan sau khong biet co tang lai k",0,normal
+"Chị ơi em vừa nhận quà từ chị bạn bên Úc gửi về qua đường bưu điện chính ngạch, bưu tá giao tới tận cửa không phải đóng thêm khoản phí nào hết chị ạ.",0,normal
+"Anh ơi nãy anh gọi em đang họp với đội kỹ thuật nên em để chế độ im lặng, có vấn đề gì về bản vẽ lát [TIME] em gọi lại trao đổi kỹ hơn nhé.",0,normal
+"Em shipper giao đơn đồ ăn cho mèo của chị tới rồi nè, bao cát nặng quá em khiêng để gọn vào trong sân giúp chị rồi nha, đơn đã trả trước rồi chị ạ 🐱",0,normal
+"Mẹ ơi đợt này nhà mạng yêu cầu chuẩn hóa thông tin thuê bao cho đúng CCCD mới, cuối tuần con chở mẹ ra trực tiếp cửa hàng giao dịch nhà mạng gần nhà làm cho an toàn nhé.",0,normal
+"Bạn ơi hôm trước bạn hỏi mở tài khoản chứng khoán chính thống ở công ty nào uy tín thì cứ chọn mấy công ty top đầu có giấy phép Ủy ban Chứng khoán nhà nước ấy.",0,normal
+"chi oi ben ngan hang gui thong bao tang diem tich luy doi qua sinh nhat, em doi duoc cai voucher an uong [MONEY] dung ngay tren app ngan hang luon tien ghe",0,normal
+"Anh ơi con vừa té xe đạp ngoài sân trầy nhẹ đầu gối thôi, em rửa nước muối sinh lý dán băng cá nhân rồi con lại chạy chơi bình thường rồi ạ.",0,normal
+"Alo anh ơi em đang họp hội đồng quản trị không nghe máy được, anh nhắn nội dung cần duyệt qua email giúp em chiều [TIME] em xem xử lý ngay nhé.",0,normal
+"Chào chị, em là nhân viên giao hàng siêu thị gần nhà chị đây ạ. Đơn thịt cá rau củ chị đặt sáng nay đã tới, tổng [MONEY] chị ra kiểm tra hàng rồi thanh toán giúp em nhé.",0,normal
+"Mày ơi chiều nay tao phải ra ngân hàng tra soát giao dịch vì hồi sáng rút tiền cây ATM bị trừ tiền mà máy không nhả tiền mặt, nhân viên hẹn 5 ngày hoàn lại.",0,normal
+"Cả nhà ơi tối mai có lịch cắt nước bảo trì đường ống chính từ [TIME] đêm tới sáng sớm, mọi người nhớ tắm giặt sớm trước [TIME] nha!",0,normal
+"Em ơi anh đang bàn công việc trong phòng họp kín không tiện nghe điện thoại, có gì em nhắn tin zalo trước lát ra anh gọi lại liền nhé.",0,normal
+"Chú ơi cháu đi khám răng về rồi ạ, bác sĩ bảo chỉ cần trám nhẹ một cái răng sâu thôi không phải nhổ, hết có [MONEY] làm nhanh lắm không đau gì cả.",0,normal
+"ban oi minh shipper giao don tra dao ban dat ne, minh dang dung truoc cong toa nha van phong roi ban xuong lay keo tan da nha 🧋",0,normal
+"Chị ơi hôm nay nhóm em tổ chức quay số vui trong tiệc sinh nhật công ty, ai cũng có phần quà kỷ niệm mang về vui quá trời luôn!",0,normal
+"Mẹ ơi chiều nay điện lực xuống kiểm tra thay công tơ điện tử mới miễn phí cho cả xóm mình, có thông báo của tổ dân phố dán ở bảng tin rồi nên mẹ cứ mở cổng cho thợ nhé.",0,normal
+"Ê mày ơi dạo này tao tập tiết kiệm mỗi tháng trích một phần lương mua chứng chỉ quỹ dài hạn, lãi không cao ngất ngưởng nhưng đều đặn và an toàn.",0,normal
+"Anh ơi nãy em thấy cuộc gọi nhỡ của anh mà lúc đó em đang họp review dự án, giờ em họp xong rồi anh rảnh chưa em gọi lại?",0,normal
+"Em shipper giao đơn trái cây chị đặt tới cửa rồi nè chị ơi, hàng tươi lắm chị kiểm tra hộp nho xong thanh toán [MONEY] trực tiếp cho em nha.",0,normal
+"Bố ơi con mới đưa mẹ đi lấy thuốc bảo hiểm định kỳ về rồi, tháng này bệnh viện phát thuốc nhanh lắm ngồi chờ có 20 phút là xong.",0,normal
+"Chị ơi bên em đang tìm cộng tác viên dịch tài liệu tiếng Anh sang tiếng Việt, ký hợp đồng rõ ràng tại văn phòng và thanh toán sau khi nghiệm thu bài dịch ạ.",0,normal
+"may oi nay tao di sieu thi quet hoa don trung ngay voucher giam [MONEY] cho lan mua sau ne, dung la dau thang gap may haha",0,normal
+"Anh ơi bạn gái anh gửi bưu phẩm quà sinh nhật từ Đà Nẵng ra rồi đấy, mai shipper bưu điện gọi giao tận nhà nhớ để ý điện thoại nghe máy nha!",0,normal
+"Em ơi anh đang họp nhóm thiết kế nên chưa nghe máy được, khoảng [TIME] nữa xong việc anh gọi lại bàn chuyện cuối tuần đi chơi nha.",0,normal
+"Chào bạn, mình shipper giao đơn quần áo bạn đặt trên sàn nè, bạn có ở địa chỉ giao hàng không để tầm [TIME] phút nữa mình chạy qua đưa luôn?",0,normal
+"Mẹ ơi bác hàng xóm sáng nay bị trượt chân đau lưng nhẹ, con vừa sang phụ đưa bác ra phòng khám chụp phim rồi may không ảnh hưởng xương khớp gì hết.",0,normal
+"Chị ơi app điện lực chính thức trên điện thoại báo sản lượng điện nhà mình tháng này giảm được gần 100 số so với tháng trước, mừng quá trời!",0,normal
+"Bạn ơi hôm qua có bạn cùng lớp chuyển nhầm tiền đóng quỹ vào số tài khoản mình, mình nhắn báo bạn ấy rồi chuyển trả lại đúng tài khoản gửi xong xuôi luôn.",0,normal
+"Anh ơi em đang trong cuộc họp phỏng vấn ứng viên nên không nghe điện thoại được, tầm [TIME] em gọi lại anh ngay nhé!",0,normal
+"Cô ơi cháu shipper quen giao thùng nước mắm cô đặt ở cửa hàng đặc sản đây ạ, cháu tới đầu ngõ rồi cô ra mở cổng nhận hàng giúp cháu nhé.",0,normal
+"Ê mày ơi đợt này vàng miếng với vàng nhẫn chênh nhau nhiều ghê, mày có theo dõi giá vàng hàng ngày không hay chỉ gửi ngân hàng thôi?",0,normal
+"Chị ơi em vừa nhận được gói quà khách hàng thân thiết cuối năm của hãng mỹ phẩm hay mua, họ gửi thẳng tới nhà miễn phí hoàn toàn luôn thích quá!",0,normal
+"Anh ơi chiều nay anh nhớ đưa bé đi khám mắt lại theo lịch hẹn của bác sĩ nha, em có việc họp đột xuất sợ về không kịp giờ phòng khám đóng cửa.",0,normal
+"ban oi nay nha minh bi cup dien bao tri tu sang gio nong qua phai ra quan cafe ngoi lam viec ke dieu hoa day ne 😅",0,normal
+"Em shipper gọi báo đơn hàng phụ kiện điện thoại em đặt hôm kia đã tới sảnh chung cư rồi anh ạ, em đã thanh toán trước nên anh tiện xuống lấy hộ em với nha.",0,normal
+"Mày ơi nãy tao đang họp với bên kiểm toán nên không bắt máy được, có chuyện gì vui kể tao nghe đi giờ tao rảnh rồi!",0,normal
+"Bác ơi cháu thấy trên báo nói nhiều người bị lừa vì mua bán ngoại hối trên app lạ, bác có tiền tiết kiệm cứ gửi ngân hàng nhà nước cho chắc ăn bác nhé.",0,normal
+"Chị ơi em gửi lịch tuyển dụng thực tập sinh chính thức của công ty em nè, làm việc trực tiếp tại văn phòng không thu bất kỳ khoản phí hồ sơ nào đâu ạ.",0,normal
+"Anh ơi em vừa ghé trạm y tế phường lấy giấy xác nhận tiêm chủng cho bé xong rồi, chiều nay em nộp cho cô giáo mầm non luôn.",0,normal
+"Alo chị ơi em là nhân viên giao gas quen ở đại lý đầu phố đây, chị vừa gọi đổi bình gas đúng không em đang chở qua khoảng [TIME] phút nữa tới nơi ạ.",0,normal
+"Mày ơi cuối năm công ty tao có giải thưởng nhân viên xuất sắc được thưởng thêm 1 tháng lương, hy vọng năm nay có tên tao trong danh sách haha!",0,normal
+"Em ơi anh đang họp giao ban đầu tuần nên để máy chế độ rung, có gì lát [TIME] xong cuộc họp anh gọi lại cho em ngay nhé.",0,normal
+"Bố ơi con mới kiểm tra lại sim điện thoại của bố trên ứng dụng chính thức nhà mạng rồi, thông tin chính chủ đầy đủ hết không có vấn đề gì đâu bố yên tâm nha!",0,normal
+"Bà ơi hôm nay trời trở lạnh rồi bà nhớ mặc áo len với quàng khăn kẻo bị ho nha bà ❤️",0,normal
+"Cháu ăn cơm chưa con, tối nay rảnh không gọi video cho ông bà nhìn mặt cu Tí một tí nhé!",0,normal
+"Chào các phụ huynh, ngày mai thứ 6 lớp mình có tiết trải nghiệm ngoài trời nên bố mẹ nhớ cho các con mang mũ và bình nước cá nhân nhé.",0,normal
+"Ê mày tối thứ 7 đi xem phim không, nghe bảo phim hài mới chiếu ngoài rạp cười đau cả bụng 😂",0,normal
+"Trưa nay ăn gì đây mọi người ơi, ngán cơm văn phòng quá hay gọi bún chả với nem cua bể đi!",0,normal
+"Mẹ ơi chiều nay [TIME] con về tới bến xe nha, mẹ đừng nấu nhiều quá con ăn cơm với canh cua cà pháo là sướng nhất rồi!",0,normal
+"may oi cuoi tuan nay di cafe song ao k, moi tim duoc quan moi view ho tay dep xiu luon a",0,normal
+"Bố ơi cây xoài sau vườn năm nay ra nhiều quả không bố? Tuần sau con về nhớ để dành cho con mấy quả xoài xanh chấm muối ớt nha!",0,normal
+"Thầy ơi cho em hỏi bài tập chương 3 hạn nộp là [TIME] tối chủ nhật hay sáng thứ 2 ạ?",0,normal
+"Trời ơi ngoài đường đang mưa to như trút nước luôn á, ai chưa về thì ngồi lại công ty chờ ngớt mưa rồi hãy đi kẻo ngập xe!",0,normal
+"Chị ơi chiều nay chị có tiện đường ghé đón bé phụ em một bữa được không, em kẹt khách ở tiệm chắc [TIME] mới xong ạ.",0,normal
+"Ê nhóm mình tuần sau đá bóng sân mấy thế, nhớ mang áo xanh đậm nhé không lại trùng màu đội bạn!",0,normal
+"Ông nội ơi cháu mới được điểm 10 môn Toán cô giáo khen trước cả lớp luôn nè ông ơi 🥰",0,normal
+"Mày ơi dậy chưa hay vẫn đang nướng trên giường đấy, [TIME] rồi trễ giờ đi ăn sáng bây giờ!",0,normal
+"Cả lớp nhớ mặc áo sơ mi trắng và đeo thẻ sinh viên đầy đủ sáng mai chụp ảnh thẻ nhé, đừng ai quên nha.",0,normal
+"Anh ơi tối nay về mua giùm em bó rau muống với nửa ký thịt ba chỉ nha, nhà hết đồ nấu canh rồi.",0,normal
+"ban oi chieu nay may gio nhom minh hop lam slide thuyet trinh nhi, de minh chuan bi phan noi dung truoc",0,normal
+"Hôm nay nắng đẹp quá trời, phơi mẻ chăn ga từ sáng tới giờ thơm nức mũi luôn chị ơi!",0,normal
+"Ê mày kể chuyện cười đi chứ chiều nay ngồi trực ở văn phòng buồn ngủ ríu cả mắt rồi 😴",0,normal
+"Bác ơi cuối tuần này cả nhà cháu xuống quê chơi ăn cơm với ông bà nha, cháu mua ít bánh cốm mang về làm quà!",0,normal
+"Mẹ ơi con vừa nướng xong mẻ bánh chuối yến mạch ngon lắm, tối con mang qua biếu bố mẹ ăn thử nhé.",0,normal
+"Tối nay có trận chung kết bóng đá lúc [TIME] đấy, anh em tụ tập nhà tao làm nồi lẩu gà lá é vừa ăn vừa cổ vũ đi!",0,normal
+"Cô giáo ơi hôm nay bé nhà em bị ho nhẹ nên gia đình xin phép cho cháu nghỉ học 1 ngày ở nhà nghỉ ngơi ạ.",0,normal
+"Mày ơi đường Cộng Hòa giờ này đang kẹt cứng ngắc luôn, mày đi đường Hoàng Văn Thụ cho thoáng nhé!",0,normal
+"Chị ơi quán phở bò đầu ngõ hôm nay đóng cửa nghỉ lễ rồi hay sao ấy, sáng em đi ngang thấy kéo cửa im ắng.",0,normal
+"ba ngoai oi ba an chao chua, chieu me con nau noi che do den mang sang cho ba giai nhiet nha",0,normal
+"Ê có ai thấy cái bình giữ nhiệt màu xanh của tao để quên trên bàn họp hôm qua không nhỉ?",0,normal
+"Cuối tháng này nghỉ lễ 3 ngày nhà mình tính đi đâu chơi chưa anh? Hay đi biển Vũng Tàu đổi gió cho tụi nhỏ tắm biển đi!",0,normal
+"Các bạn ơi lịch thi cuối kỳ môn Kinh tế vi mô đã có trên cổng thông tin trường rồi nhé, phòng thi ở dãy nhà B ngày [DATE].",0,normal
+"Mày ơi con mèo nhà tao hôm nay lại nhảy lên bàn phím xóa mất nửa trang báo cáo, tức mà buồn cười không chịu nổi 🐱😂",0,normal
+"Em ơi tối nay trời mát quá, ăn cơm xong hai vợ chồng mình dắt bé ra công viên đi dạo hóng gió nha.",0,normal
+"Chú ơi vườn rau sạch nhà chú dạo này có cải ngọt với mồng tơi chưa ạ, mai cháu chạy qua xin ít về nấu canh tôm!",0,normal
+"ban oi hom nay ban co mang sac laptop type C k cho minh muon ke 30 phut voi, may minh sap sap nguon roi huhu",0,normal
+"Mẹ ơi con đi công tác Đà Nẵng 3 hôm rồi thứ 6 bay về, mẹ ở nhà nhớ uống đủ nước và đi bộ nhẹ nhàng buổi sáng nha.",0,normal
+"Ê mày ơi hôm qua tao mới ăn thử quán ốc bên quận 4 ngon nhức nách luôn, tuần sau tao dẫn mày đi ăn đảm bảo nghiện!",0,normal
+"Phụ huynh lưu ý: Chiều thứ 5 trường tổ chức họp phụ huynh cuối học kỳ lúc [TIME] tại phòng học lớp, kính mong bố mẹ sắp xếp tham dự đầy đủ.",0,normal
+"Anh ơi nhớ tắt bình nóng lạnh trước khi đi làm nhé, sáng nay em vội quá không nhớ đã gạt công tắc xuống chưa.",0,normal
+"Bà ơi cháu mới gửi mấy tấm ảnh cả nhà đi chơi công viên qua zalo, bà mở lên xem cu Bin cười tít mắt kìa!",0,normal
+"Mày ơi bộ phim mới ra trên Netflix cuối tuần này xem cuốn lắm, tao cày một lèo 4 tập quên cả ngủ luôn.",0,normal
+"Chị ơi trưa nay chị có mang cơm nhà không hay đi ăn bún riêu với em cho vui?",0,normal
+"Bo oi nay bo di cau ca co duoc con nao to k bo, toi con ve an ca nuong voi bo nha haha!",0,normal
+"Mọi người ơi thứ 7 này nhóm leo núi xuất phát lúc [TIME] sáng ở cổng công viên nhé, nhớ mang giày bám tốt và áo khoác gió.",0,normal
+"Em ơi anh đang trên đường về rồi khoảng [TIME] phút nữa tới nhà, em có thèm chè hay bánh tráng nướng không anh mua luôn?",0,normal
+"Các bạn sinh viên chú ý nộp báo cáo thực tập bản cứng tại văn phòng khoa trước [TIME] ngày [DATE] nhé.",0,normal
+"Ê mày ơi sao hôm nay trời nóng hầm hập thế nhỉ, cảm giác như sắp có cơn giông lớn kéo tới ấy.",0,normal
+"Cô ơi con nhà cháu dạo này về nhà chịu khó đọc sách lắm, cháu cảm ơn cô đã rèn nề nếp cho cháu rất tốt ạ!",0,normal
+"Bà nội ơi mai giỗ cụ cháu xin nghỉ làm từ sáng sớm về phụ bà gói bánh chưng với luộc gà nhé bà!",0,normal
+"may oi tao vua cat toc ngan xong nhin la lam luon, lat gap dung co bat ngo cuoi tao nha 😂",0,normal
+"Anh ơi xe máy em sáng nay đề hơi khó nổ, chắc sắp hết bình ắc quy rồi tối anh chạy thử kiểm tra giùm em với.",0,normal
+"Chị ơi cuối tuần này chị có rảnh sang nhà em chơi không, em mới tập làm tiramisu ăn béo ngậy ngon lắm!",0,normal
+"Cả nhà ơi mai có ai đi ngang chợ đầu mối không mua giùm em 2 ký cam sành về vắt nước uống tăng đề kháng nha.",0,normal
+"Bạn ơi quyển giáo trình Lịch sử Đảng bạn còn giữ không cho mình mượn photo mấy chương ôn thi với!",0,normal
+"Mày ơi sáng nay ngủ quên báo thức thế là phi như bay tới công ty, may vẫn kịp chấm công trước đúng 1 phút hú hồn luôn 😅",0,normal
+"Mẹ ơi con nấu nồi thịt kho tàu theo đúng công thức mẹ chỉ rồi nè, màu cánh gián đẹp mê ly luôn mẹ ơi!",0,normal
+"Ông ngoại ơi hôm nay huyết áp ông đo được bao nhiêu rồi ạ, nhớ đừng ăn mặn quá nha ông!",0,normal
+"Ê tối nay đi đánh cầu lông không mày, nhóm thiếu đúng 1 chân đánh đôi nè ra vận động cho khỏe người!",0,normal
+"Chị ơi bé nhà chị năm nay vào lớp 1 rồi nhỉ, chị mua đủ cặp sách với đồng phục cho con chưa?",0,normal
+"ban oi chieu nay tan lam co ranh di uong tra chanh chem gio ti k, lau lam roi chua ngoi noi chuyen voi nhau",0,normal
+"Anh ơi hôm nay trời lạnh quá, tối mình ăn lẩu thái chua cay nóng hổi đi anh nhé!",0,normal
+"Mẹ ơi con vừa ra vườn hái mớ rau thơm với chanh gửi xe khách lên cho mẹ rồi đó, chiều [TIME] bố ra bến lấy nha.",0,normal
+"Nhóm mình ơi ngày mai đi dã ngoại nhớ mang theo kem chống nắng và thuốc xịt muỗi nhé, trong rừng nhiều muỗi lắm đấy.",0,normal
+"Ê mày ơi tao vừa tập chạy bộ được 5km không nghỉ rồi nè, mệt bở hơi tai nhưng sướng thật sự!",0,normal
+"Chào các bạn, tuần này câu lạc bộ tiếng Anh sinh hoạt bình thường lúc [TIME] tối thứ 4 tại thư viện nha, chủ đề là Du lịch.",0,normal
+"Chú ơi chú sửa xong cái máy bơm nước ở sân sau chưa ạ, chiều cháu qua phụ chú một tay nhé!",0,normal
+"Bà ơi cháu sắp thi đại học rồi, bà ở nhà phù hộ chúc cháu làm bài thật bình tĩnh tự tin nha bà ❤️",0,normal
+"Mày ơi quán bánh mì chảo hôm bữa mày giới thiệu ngon thật sự, sáng nay tao ăn hết sạch ổ bánh mì vẫn thèm!",0,normal
+"Anh ơi nhớ đổ xăng xe ô tô trước khi đi làm nhé, hôm qua em thấy kim xăng gần chạm vạch đỏ rồi đấy.",0,normal
+"chi oi cho e hoi cong thuc uop suon nuong mat ong cua chi voi, bua an nha chi ngon qua ma em quen hoi",0,normal
+"Hôm nay cuối tuần mà mưa rả rích từ sáng đến giờ, chỉ muốn cuộn chăn ngủ một giấc tới chiều thôi mọi người ạ!",0,normal
+"Mẹ ơi con vừa dọn dẹp lại phòng trọ sạch sẽ gọn gàng xong rồi, chụp khoe mẹ nè không mẹ lại bảo con ở bừa bộn 😂",0,normal
+"Ê mày có biết tiệm sửa đồng hồ nào uy tín gần khu Cầu Giấy không, cái đồng hồ đeo tay của tao mới hết pin rồi.",0,normal
+"Các con ơi cuối tuần này trời dự báo trở rét đậm, bố mẹ nhớ mặc áo phao giữ ấm cổ cho các con khi đến trường nhé.",0,normal
+"Em ơi sáng nay đi chợ mua được mớ cá thu tươi lắm, trưa về anh sốt cà chua ăn với cơm nóng hết sẩy luôn!",0,normal
+"ban oi cho minh xin slide bai giang tuan truoc cua thay voi, hom do minh bi om nghi hoc nen chua chep kip bai",0,normal
+"Bác ơi nhà bác còn cây nha đam nào con con không cho nhà cháu xin một nhánh về trồng ngoài ban công nhé!",0,normal
+"Mày ơi tối nay có đi dạo phố đi bộ nghe nhạc acoustic không, gió mát hiu hiu thích cực kỳ!",0,normal
+"Chị ơi em mới tìm được chỗ bán bơ sáp Đắk Lắk dẻo quẹo luôn, chị có ăn không em đặt chung một thùng cho rẻ?",0,normal
+"Ông ơi cuối tuần cháu mang bộ cờ tướng mới mua về đánh vài ván với ông nha, lần này cháu luyện kỹ lắm rồi không thua dễ đâu!",0,normal
+"Anh ơi con đang hỏi bao giờ bố về kể chuyện cổ tích cho con đi ngủ kìa, anh xong việc sớm về với hai mẹ con nhé.",0,normal
+"Ê mày ơi nãy đi thang máy gặp sếp tổng tự dưng đứng hình quên cả bấm tầng, quê muốn độn thổ luôn haha 😂",0,normal
+"Mẹ ơi con mới tập lái xe ô tô buổi đầu ngoài sân tập, hồi hộp run tay nhưng thầy bảo con đánh lái khá mượt đấy!",0,normal
+"Cả lớp ơi thứ 7 này trường tổ chức hội chợ xuân, nhóm mình phân công ai mang bếp nướng ai mang nguyên liệu nhớ điểm danh nhé.",0,normal
+"Chị ơi mai chị đi làm nhớ mang cho em mượn cái bấm lỗ giấy nhé, bên bàn em bị kẹt mất rồi.",0,normal
+"bo oi con vua thi xong mon cuoi cung roi, lam bai cung tam on bo a, thu 6 nay con bat xe ve que choi voi bo me!",0,normal
+"Bạn ơi cuối tuần đi Đà Lạt nhớ mang áo len dày nha, tối trên đó xuống 14 độ lạnh run người đấy!",0,normal
+"Mày ơi có xem bóng chuyền nữ Việt Nam tối qua không, đánh kịch tính tới set 5 xem nổi hết da gà luôn!",0,normal
+"Em ơi hôm nay là kỷ niệm 3 năm ngày cưới của tụi mình đấy, tối nay anh đặt bàn nhà hàng rồi em mặc váy đẹp nha ❤️",0,normal
+"Bà ngoại ơi cháu mới học nấu món canh bí đỏ thịt bằm bà thích, chủ nhật cháu sang nấu cho bà ăn thử nhé!",0,normal
+"Chị ơi trời dạo này hanh khô quá, môi em nứt nẻ hết cả lên chị dùng son dưỡng loại nào tốt giới thiệu em với.",0,normal
+"may oi trua nay an com tam suon bi cha hay an mi quang day, nghi mai chua ra hom nay an gi luon a!",0,normal
+"Bố ơi cái tivi phòng khách tự dưng mất tiếng rồi, chắc bấm nhầm nút tắt tiếng trên điều khiển để tối con về xem lại cho bố nhé.",0,normal
+"Các bạn ơi ai đăng ký hiến máu tình nguyện ở trường ngày [DATE] thì tối nay nhớ ngủ sớm và sáng mai ăn sáng đầy đủ nhé!",0,normal
+"Anh ơi chiều nay mưa to đường ngập khúc gầm cầu đấy, anh đi vòng lên đường trên cao cho an toàn đừng lội nước chết máy nha.",0,normal
+"Cô ơi bé nhà cháu hôm nay về kể được cô tặng phiếu bé ngoan mà vui suốt cả tối, khoe với ông bà mãi không thôi ạ 🥰",0,normal
+"Ê mày ơi dạo này có bộ truyện tranh nào hay không giới thiệu tao đọc giải trí buổi tối với.",0,normal
+"Mẹ ơi tuần sau nhà mình có khách ở quê ra chơi, con dọn sẵn phòng trống với giặt lại bộ ga gối thơm tho rồi nha mẹ.",0,normal
+"ban oi chieu nay may gio ban ve, co tien duong ghe qua nha sach mua gium minh hop but bi xanh voi nha",0,normal
+"Chú ơi giống hoa hồng chú cho cháu bữa trước nay nở ra bông to và thơm lắm chú ạ, cháu chụp ảnh gửi chú xem nè 🌹",0,normal
+"Mày ơi hôm qua tao tập nấu bún riêu cua mà quên mua mắm tôm, ăn vẫn ngon nhưng thấy thiếu thiếu mùi vị sao ấy haha!",0,normal
+"Anh ơi con mới mọc thêm cái răng sữa dưới rồi nè, hơi nhõng nhẽo đòi bế suốt nhưng không bị sốt đâu anh yên tâm.",0,normal
+"Chị ơi cuối tuần này công ty có tổ chức giải chạy nội bộ ở công viên, chị có đăng ký cự ly 5km chạy cho vui không?",0,normal
+"Ông nội ơi cháu vừa gửi cho ông mấy bài nhạc trữ tình ông thích vào máy rồi, ông bấm nút phát là nghe được luôn nhé.",0,normal
+"Ê nhóm mình ơi tối thứ 6 đi ăn nướng không, tao thèm thịt ba chỉ nướng chấm sốt me quá trời rồi 🤤",0,normal
+"Thầy ơi nhóm em đã chỉnh sửa lại phần biểu đồ theo góp ý của thầy và gửi bản mới qua email rồi ạ, mong thầy xem giúp nhóm em.",0,normal
+"me oi nay troi mat me qua, con ru em di dao bo quanh ho tap the duc xong ve an com me nau nhe!",0,normal
+"Mày ơi hôm nay gió mùa về lạnh đột ngột ghê, sáng mặc áo cộc tay đi làm giờ ngồi run cầm cập trong văn phòng nè.",0,normal
+"Chị ơi em mới trồng thử chậu rau mầm ngoài ban công mà sau 5 ngày lên xanh mướt nhìn thích mắt lắm luôn!",0,normal
+"Anh ơi tối nay anh nhớ khóa cửa cổng cẩn thận và rút sạc xe đạp điện của con trước khi đi ngủ nha.",0,normal
+"Bạn ơi ngày mai lớp mình học bù tiết 3-4 ở phòng 302 nhà A nhé, cô vừa thông báo lúc chiều sợ bạn chưa đọc.",0,normal
+"Bà ơi mai trời nắng ráo cháu sang chở bà đi chợ hoa mua mấy chậu cúc về bày trước sân cho đẹp nhà nhé bà!",0,normal
+"Ê mày ơi nghe nói tuần sau có hội sách giảm giá ở công viên Thống Nhất đấy, chủ nhật rảnh đi lượn lờ mua vài cuốn không?",0,normal
+"Mẹ ơi con vừa làm xong hộp muối dưa cải theo cách mẹ dạy, 2 hôm nữa chua vừa tới là có món dưa xào thịt bò ngon tuyệt vời!",0,normal
+"chi oi cho e hoi cho hoc boi cho tre em quanh khu nay cho nao sach se ma thay co day nhiet tinh chi nhi?",0,normal
+"Anh ơi hôm nay đường đi làm thoáng lạ thường, em chạy có 15 phút là tới công ty sớm nhất phòng luôn haha.",0,normal
+"Cả nhà ơi tối nay nhà mình ăn lẩu nấm chay thanh đạm đổi vị nhé, em đi chợ mua đủ các loại nấm tươi ngon lắm rồi!",0,normal
+"Mày ơi tao mới đổi sang dùng gối cao su non ngủ sướng cổ hẳn luôn, hết đau vai gáy mỗi sáng thức dậy rồi mày ạ.",0,normal
+"Bố ơi tháng sau con được nghỉ phép 4 ngày, con định đưa bố mẹ đi tắm suối khoáng nóng nghỉ dưỡng một chuyến bố thấy sao?",0,normal
+"ban oi nho mang theo o nha, du bao thoi tiet bao chieu nay khu vuc minh co mua rao bat chot do!",0,normal
+"Cô giáo ơi tuần sau gia đình em có việc về quê nên xin phép cho bé nghỉ học sáng thứ 2 ạ, chiều bé đi học lại bình thường ạ.",0,normal
+"Ê mày ơi hôm qua đi đám cưới bạn cấp 3 gặp lại bao nhiêu đứa cũ, nói chuyện cười vỡ bụng quên cả thời gian luôn 😂",0,normal
+"Chị ơi quán chè khúc bạch chị khen hôm trước tên là gì thế ạ, chiều nay em định ghé mua mấy hộp về cho cả nhà ăn.",0,normal
+"Ông bà ơi cháu mới học được cách gấp hạc giấy với máy bay đẹp lắm, chủ nhật về quê cháu gấp tặng ông bà đầy một hộp luôn!",0,normal
+"Anh ơi quạt máy trong phòng ngủ chạy hơi kêu cạch cạch, cuối tuần anh rảnh tháo ra tra ít dầu máy giùm em nhé.",0,normal
+"Mẹ ơi hôm nay con mua được nải chuối tiêu chín cây ngọt lịm, lát con mang sang đặt lên bàn thờ thắp hương mùng 1 nhé.",0,normal
+"may oi toi nay co ranh k qua nha tao choi boardgame voi may dua cung phong cho vui, co do an vat san luon!",0,normal
+"Các bạn ơi ai đi tham quan bảo tàng cùng câu lạc bộ sáng chủ nhật thì nhớ có mặt ở cổng trường đúng [TIME] để điểm danh lên xe nhé.",0,normal
+"Chị ơi em vừa xem dự báo thời tiết thấy cuối tuần nắng đẹp trời trong xanh luôn, đúng dịp nhà mình đi picnic thích quá!",0,normal
+"Em ơi anh đi siêu thị thấy dưa hấu đang vào mùa đỏ au ngọt lắm, anh mua nửa quả về bỏ tủ lạnh tối ăn cho mát nhé 🍉",0,normal
+"Bác ơi cháu cảm ơn bác nhiều lắm vì hôm qua cho nhà cháu mấy quả bầu non, nấu canh tôm ăn ngọt lừ luôn bác ạ!",0,normal
+"Mày ơi năm nay mùa hoa sữa nở sớm hay sao ấy, tối đi qua đoạn phố cũ thơm nồng nàn cả một góc đường luôn.",0,normal
+"Bố ơi con mới sắm cho bố đôi giày thể thao êm chân lắm để bố đi bộ buổi sáng, cuối tuần con mang về bố thử xem có vừa size không nha!",0,normal
+"chi oi be nha e dao nay me xep hinh lego lam, ngoi im ca tieng dong ho lap rap k xem tivi nua mung ghe",0,normal
+"Anh ơi nhớ mang áo mưa bỏ vào cốp xe nha, mây đen kéo tới đen kịt cả bầu trời rồi kia kìa!",0,normal
+"Bạn ơi tối nay bạn có đi tập yoga lớp [TIME] không, mình mới đăng ký thẻ tháng ở phòng tập chỗ bạn luôn cho có động lực!",0,normal
+"Mẹ ơi hôm nay con đi làm về sớm nên ghé chợ mua cá chép về nấu riêu, mẹ nghỉ tay đừng nấu cơm nha để con trổ tài!",0,normal
+"Ê mày ơi hôm qua tao mới đi cà phê trứng ở phố cổ ngon điên đảo luôn, bữa nào rảnh đi cùng tao uống thử đi!",0,normal
+"Cả lớp ơi cô dặn tiết thực hành ngày mai mọi người mang theo áo blouse trắng và sổ ghi chép đầy đủ nha.",0,normal
+"Bà ơi cháu mới mua cho bà cái máy đo huyết áp điện tử chữ to dễ đọc lắm, cuối tuần cháu về hướng dẫn bà cách bấm nút đo tại nhà nha.",0,normal
+"may oi cuoi tuan nay di cam trai o ngoai thanh k, thue leu ngu qua dem nuong thit ngam sao chill cuc ky!",0,normal
+"Anh ơi em vừa phơi quần áo trên sân thượng rồi, chiều anh về sớm nếu thấy trời lất phất mưa thì lên thu giúp em với nhé.",0,normal
+"Chị ơi em gửi chị mấy tấm ảnh tụi nhỏ chơi ở khu vui chơi hôm qua nè, đứa nào đứa nấy cười tươi rói dễ thương quá trời!",0,normal
+"Em ơi hôm nay là sinh nhật anh trai em đó, tối nay mình ghé mua cái bánh kem với giỏ trái cây qua nhà anh ấy ăn cơm nhé.",0,normal
+"Bạn ơi cho mình hỏi đường ra bến xe Mỹ Đình giờ này có hay tắc không nhỉ, mình sợ đi muộn lỡ chuyến xe về quê.",0,normal
+"Bố ơi vườn hoa giấy trước cổng nhà mình đợt này nở rực rỡ đẹp quá, chụp ảnh lên nhìn như góc phố Hội An luôn bố ạ 🌸",0,normal
+"Ê mày ơi nãy tao ăn bún đậu mắm tôm xong quên không mang kẹo cao su, giờ ngồi họp mà chỉ dám mím môi cười haha 😂",0,normal
+"Mẹ ơi tối nay con về ăn cơm nha, mẹ làm món trứng đúc thịt với rau luộc chấm kho quẹt là con ăn ba bát cơm luôn!",0,normal
+"chi oi cuoi tuan nay cho tui nho di so thu choi k, lau roi tui no chua duoc di xem voi voi huou cao co",0,normal
+"Chú ơi cháu vừa học xong bằng lái xe ô tô B2 rồi ạ, hôm nay thi sát hạch đỗ ngay lần đầu tiên mừng rớt nước mắt luôn chú ơi!",0,normal
+"Anh ơi máy lọc nước nhà mình báo đèn vàng rồi, chắc tới kỳ thay lõi lọc rồi đó cuối tuần gọi thợ hãng qua thay anh nhé.",0,normal
+"Cả nhà ơi chúc mọi người ngủ ngon nhé, mai đầu tuần ai cũng nhiều năng lượng và làm việc thật suôn sẻ nha ❤️",0,normal
+"Xin chia buồn sâu sắc cùng chị và gia đình trước sự mất mát lớn này, mong chị giữ gìn sức khỏe để lo chu toàn cho bác ạ.",0,normal
+"Chúc mừng sinh nhật mày nhé 🎂 tuổi mới luôn mạnh khỏe, công việc hanh thông, tiền vào như nước và sớm có người yêu nha!",0,normal
+"Em ơi sáng thứ 7 lúc [TIME] mình có lịch hẹn lấy cao răng ở phòng khám nha khoa gần nhà đấy, em đừng quên ăn sáng trước khi đi nhé.",0,normal
+"Chị ơi em vừa gửi bản báo cáo tổng kết tháng vào email chị rồi ạ, chị xem qua có cần chỉnh sửa số liệu chỗ nào báo em sửa ngay nhé.",0,normal
+"Cư dân tòa B ơi sáng mai ban quản lý có lịch phun thuốc diệt muỗi khu vực hành lang và sân chơi, mọi người nhớ đóng cửa sổ nhé.",0,normal
+"Nghe tin ông nhà bạn vừa mất mà bàng hoàng quá, mình gửi lời chia buồn chân thành tới bạn và gia đình, có cần phụ giúp gì cứ gọi mình nhé.",0,normal
+"Mày ơi chiều nay [TIME] tao có hẹn cắt tóc uốn mái ở salon quen, mày có đi cùng gội đầu dưỡng sinh cho thư giãn không?",0,normal
+"Chúc cô chú năm mới dồi dào sức khỏe, an khang thịnh vượng, lúc nào cũng vui vẻ bên con cháu ạ 🧧❤️",0,normal
+"Sếp ơi hôm nay em bị cảm sốt nhẹ nên xin phép làm việc tại nhà một ngày ạ, các đầu việc gấp em vẫn theo sát và trả đúng tiến độ.",0,normal
+"ban oi con cun nha ban dao nay lon chua, hom nao cho no ra cong vien choi voi con meo nha minh nha 🐶",0,normal
+"Anh ơi chiều nay xe ô tô tới kỳ bảo dưỡng định kỳ 10.000km rồi, anh đặt lịch hẹn ở gara hãng lúc [TIME] mai nhé cho khỏi phải chờ.",0,normal
+"Chị ơi nghe bảo bác trai mới ốm dậy, em chúc bác mau chóng bình phục sức khỏe nha, cuối tuần em ghé thăm hai bác ạ.",0,normal
+"Mọi người ơi máy in tầng 3 đang hết giấy A4 rồi, bạn nào đi ngang kho văn phòng phẩm mang giúp lên một ram với nhé, cảm ơn nhiều!",0,normal
+"Chúc mừng ngày phụ nữ Việt Nam 20/10 chị em trong phòng mình lúc nào cũng xinh đẹp, rạng rỡ và hạnh phúc nha 💐",0,normal
+"Ê mày ơi dạo này tao đau mỏi lưng quá, mày biết chỗ nào vật lý trị liệu hay massage cổ vai gáy ổn quanh đây không chỉ tao với.",0,normal
+"me oi nay con nghe tin bac hang xom o que moi mat, me thay mat con thap nen nhang chia buon cung gia dinh bac voi nha me",0,normal
+"Anh ơi em vừa đặt lịch hẹn khám da liễu cho hai vợ chồng vào sáng chủ nhật lúc [TIME] rồi nha, sáng đó dậy sớm chút mình đi luôn.",0,normal
+"Bạn ơi cái máy sấy tóc hôm bữa bạn mua dùng có êm không, loại của mình ở nhà mới cháy mô tơ đang tính đổi cái mới bền bền.",0,normal
+"Chào cả phòng, chiều nay [TIME] em mời mọi người ly trà sữa nhân dịp em hết thử việc lên nhân viên chính thức nhé, ai uống vị gì nhắn vào đây nha 🧋",0,normal
+"Cô ơi tiệm may của cô tuần này có nhận sửa gấu quần jeans không ạ, chiều mai [TIME] cháu mang qua nhờ cô sửa giùm 2 chiếc nhé!",0,normal
+"Chúc anh chị kỷ niệm ngày cưới thật ngọt ngào, trăm năm hạnh phúc và mãi giữ được lửa yêu thương như thuở ban đầu ❤️",0,normal
+"may oi nay dieu hoa trong phong lam viec lanh sun ca nguoi, chieu nho mang theo ao khoac mong k lai cam lanh do",0,normal
+"Bác ơi cháu nghe mẹ nói bác vừa mổ đục thủy tinh thể thành công rồi, cháu chúc bác sớm sáng mắt khỏe mạnh ăn ngon ngủ yên nha bác!",0,normal
+"Anh ơi chiều nay em hẹn anh thợ điều hòa qua vệ sinh 2 cái máy lạnh lúc [TIME], anh ở nhà mở cửa cho anh ấy làm giúp em với.",0,normal
+"Mọi người ở tầng 8 ơi có nhà nào thấy bé mèo tam thể đeo vòng cổ màu đỏ đi lạc ngoài hành lang không ạ? Nhà em quên đóng cửa ban công bé chạy mất rồi 😭",0,normal
+"Chị ơi bản thiết kế banner chiến dịch tháng sau em vừa cập nhật xong, chị vào kiểm tra màu sắc với phông chữ xem đã ưng chưa ạ.",0,normal
+"Xin chia buồn cùng anh và gia quyến, cầu mong hương hồn bà cụ sớm siêu thoát về cõi vĩnh hằng.",0,normal
+"Ê mày ơi mai có lịch hẹn tập PT ở phòng gym lúc [TIME] chiều đúng không, đừng có trốn tập đi uống trà sữa đấy nhé 😂",0,normal
+"Mẹ ơi chúc mừng sinh nhật mẹ yêu 🌹 con chúc mẹ luôn khỏe mạnh, ít lo nghĩ và luôn vui cười mỗi ngày bên bố và tụi con!",0,normal
+"ban oi cho minh hoi tiem rua xe gan chung cu minh mo cua den may gio toi nhi, nay di mua xe ban qua troi",0,normal
+"Chị ơi em gửi lịch nghỉ phép năm của em từ ngày [DATE] đến [DATE] để chị duyệt trên hệ thống giúp em với ạ, em đã bàn giao công việc đầy đủ cho bạn cùng nhóm rồi.",0,normal
+"Anh ơi sáng mai [TIME] nhà mình có hẹn với bác sĩ thú y tiêm phòng dại định kỳ cho bé cún nha, anh nhớ chuẩn bị sổ tiêm của nó.",0,normal
+"Bác ơi cháu chúc bác tuổi mới bách niên giai lão, khỏe mạnh vui vầy cùng con cháu và luôn minh mẫn ạ!",0,normal
+"Mày ơi cái nồi cơm điện tử nhà mày mua hãng nào mà nấu cơm dẻo thế, nhà tao định đổi nồi mới cho mẹ tao dùng cho bền.",0,normal
+"Cư dân chung cư mình lưu ý: Hầm B2 đang sửa vạch kẻ sơn khu vực đỗ xe máy từ sáng nay, mọi người tạm di chuyển xe xuống hầm B3 nhé.",0,normal
+"Chào bạn, nghe tin bạn vừa bị sốt xuất huyết phải nghỉ ở nhà mấy hôm nay, chúc bạn uống nhiều nước dừa mau khỏe để sớm đi làm lại nha!",0,normal
+"Em ơi tối mai [TIME] anh có lịch hẹn gặp anh bạn cũ thời đại học ở quán bia gần nhà, ăn uống xong khoảng [TIME] anh về sớm nhé.",0,normal
+"chi oi cho e hoi file hop dong mau tieng anh chi luu o thu muc nao tren o chung cong ty vay a, e tim mai k thay",0,normal
+"Mày ơi bộ ga giường lụa Tencel mới mua nằm mát rượi thích cực kỳ, mùa hè ngủ không cần bật điều hòa thấp luôn ấy!",0,normal
+"Chúc mừng gia đình anh chị đón thành viên mới mẹ tròn con vuông nhé 👶 chúc bé hay ăn chóng lớn, ngoan ngoãn khỏe mạnh!",0,normal
+"Bố ơi con mới hẹn lịch cắt mắt kính mới cho bố chiều thứ 7 này ở tiệm kính quen ngoài phố, có máy đo hiện đại lắm bố ạ.",0,normal
+"Xin gửi lời chia buồn sâu sắc nhất tới em và gia đình, mong em nén đau thương sớm vượt qua giai đoạn khó khăn này.",0,normal
+"Anh ơi trưa nay công ty đặt cơm hộp văn phòng món cá kho tộ với canh chua, anh có đăng ký suất không để em báo chị hành chính?",0,normal
+"may oi cuoi tuan nay ranh k phu tao khien cai tu sach moi mua len tang 3 voi, xong tao khao chau bun bo hue full topping haha!",0,normal
+"Chị ơi cảm ơn chị rất nhiều vì hôm qua đã nhiệt tình hướng dẫn em cách dùng hàm Excel mới, nhờ chị mà em làm báo cáo nhanh gấp đôi luôn!",0,normal
+"Bà ơi con nghe mẹ bảo mấy hôm nay trái gió trở trời bà hay đau khớp gối, bà nhớ ngâm chân nước gừng muối ấm trước khi ngủ cho dễ chịu nha bà.",0,normal
+"Bạn ơi sáng thứ 5 lúc [TIME] mình hẹn nhau ở thư viện làm tiếp bài nghiên cứu khoa học nhé, nhớ mang laptop sạc đầy pin.",0,normal
+"Mọi người trong nhóm chung cư ơi có ai biết số bác thợ sửa ống nước uy tín không cho nhà mình xin với, cái vòi rửa bát tự dưng bị rỉ nước.",0,normal
+"Chúc mừng tân gia hai vợ chồng mày nha 🏠 nhà mới rộng rãi thoáng mát quá, chúc gia đình làm ăn phát đạt tràn ngập tiếng cười!",0,normal
+"em oi chieu nay anh co lich hen thay nhot xe may luc [TIME], xong anh ghe cho mua it trai cay ve nha luon nhe",0,normal
+"Chị ơi em vừa đặt lịch chụp ảnh gia đình kỷ niệm cho bố mẹ vào sáng chủ nhật ngày [DATE] ở studio gần công viên rồi ạ.",0,normal
+"Nghe tin chú ở quê ốm nặng cả nhà lo quá, chúc chú kiên cường điều trị mau chóng qua khỏi để sớm về nhà với cô và các em.",0,normal
+"Mày ơi cái máy hút bụi cầm tay không dây mày giới thiệu xài sướng dã man, hút sạch bong lông mèo trên sofa trong 5 phút!",0,normal
+"Các bạn ơi chiều nay [TIME] phòng mình có buổi đào tạo nội bộ về kỹ năng thuyết trình ở phòng họp lớn, mọi người mang sổ bút đầy đủ nhé.",0,normal
+"Chúc mừng giáng sinh an lành ấm áp tới tất cả bạn bè và người thân 🎄 tối nay ai đi dạo nhà thờ nhớ mặc ấm nha!",0,normal
+"Anh ơi em mới đặt lịch đi khám thai định kỳ tuần 24 vào sáng thứ 7 lúc [TIME] rồi đó, hôm đó anh nghỉ làm đưa em đi cùng nhé ❤️",0,normal
+"ban oi cho minh hoi mua hat giong hoa huong duong o dau uy tin nhi, minh muon trong vai chau ngoai san thuong cho dep",0,normal
+"Cô ơi cháu gửi lời chúc mừng ngày nhà giáo Việt Nam 20/11 tới cô ạ, chúc cô luôn mạnh khỏe và giữ mãi ngọn lửa yêu nghề trồng người!",0,normal
+"Ê mày ơi dạo này tao đang tập làm bánh mì hoa cúc bằng nồi chiên không dầu, mẻ đầu hơi cháy vỏ nhưng bên trong mềm thơm phết 😂",0,normal
+"Chị ơi chiều nay bên đối tác gửi mẫu sản phẩm mới qua văn phòng, chị ký nhận giúp em rồi để trên bàn làm việc của em nhé em cảm ơn ạ.",0,normal
+"Cả xóm mình ơi chiều chủ nhật tuần này tổ dân phố phát động dọn vệ sinh ngõ xóm lúc [TIME], mỗi nhà cử một người ra phụ quét dọn cho sạch đẹp nhé!",0,normal
+"Chia buồn cùng cậu và gia đình nhé, biết tin bà ngoại cậu mất mà thương quá, cậu cố gắng giữ gìn sức khỏe lo hậu sự chu toàn.",0,normal
+"Mày ơi mai [TIME] tao có hẹn phỏng vấn vòng 2 bên công ty mới, chúc tao tự tin trả lời trôi chảy rước được offer ngon nhé 🤞",0,normal
+"Mẹ ơi con mua được cho bố mấy hộp trà sen Tây Hồ thơm lắm, cuối tuần về con pha mời bố uống thưởng trà!",0,normal
+"chi oi nay e quen mang the ra vao van phong roi, lat [TIME] chi xuong sanh quet the giup e len tang voi a huhu 😅",0,normal
+"Anh ơi chiều nay nhớ qua tiệm giặt là lấy hai chiếc áo vest anh gửi hôm thứ 2 nhé, giấy hẹn ghi lấy sau [TIME] hôm nay đấy.",0,normal
+"Chúc em trai thi tốt nghiệp đạt kết quả thật cao nha, cứ bình tĩnh đọc kỹ đề bài đừng vội vàng là làm ngon ơ thôi!",0,normal
+"Bạn ơi dạo này thời tiết giao mùa dễ bị viêm họng lắm, sáng dậy nhớ súc miệng nước muối ấm và uống trà mật ong chanh cho ấm cổ nhé.",0,normal
+"Ê mày ơi tao mới mua cái bàn phím cơ gõ nghe lạch cạch đã tai cực kỳ, làm việc thấy có cảm hứng hẳn lên haha!",0,normal
+"Chị ơi em gửi chị danh sách khách mời hội thảo tuần tới rồi nhé, tổng cộng có 45 khách xác nhận tham dự trực tiếp ạ.",0,normal
+"Cư dân tầng 12 ơi nhà ai đang khoan tường trưa nay thế ạ, cho xin nghỉ giờ trưa đến [TIME] để các cháu nhỏ ngủ một chút với nhé, cảm ơn nhiều ạ!",0,normal
+"Bác ơi cháu nghe tin bác bị đau răng sưng má mấy hôm nay, bác ăn cháo loãng ấm thôi đừng ăn đồ cứng nhé chúc bác mau hết đau!",0,normal
+"Anh ơi thứ 4 tuần sau mình có lịch hẹn công chứng mua bán xe lúc [TIME] sáng ở phòng công chứng số 1 nhé, anh chuẩn bị sẵn giấy tờ gốc.",0,normal
+"may oi biet cho nao sua giay the thao bi bung keo kheo k, doi giay yeu thich cua tao bi ho de mot ti tiec qua",0,normal
+"Chúc mừng anh thăng chức trưởng phòng nhé 🎉 bao nhiêu nỗ lực thời gian qua cuối cùng cũng được ghi nhận xứng đáng quá anh ơi!",0,normal
+"Em ơi tối nay anh về nhà bố mẹ vợ ăn cơm luôn nhé, mẹ bảo mới nấu nồi giả cầy ngon lắm gọi hai đứa sang ăn sớm.",0,normal
+"Chị ơi em xin phép nghỉ nửa ngày chiều thứ 6 để đưa con đi khám tổng quát định kỳ trước khi vào năm học mới ạ.",0,normal
+"Bạn ơi cảm ơn bạn rất nhiều vì hộp mứt gừng tự làm hôm qua tặng mình, cay cay ngọt ngọt uống với trà nóng chuẩn bài mùa đông luôn!",0,normal
+"Mày ơi con chó nhà tao hôm nay biết bắt tay với ngồi yên chờ ăn rồi nè, thông minh ghê quay clip cho mày xem cười xỉu 🐕",0,normal
+"Xin chia buồn sâu sắc cùng gia đình chú thím, mong chú thím nén đau thương giữ gìn sức khỏe, cháu ở xa không kịp về thắp hương cho ông được.",0,normal
+"Anh ơi sáng mai [TIME] thợ lắp rèm cửa hẹn qua đo kích thước phòng khách nhà mình đó, anh sắp xếp ở nhà đón thợ khoảng 30 phút nha.",0,normal
+"chi oi cho e hoi chi hay mua hat dieu rang cui loai ngon o cho nao vay a, e tinh mua may hop bieu khach hang dip Tet",0,normal
+"Mọi người ơi phòng họp nhỏ tầng 4 từ [TIME] đến [TIME] chiều nay team Marketing đặt trước rồi nhé, các team khác cần họp thì đặt phòng lớn nha.",0,normal
+"Chúc bạn có một chuyến du lịch Phú Quốc thật nhiều niềm vui, ăn hải sản thả ga và chụp thật nhiều ảnh đẹp mang về khoe nhé 🏖️",0,normal
+"Mẹ ơi mấy hôm nay con thấy mẹ hay thức khuya xem điện thoại đấy nhé, mẹ ngủ sớm trước [TIME] cho mắt đỡ mỏi và giữ sức khỏe nha mẹ!",0,normal
+"Ê mày ơi tao vừa tập nấu phở bò bằng nồi áp suất điện, nước dùng trong veo thơm mùi quế hồi ăn ngon không kém ngoài hàng luôn!",0,normal
+"Bà ơi cháu hẹn bác sĩ đông y châm cứu bấm huyệt tại nhà cho bà vào chiều thứ 5 lúc [TIME] rồi nhé, để đỡ đau nhức vai gáy ạ.",0,normal
+"Bạn ơi cái tai nghe chống ồn bạn đang đeo nghe có bị đau tai không, mình đang tìm một cái để đeo học tiếng Anh cho tập trung.",0,normal
+"Anh ơi hôm nay sinh nhật bố đấy, chiều anh về sớm đón mẹ với em đi ăn nhà hàng mừng thọ bố nha 🎂",0,normal
+"ban oi nay di lam ve nho ghé lay giup minh ao mua minh treo o cay moc gan cua van phong nhe, nay minh di voi quen cam",0,normal
+"Chị ơi em vừa đặt lịch chăm sóc da mặt ở spa gần nhà vào chiều thứ 7 lúc [TIME], chị đi cùng em cho vui đi lâu rồi chị em mình chưa đi làm đẹp!",0,normal
+"Nghe tin bạn bị ngã xe trầy xước chân tay mà xót quá, nhớ bôi thuốc sát trùng đều đặn kiêng ăn rau muống cho khỏi sẹo nha bạn ơi!",0,normal
+"Các anh chị ơi chiều nay [TIME] bộ phận IT sẽ bảo trì máy chủ nội bộ trong khoảng 30 phút, mọi người nhớ lưu toàn bộ tài liệu đang làm lại nhé.",0,normal
+"Chúc mừng năm mới cả gia đình mình 🎆 chúc ông bà sống lâu trăm tuổi, bố mẹ khỏe mạnh bình an và tụi nhỏ học hành tấn tới!",0,normal
+"Mày ơi nhà tao mới nhận nuôi thêm một bé mèo mướp con xinh xỉu, nó quấn người suốt ngày cứ nằm cuộn tròn trên đùi tao ngủ thôi 🐱",0,normal
+"Anh ơi tối thứ 6 tuần này nhà mình có lịch hẹn ăn tối với gia đình anh bạn thân ở quán đồ Nhật lúc [TIME] nhé, em đặt bàn phòng riêng rồi.",0,normal
+"Cư dân chung cư ơi ai để quên chiếc ô màu đen ở thang máy số 2 tòa A thì xuống quầy lễ tân nhận lại giúp bác bảo vệ nhé.",0,normal
+"chi oi em moi tim duoc kenh youtube day tap pilates tai nha hay lam, ngay tap 20 phut thay nguoi deo dai do dau lung han",0,normal
+"Chú ơi cháu chúc chú sớm bình phục sau ca tiểu phẫu nhé, chú cứ nghỉ ngơi tĩnh dưỡng đừng vội đi làm lại sớm quá ạ!",0,normal
+"Bạn ơi cho mình hỏi tiệm bánh kem nào ít ngọt mà trang trí tinh tế quanh quận Ba Đình nhỉ, tuần sau sinh nhật mẹ mình rồi.",0,normal
+"Mày ơi chiều nay tao có hẹn gặp kiến trúc sư xem bản vẽ cải tạo phòng bếp lúc [TIME], hồi hộp quá mong sao sửa xong đẹp như mơ!",0,normal
+"Chị ơi em vừa cập nhật lại lịch trực cuối tuần của cả nhóm trên file chung rồi ạ, chị vào xác nhận giúp em xem ca trực của chị có bị trùng lịch bận không nhé.",0,normal
+"Xin gửi lời chia buồn chân thành tới thầy và gia đình, mong thầy giữ sức khỏe sớm vượt qua nỗi mất mát to lớn này ạ.",0,normal
+"Em ơi sáng nay anh dậy sớm pha sẵn bình trà hoa cúc mật ong để trên bàn bếp rồi, lát em dậy uống một ly cho ấm bụng rồi hãy đi làm nha ❤️",0,normal
+"ban oi cho minh hoi mua sach tham khao on thi IELTS o nha sach nao day du nhat nhi, chieu minh chay qua mua luon",0,normal
+"Bác ơi cháu cảm ơn bác đã gửi biếu nhà cháu hũ mắm tép chưng thịt, ăn với cơm nóng buổi tối ngon xuất sắc luôn bác ạ!",0,normal
+"Mày ơi dạo này tao nghiện trồng sen đá trên bàn làm việc, mua có 3 chậu bé xíu mà nhìn xanh mát cả góc văn phòng thích lắm!",0,normal
+"Anh ơi ngày mai [TIME] có anh thợ lắp mạng cáp quang mới hẹn qua nhà mình kéo dây, anh nhớ để ý điện thoại nghe máy chỉ đường cho anh ấy nhé.",0,normal
+"Chúc mừng sinh nhật sếp ạ 🎉 chúc sếp luôn dồi dào sức khỏe, bản lĩnh vững vàng và dẫn dắt phòng mình gặt hái thêm nhiều thành công mới!",0,normal
+"Chị ơi em nghe tin bé nhà chị vừa bị thủy đậu, chị nhớ giữ vệ sinh cho bé tránh gãi vỡ nốt nha, chúc bé mau khỏi để đi học lại với các bạn!",0,normal
+"Ê mày ơi hôm qua đi mua đôi giày chạy bộ mới thử đi nhẹ tênh luôn, cuối tuần này ra công viên chạy thử một vòng khai trương giày mới đi!",0,normal
+"Mọi người ơi sáng mai [TIME] văn phòng có lịch kiểm tra hệ thống báo cháy định kỳ, chuông sẽ reo thử khoảng 2 phút nên cả nhà đừng giật mình nhé.",0,normal
+"Bố ơi con mới hẹn thợ sửa máy giặt ở trung tâm bảo hành qua nhà lúc [TIME] chiều mai để kiểm tra cái van xả nước rồi bố ạ.",0,normal
+"me oi nay con nau mon ga ham thuoc bac ngon lam, de con muc ra cap long chieu tan lam mang qua cho bo me an boi bo nha",0,normal
+"Bạn ơi dạo này công việc có bận lắm không, hôm nào rảnh buổi tối hẹn nhau đi ăn chè bưởi tâm sự một bữa nhé nhớ bạn ghê!",0,normal
+"Chị ơi em gửi lại chị bản slide đã chỉnh sửa theo góp ý cuộc họp sáng nay rồi ạ, chị kiểm tra giúp em xem đã đủ ý để mai trình bày với khách chưa nhé.",0,normal
+"Chúc gia đình cô chú một kỳ nghỉ lễ thật vui vẻ, bình an và có nhiều kỷ niệm đáng nhớ bên nhau ạ!",0,normal
+"Anh ơi sáng thứ 2 tuần tới mình có lịch hẹn làm thủ tục sang tên sổ đỏ ở văn phòng đăng ký đất đai lúc [TIME] nha, nhớ xin nghỉ sáng đó trước.",0,normal
+"Mày ơi cái chảo chống dính đá hoa cương tao mới mua chiên trứng không cần dầu mà vẫn trượt băng băng luôn, đúng là tiền nào của nấy 😂",0,normal
+"Cả khu phố ơi chiều nay có xe thu gom rác cồng kềnh đi qua ngõ lúc [TIME], nhà ai có bàn ghế cũ hay nệm hỏng cần bỏ thì mang ra đầu ngõ nhé.",0,normal
+"Nghe tin bố em vừa qua đời mà chị thương quá, chị xin gửi lời chia buồn sâu sắc tới em và mẹ, cố gắng giữ sức khỏe nhé em ơi.",0,normal
+"Em ơi tối nay trời mát anh hẹn anh thợ cắt tỉa cây cảnh ngoài sân vào sáng mai [TIME], cây khế tốt um cả lối đi rồi.",0,normal
+"chi oi cho e xin dia chi tiem sua quan ao nhanh lay lien gan cong ty voi, cai khoa keo vay e vua bi ket ngay gio nghi trua huhu",0,normal
+"Chúc mừng bạn tốt nghiệp loại Giỏi nhé 🎓 bao nhiêu đêm thức trắng làm khóa luận cuối cùng cũng hái quả ngọt rồi, tự hào về bạn quá!",0,normal
+"Mẹ ơi con vừa đặt lịch khám mắt định kỳ cho ông bà ở bệnh viện chuyên khoa vào sáng thứ 5 lúc [TIME] rồi, sáng đó con nghỉ làm chở ông bà đi nha.",0,normal
+"Bạn ơi cái bình đun nước siêu tốc thủy tinh dùng có nhanh đóng cặn không nhỉ, mình thấy nhìn đẹp quá mà hơi phân vân độ bền.",0,normal
+"Anh ơi chiều nay anh đi làm về nhớ ghé tiệm bánh mì mua giùm em 2 ổ pate trứng cho hai đứa nhỏ ăn xế nhé.",0,normal
+"Mọi người ơi tủ lạnh chung ở pantry công ty chiều thứ 6 sẽ được cô tạp vụ tổng vệ sinh nhé, ai còn đồ ăn hộp nhựa nhớ mang về hết trước [TIME].",0,normal
+"may oi nay tao moi hoc duoc cach pha ca phe muoi tai nha beo ngay ngon y nhu ngoai tiem, mai mang binh len cong ty cho may uong thu!",0,normal
+"Bác ơi cháu nghe nói bác mới bị đau vai gáy do nằm sai tư thế, cháu chúc bác mau khỏe lại nhé, bác nhớ chườm ấm mỗi tối cho giãn cơ ạ.",0,normal
+"Chị ơi em hẹn khách hàng qua văn phòng ký hợp đồng vào [TIME] sáng mai rồi ạ, em đã đặt sẵn phòng họp tầng 2 và chuẩn bị nước uống đầy đủ.",0,normal
+"Chúc anh có một chuyến công tác nước ngoài thuận lợi, ký được nhiều hợp đồng lớn và sớm bình an trở về với gia đình nhé!",0,normal
+"Ê mày ơi cuối tuần này tao có hẹn đi làm móng với mấy chị em trong phòng, mày có rảnh thì đi cùng làm bộ nail xinh đi chơi lễ không?",0,normal
+"Bố ơi cái đồng hồ treo tường phòng khách chạy chậm mất 10 phút rồi, chắc sắp hết pin để tối con mua vỉ pin mới về thay cho bố nhé.",0,normal
+"ban oi cho minh hoi lich mo cua cua thu vien quoc gia vao cuoi tuan nhu the nao nhi, thu 7 nay minh muon qua ngoi doc sach yen tinh",0,normal
+"Cư dân ơi sáng nay ai đi tập thể dục ở công viên nội khu nhặt được chùm chìa khóa xe máy có móc hình chú gấu thì nhắn mình với ạ, mình xin cảm ơn nhiều!",0,normal
+"Xin chia buồn cùng gia đình bạn trước nỗi mất mát không gì bù đắp được này, cầu mong bác yên nghỉ nơi chín suối.",0,normal
+"Chị ơi em vừa đặt bàn ăn trưa cho 10 người phòng mình lúc [TIME] ở quán cơm niêu cạnh công ty rồi nhé, đúng giờ mình cùng đi cho đỡ đông.",0,normal
+"Mày ơi tao mới sắm cái máy ép chậm làm nước ép táo cần tây uống sáng nào cũng thấy da dẻ tươi tắn hẳn lên luôn!",0,normal
+"Anh ơi thứ 3 tuần sau em có lịch hẹn gặp bác sĩ nha khoa kiểm tra lại răng khôn lúc [TIME] chiều, chắc hôm đó em về nhà hơi muộn chút nha.",0,normal
+"Chúc mừng ngày Quốc tế Phụ nữ 8/3 mẹ và chị gái ❤️ cảm ơn mẹ và chị lúc nào cũng yêu thương chăm lo cho cả gia đình mình!",0,normal
+"Em ơi cái máy lọc không khí trong phòng ngủ bật lên thấy hết hẳn mùi nấu ăn với bụi mịn, từ hôm mua về hai đứa đỡ hắt hơi sáng sớm hẳn.",0,normal
+"chi oi cho e hoi chi hay dat hoa tuoi tang doi tac o shop nao dep ma giao dung gio a, sang mai ben e can 1 lang hoa chuc mung khai truong",0,normal
+"Bạn ơi nghe tin bạn mới bị trật cổ chân khi đi cầu thang, nhớ kê cao chân chườm lạnh nghỉ ngơi vài ngày cho mau khỏi hẳn nhé!",0,normal
+"Mày ơi chiều mai [TIME] tao có lịch hẹn kiểm tra định kỳ xe máy ở hãng, xong việc tao ghé qua chỗ mày trả quyển sách mượn hôm trước luôn nha.",0,normal
+"Các bạn ơi ai chưa điền size áo đồng phục cho chuyến du lịch công ty tháng sau thì vào bảng tính điền trước [TIME] hôm nay giúp bộ phận nhân sự nhé.",0,normal
+"Bà ơi cháu mới mua mấy gói hạt sen khô đặc sản Huế ngon lắm, cuối tuần về cháu nấu chè sen long nhãn cho cả nhà mình cùng ăn giải nhiệt nhé bà!",0,normal
+"Anh ơi tối nay em học lớp tiếng Anh giao tiếp online từ [TIME] đến [TIME], anh chơi với con ngoài phòng khách giúp em một chút để em tập trung nha.",0,normal
+"Chúc bạn tuổi mới thật nhiều niềm vui, luôn giữ được tinh thần lạc quan yêu đời và sớm thực hiện được tất cả dự định ấp ủ trong năm nay nhé 🎈",0,normal
+"Cả phòng ơi cuối tuần vui vẻ nhé, nạp lại năng lượng thật đầy để thứ 2 mình cùng tăng tốc hoàn thành dự án tháng này thật xuất sắc nha!",0,normal

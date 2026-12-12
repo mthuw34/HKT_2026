@@ -21,7 +21,8 @@ def extract_indicators(text,req):
     return items
 
 class Orchestrator:
-    def __init__(self,provider=None,index=None,db=None):
+    def __init__(self,provider=None,index=None,db=None,use_ml=True):
+        self.use_ml=use_ml
         self.provider=provider if provider is not None else create_provider()
         self.index=index if index is not None else ScenarioIndex()
         self.db=db if db is not None else ReportsDB()
@@ -46,7 +47,11 @@ class Orchestrator:
         llm_configured=not isinstance(self.provider,NullProvider)
         if llm is None: unavailable.append("llm")
         if req.source=="shared_image" and llm is None: unavailable.append("image_analysis")
-        risk=score_risk(req,text,url,reports,matches,llm,llm_failed=llm_error or (llm is None and (llm_configured or req.source=="shared_image")))
+        from app.ml.model import get_model
+        model=get_model() if self.use_ml else None
+        ml=model.probability(text) if model else None
+        if model is None and self.use_ml: unavailable.append("ml_model")
+        risk=score_risk(req,text,url,reports,matches,llm,ml=ml,ml_threshold=model.threshold if model else 0.56,llm_failed=llm_error or (llm is None and (llm_configured or req.source=="shared_image")))
         # A deliberately unconfigured LLM (rules-only mode) is not a failed check.
         failed_checks=[u for u in unavailable if not (u=="llm" and not llm_configured and not llm_error)]
         if failed_checks and risk["level"]=="GREEN": risk.update(level="YELLOW",score=max(31,risk["score"]))
@@ -60,7 +65,7 @@ class Orchestrator:
         for item in url["results"]:
             if item.get("reasons_vi"):
                 evidence.append({"type":"url","value":item["url"],"finding":"; ".join(item["reasons_vi"][:3])})
-        verdict=Verdict(event_id=req.event_id,**{**risk,"reasons":reasons[:3]},scenario_id=scenario["id"] if scenario else None,scenario_vi=scenario["name_vi"] if scenario else None,advice=advice[:3],next_steps_predicted=((llm or {}).get("next_steps_predicted") or (scenario["next_steps"] if scenario else []))[:2],sources=[{"title":s["title"],"url":s["url"]} for s in (scenario["sources"] if scenario else [])],evidence=evidence,unavailable_checks=unavailable,analyzed_by="rules+llm" if llm else "rules")
+        verdict=Verdict(event_id=req.event_id,**{**risk,"reasons":reasons[:3]},scenario_id=scenario["id"] if scenario else None,scenario_vi=scenario["name_vi"] if scenario else None,advice=advice[:3],next_steps_predicted=((llm or {}).get("next_steps_predicted") or (scenario["next_steps"] if scenario else []))[:2],sources=[{"title":s["title"],"url":s["url"]} for s in (scenario["sources"] if scenario else [])],evidence=evidence,unavailable_checks=unavailable,analyzed_by="rules"+("+ml" if ml is not None else "")+("+llm" if llm else ""))
         logging.getLogger(__name__).info("event_id=%s level=%s scenario_id=%s duration_ms=%.1f",req.event_id,verdict.level,verdict.scenario_id,(time.perf_counter()-started)*1000)
         return verdict
 

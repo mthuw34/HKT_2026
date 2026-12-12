@@ -58,7 +58,8 @@ class Verdict(BaseModel):
     evidence: list[Evidence] = Field(default_factory=list)
     sources: list[Source] = Field(default_factory=list)
     unavailable_checks: list[str] = Field(default_factory=list)
-    analyzed_by: Literal["rules", "rules+llm"] = "rules"
+    analyzed_by: Literal["rules", "rules+ml", "rules+llm", "rules+ml+llm"] = "rules"
+    ml_probability: float | None = None
 
 class Indicator(BaseModel):
     type: Literal["phone", "url", "account"]
