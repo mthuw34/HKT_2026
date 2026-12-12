@@ -44,7 +44,7 @@ class Repository(private val context: Context, val store: Store, private val vau
   val profile = old?.let { WireJson.decodeFromString<StyleProfile>(it.profileJson) } ?: StyleProfile()
   val hour = Instant.ofEpochMilli(now).atZone(ZoneId.systemDefault()).hour
   val signals = if (contact != null) profiler.signals(profile, raw, hour, contact.name) else ContactSignals()
-  val send = image != null || filter.shouldSend(raw, contact != null, signals)
+  val send = true // Every message is analyzed locally, including ordinary messages.
   // Do not teach the baseline using suspicious messages (profile poisoning).
   if (contact != null && !filter.hasRisk(raw) && signals.style_deviation <= 0.6) {
    store.putProfile(ContactProfile(key!!, WireJson.encodeToString(profiler.update(profile, raw, hour)), now))
@@ -65,7 +65,7 @@ class Repository(private val context: Context, val store: Store, private val vau
  }
  fun schedule() {
   WorkManager.getInstance(context).enqueueUniqueWork("analysis", ExistingWorkPolicy.APPEND_OR_REPLACE,
-   OneTimeWorkRequestBuilder<AnalyzeWorker>().setConstraints(Constraints.Builder().setRequiredNetworkType(NetworkType.CONNECTED).build())
+   OneTimeWorkRequestBuilder<AnalyzeWorker>()
     .setBackoffCriteria(BackoffPolicy.EXPONENTIAL, 30, java.util.concurrent.TimeUnit.SECONDS).build())
  }
  suspend fun erase(withdraw: Boolean) = gate.withLock {

@@ -1,6 +1,6 @@
 <resources>
  <string name="app_name">FamilyShield</string>
- <string name="offline_warning">Chưa kiểm tra được, hãy cẩn thận</string>
+ <string name="offline_warning">Đang kiểm tra trên điện thoại</string>
  <string name="image_retry">Ảnh không còn trong bộ nhớ. Hãy chia sẻ lại để kiểm tra.</string>
  <string name="red_label">🔴 Có dấu hiệu lừa đảo: %1$s</string>
  <string name="yellow_label">🟡 Đáng ngờ</string>
@@ -14,21 +14,10 @@
  <string name="unlock">Mở khóa FamilyShield</string>
  <string name="setup_lock">Thiết lập khóa màn hình</string>
  <string name="no_handler">Không tìm thấy ứng dụng phù hợp.</string>
- <string name="operation_failed">Chưa thực hiện được. Hãy kiểm tra kết nối, đăng nhập lại nếu cần rồi thử lại.</string>
- <string name="login">Đăng nhập</string>
- <string name="phone">Số điện thoại</string>
- <string name="otp">Mã OTP</string>
- <string name="request_otp">Nhận mã OTP</string>
- <string name="verify">Xác nhận</string>
- <string name="change_phone">Đổi số điện thoại</string>
+ <string name="operation_failed">Chưa thực hiện được. Hãy thử lại.</string>
+ <string name="green_label">🟢 Chưa phát hiện dấu hiệu rõ ràng</string>
  <string name="consent_title">Bạn quyết định dữ liệu của mình</string>
- <string name="consent_body">FamilyShield đọc SMS, phần chữ xem trước trong thông báo Zalo/Messenger và ảnh bạn chủ động chia sẻ. Ứng dụng không xin tài khoản Zalo hay Facebook.
-
-Chỉ tin cần kiểm tra được gửi đến máy chủ sau khi che OTP, CCCD, số thẻ và mật khẩu. Tin thông thường từ người trong danh bạ ở lại trên máy. Ảnh được đọc chữ trên máy rồi dựng thành ảnh mới chỉ chứa chữ đã che, không gửi pixel ảnh gốc hay EXIF; nhận diện chữ sai có thể ảnh hưởng kết quả.
-
-Tin nhắn và hồ sơ văn phong được mã hóa trên máy, tự xóa mặc định sau 90 ngày. Ảnh gửi kiểm tra chỉ ở bộ nhớ tạm, không lưu ảnh gốc. Máy chủ không lưu nội dung.
-
-Bạn có thể bỏ qua hoặc tắt từng quyền, tắt từng nguồn, Xóa tất cả dữ liệu hoặc Rút lại đồng ý trong Cài đặt. PDF do bạn chủ động chia sẻ ra ngoài nằm ngoài khả năng xóa của ứng dụng.</string>
+ <string name="consent_body">FamilyShield đọc SMS, chữ xem trước trong thông báo Zalo/Messenger và chữ OCR từ ảnh bạn chủ động chia sẻ. Mọi phân tích diễn ra ngay trên điện thoại, tin nhắn không được gửi đi đâu. Không cần máy chủ hay đăng nhập. Tin nhắn và hồ sơ văn phong được mã hóa trên máy, tự xóa mặc định sau 90 ngày. Ảnh gốc không được lưu. Nhận diện chữ sai có thể ảnh hưởng kết quả. Bạn có thể bỏ qua quyền, tắt từng nguồn, xóa dữ liệu hoặc rút lại đồng ý trong Cài đặt. PDF bạn chủ động chia sẻ ra ngoài nằm ngoài khả năng xóa của ứng dụng.</string>
  <string name="agree">Tôi đồng ý</string>
  <string name="delete_all">Xóa tất cả dữ liệu</string>
  <string name="permission_notifications">Cho phép thông báo để nhận cảnh báo nổi khi tin có dấu hiệu lừa đảo. Bạn có thể bỏ qua.</string>
@@ -67,7 +56,7 @@ Bạn có thể bỏ qua hoặc tắt từng quyền, tắt từng nguồn, Xóa
  <string name="listener_settings">Quản lý truy cập thông báo</string>
  <string name="withdraw">Rút lại đồng ý</string>
  <string name="confirm_delete">Xác nhận xóa dữ liệu?</string>
- <string name="withdraw_detail">Xóa tin nhắn, hồ sơ văn phong, ảnh tạm, PDF riêng và đăng xuất. Các quyền hệ thống có thể tắt trong Cài đặt Android.</string>
+ <string name="withdraw_detail">Xóa tin nhắn, hồ sơ văn phong, ảnh tạm, PDF riêng và rút lại đồng ý. Các quyền hệ thống có thể tắt trong Cài đặt Android.</string>
  <string name="delete_detail">Xóa tin nhắn, hồ sơ văn phong, ảnh tạm và PDF riêng trên máy.</string>
  <string name="confirm">Xác nhận</string>
  <string name="cancel">Hủy</string>

@@ -78,13 +78,12 @@ class MainActivity : FragmentActivity() {
  if (failed) Text(stringResource(R.string.operation_failed), color = MaterialTheme.colorScheme.error)
 }
 @Composable private fun ShieldRoot(activity: MainActivity, incoming: Intent?, consumed: () -> Unit, vm: ShieldViewModel = viewModel()) {
- val logged by vm.loggedIn.collectAsState()
  val consented by vm.consented.collectAsState()
  var step by remember { mutableIntStateOf(vm.app.vault.permissionStep) }
  Column(Modifier.fillMaxSize().padding(16.dp)) {
+  LaunchedEffect(consented) { if (!consented) step = vm.app.vault.permissionStep }
   ErrorState(vm)
   when {
-   !logged -> Login(vm)
    !consented -> Consent(vm)
    step < 4 -> PermissionPage(activity, step) { step++; vm.app.vault.permissionStep = step }
    else -> {
@@ -95,32 +94,6 @@ class MainActivity : FragmentActivity() {
     }
     Inbox(activity, vm, incoming?.getStringExtra("message_id")) { consumed() }
    }
-  }
- }
-}
-@Composable private fun Login(vm: ShieldViewModel) {
- var phone by rememberSaveable { mutableStateOf("") }
- var otp by remember { mutableStateOf("") }
- val request by vm.requestId.collectAsState()
- val busy by vm.busy.collectAsState()
- Column(verticalArrangement = Arrangement.spacedBy(16.dp)) {
-  Text(stringResource(R.string.login), fontSize = 28.sp)
-  if (vn.familyshield.app.BuildConfig.DEBUG && request == null) {
-   val ctx = androidx.compose.ui.platform.LocalContext.current
-   var server by rememberSaveable { mutableStateOf(vn.familyshield.app.data.DebugServer.current()) }
-   var saved by remember { mutableStateOf<Boolean?>(null) }
-   OutlinedTextField(server, { server = it; saved = null }, label = { Text("Địa chỉ máy chủ (bản demo), ví dụ 192.168.1.5") }, singleLine = true)
-   TextButton(onClick = { saved = vn.familyshield.app.data.DebugServer.save(ctx, server); if (saved == true) server = vn.familyshield.app.data.DebugServer.current() }) {
-    Text(when (saved) { true -> "✓ Đã lưu địa chỉ máy chủ"; false -> "✗ Địa chỉ không hợp lệ"; null -> "Lưu địa chỉ máy chủ" })
-   }
-  }
-  if (request == null) {
-   OutlinedTextField(phone, { phone = it }, label = { Text(stringResource(R.string.phone)) }, keyboardOptions = androidx.compose.foundation.text.KeyboardOptions(keyboardType = androidx.compose.ui.text.input.KeyboardType.Phone))
-   Button(enabled = !busy && phone.matches(Regex("\\+?[0-9]{9,15}")), onClick = { vm.requestOtp(phone) }) { Text(stringResource(R.string.request_otp)) }
-  } else {
-   OutlinedTextField(otp, { otp = it.filter(Char::isDigit).take(8) }, label = { Text(stringResource(R.string.otp)) }, visualTransformation = androidx.compose.ui.text.input.PasswordVisualTransformation(), keyboardOptions = androidx.compose.foundation.text.KeyboardOptions(keyboardType = androidx.compose.ui.text.input.KeyboardType.NumberPassword))
-   Button(enabled = !busy && otp.length in 4..8, onClick = { vm.verify(otp); otp = "" }) { Text(stringResource(R.string.verify)) }
-   Action(R.string.change_phone) { vm.requestId.value = null }
   }
  }
 }
@@ -188,6 +161,7 @@ class MainActivity : FragmentActivity() {
 @Composable private fun RiskLabel(message: Message) {
  when (message.level) {
   "RED" -> Text(stringResource(R.string.red_label, message.scenarioVi), color = Color(0xFFB71C1C), fontSize = 22.sp)
+  "GREEN" -> Text(stringResource(R.string.green_label), color = Color(0xFF1B5E20), fontSize = 22.sp)
   "YELLOW" -> { Text(stringResource(R.string.yellow_label), color = Color(0xFF795000), fontSize = 22.sp); if (message.verdictJson == null) Text(message.scenarioVi) }
  }
 }

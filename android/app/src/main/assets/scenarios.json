@@ -1,0 +1,826 @@
+[
+ {
+  "id": "bank_impersonation",
+  "name_vi": "Giả danh nhân viên ngân hàng",
+  "targets": [
+   "người cao tuổi",
+   "chủ thẻ tín dụng",
+   "người dùng ngân hàng số",
+   "mọi người"
+  ],
+  "steps": [
+   "Nhắn tin SMS giả mạo tên thương hiệu ngân hàng hoặc gọi điện tự xưng là nhân viên chăm sóc khách hàng.",
+   "Thông báo tài khoản sắp bị khóa, phát sinh giao dịch lạ, cần cập nhật sinh trắc học hoặc nâng hạn mức thẻ tín dụng gấp.",
+   "Gửi đường link trang web có giao diện giống hệt ngân hàng thật hoặc yêu cầu cài ứng dụng hỗ trợ từ xa.",
+   "Dụ nạn nhân đăng nhập tài khoản, nhập thông tin thẻ, mã PIN và cung cấp mã OTP để chiếm đoạt tiền."
+  ],
+  "typical_phrases": [
+   "Tài khoản của quý khách có dấu hiệu bất thường và sẽ bị khóa trong 2 giờ nếu không xác thực lại ngay.",
+   "Ngân hàng hỗ trợ cập nhật sinh trắc học trực tuyến miễn phí, anh/chị bấm vào đường link này để thao tác.",
+   "Hệ thống ghi nhận giao dịch thanh toán lạ, vui lòng đọc mã OTP vừa gửi về máy để nhân viên hỗ trợ hủy lệnh.",
+   "Quý khách đủ điều kiện nâng hạn mức thẻ tín dụng miễn phí, chỉ cần cung cấp số thẻ và mã bảo mật phía sau."
+  ],
+  "keywords": [
+   "khoa tai khoan",
+   "cap nhat sinh trac hoc",
+   "xac thuc tai khoan",
+   "ma otp",
+   "giao dich bat thuong",
+   "nang han muc the",
+   "nhan vien ngan hang",
+   "huy giao dich",
+   "dang nhap link",
+   "phi thuong nien",
+   "so the cvv",
+   "tai khoan bi dong bang",
+   "xac minh danh tinh"
+  ],
+  "red_flags": [
+   "Tin nhắn kèm đường link có tên miền lạ, nhái gần giống tên ngân hàng nhưng thừa hoặc sai ký tự.",
+   "Người gọi dùng số di động cá nhân và hối thúc thực hiện thao tác ngay trong vài phút.",
+   "Yêu cầu cung cấp mật khẩu đăng nhập, mã PIN, mã CVV sau thẻ hoặc mã OTP gửi về điện thoại.",
+   "Hướng dẫn cài ứng dụng chia sẻ màn hình hoặc tải tệp cài đặt APK từ đường dẫn ngoài kho ứng dụng."
+  ],
+  "next_steps": [
+   "Sau khi thu thập được tên đăng nhập và mật khẩu, kẻ gian lập tức tạo lệnh chuyển tiền rồi giục nạn nhân đọc mã OTP.",
+   "Nếu nạn nhân lỡ cài ứng dụng điều khiển từ xa, kẻ gian có thể tự xem tin nhắn OTP và rút toàn bộ tiền trong tài khoản.",
+   "Một số đối tượng còn gọi lại giả vờ hỗ trợ hoàn tiền để moi thêm thông tin từ tài khoản ngân hàng khác."
+  ],
+  "advice": [
+   "Tuyệt đối không bấm vào đường link trong tin nhắn lạ và không bao giờ cung cấp mật khẩu, mã PIN hay mã OTP cho bất kỳ ai.",
+   "Chủ động gọi số tổng đài chính thức in ở mặt sau thẻ ngân hàng hoặc đến trực tiếp chi nhánh để kiểm tra và cập nhật sinh trắc học.",
+   "Nếu đã lỡ cung cấp thông tin hoặc mất tiền, lập tức khóa thẻ, liên hệ ngân hàng và gọi 113 hoặc đến cơ quan công an gần nhất để trình báo."
+  ],
+  "sources": [
+   {
+    "title": "Khuyến cáo của Bộ Công an về thủ đoạn giả danh ngân hàng, hỗ trợ cập nhật sinh trắc học để chiếm đoạt tài sản (cần bổ sung link)",
+    "url": "",
+    "date": ""
+   }
+  ]
+ },
+ {
+  "id": "fake_gov_app",
+  "name_vi": "Giả mạo ứng dụng dịch vụ công, VNeID, thuế qua đường link tải APK",
+  "targets": [
+   "người cao tuổi",
+   "hộ kinh doanh",
+   "người dùng điện thoại Android",
+   "mọi người"
+  ],
+  "steps": [
+   "Gọi điện tự xưng là công an phường, cán bộ xã, cán bộ thuế hoặc bảo hiểm xã hội.",
+   "Lấy lý do cần kích hoạt định danh điện tử VNeID mức 2, cập nhật CCCD, tích hợp giấy tờ, quyết toán thuế hoặc nhận tiền hỗ trợ an sinh trực tuyến.",
+   "Kết bạn Zalo rồi gửi đường link trang web giả mạo cổng dịch vụ công hoặc gửi trực tiếp tệp cài đặt đuôi APK để cài ứng dụng giả trên điện thoại Android.",
+   "Hướng dẫn nạn nhân cấp quyền trợ năng (Accessibility) và quyền đọc tin nhắn cho ứng dụng giả nhằm chiếm quyền điều khiển điện thoại từ xa, đọc mã OTP và rút sạch tiền."
+  ],
+  "typical_phrases": [
+   "Tôi là công an phường, hồ sơ VNeID của bác còn thiếu thông tin, bác kết bạn Zalo để tôi gửi ứng dụng dịch vụ công cập nhật tại nhà.",
+   "Anh/chị bấm vào đường link này tải tệp APK về máy rồi bật quyền hỗ trợ truy cập để hệ thống tự đồng bộ dữ liệu dân cư.",
+   "Hộ kinh doanh của anh/chị cần cài ngay phiên bản mới của ứng dụng thuế điện tử gửi qua Zalo kẻo bị xử phạt.",
+   "Cài xong ứng dụng, anh/chị mở app ngân hàng và quét khuôn mặt để hoàn tất xác thực liên kết tài khoản."
+  ],
+  "keywords": [
+   "dich vu cong",
+   "vneid gia",
+   "dinh danh muc 2",
+   "tai tep apk",
+   "cai app apk",
+   "cong an phuong",
+   "cap quyen tro nang",
+   "cap nhat cccd",
+   "tich hop giay to",
+   "quyet toan thue",
+   "dong bo du lieu dan cu",
+   "app thue dien tu",
+   "link cai ung dung"
+  ],
+  "red_flags": [
+   "Người tự xưng cán bộ nhà nước yêu cầu cài VNeID, ứng dụng dịch vụ công hay thuế qua link gửi trên Zalo thay vì tải từ Google Play hoặc App Store.",
+   "Tệp cài đặt có đuôi APK và điện thoại hiện cảnh báo ứng dụng không rõ nguồn gốc nhưng đối tượng vẫn giục bấm cho phép.",
+   "Ứng dụng đòi cấp quyền trợ năng (Accessibility), quyền đọc tin nhắn SMS hoặc quyền hiển thị trên ứng dụng khác.",
+   "Thúc giục đăng nhập ứng dụng ngân hàng hoặc quét khuôn mặt sinh trắc học ngay sau khi cài đặt."
+  ],
+  "next_steps": [
+   "Sau khi ứng dụng APK độc hại có quyền trợ năng, kẻ gian có thể làm tối màn hình điện thoại, tự mở ứng dụng ngân hàng và đọc trộm mã OTP.",
+   "Kẻ gian còn có thể dụ nạn nhân quét khuôn mặt sinh trắc học trên màn hình giả để vượt qua bước xác thực giao dịch giá trị lớn.",
+   "Toàn bộ tiền trong tài khoản ngân hàng và ví điện tử bị chuyển đi trong vài phút."
+  ],
+  "advice": [
+   "Tuyệt đối không tải và cài đặt tệp APK hay ứng dụng từ đường link lạ gửi qua Zalo, tin nhắn; chỉ tải VNeID và ứng dụng chính thống trên Google Play hoặc App Store.",
+   "Không bật quyền trợ năng cho ứng dụng không rõ nguồn gốc; thủ tục định danh điện tử mức 2 phải thực hiện trực tiếp tại cơ quan công an địa phương.",
+   "Nếu lỡ cài tệp APK lạ, lập tức tắt Wi-Fi và dữ liệu di động, gọi tổng đài ngân hàng khóa tài khoản, khôi phục cài đặt gốc máy và gọi 113 hoặc đến cơ quan công an gần nhất."
+  ],
+  "sources": [
+   {
+    "title": "Khuyến cáo của Bộ Công an về thủ đoạn lừa cài đặt ứng dụng dịch vụ công, VNeID giả mạo chứa mã độc qua tệp APK (cần bổ sung link)",
+    "url": "",
+    "date": ""
+   }
+  ]
+ },
+ {
+  "id": "fake_shipper",
+  "name_vi": "Giả danh shipper giao hàng thu phí hoặc dụ bấm link hủy hội viên",
+  "targets": [
+   "người mua sắm trực tuyến",
+   "nhân viên văn phòng",
+   "người cao tuổi ở nhà một mình"
+  ],
+  "steps": [
+   "Gọi điện từ số lạ tự xưng là shipper, đọc đúng họ tên, địa chỉ và báo có đơn hàng thu hộ giá trị nhỏ cần giao ngay lúc nạn nhân không có mặt ở nhà.",
+   "Hối thúc nạn nhân chuyển khoản trước vài chục đến vài trăm nghìn đồng để người giao hàng gửi lại ở bảo vệ hoặc hàng xóm.",
+   "Ngay sau khi nhận tiền, kẻ gian báo đã gửi nhầm số tài khoản đăng ký thẻ hội viên giao hàng và dọa hệ thống sẽ tự động trừ vài triệu đồng mỗi tháng.",
+   "Dụ nạn nhân bấm vào đường link giả mạo hãng vận chuyển hoặc cài ứng dụng hủy gói hội viên để đánh cắp thông tin ngân hàng và mã OTP."
+  ],
+  "typical_phrases": [
+   "Em là shipper đang đứng trước cổng nhà anh/chị có đơn hàng thu hộ, anh/chị vắng nhà thì chuyển khoản trước giúp em để em gửi lại bảo vệ nhé.",
+   "Chết rồi em gửi nhầm số tài khoản đăng ký thẻ hội viên giao hàng, không hủy trong 30 phút ngân hàng sẽ tự động trừ vài triệu mỗi tháng.",
+   "Anh/chị bấm gấp vào đường link chăm sóc khách hàng của đơn vị vận chuyển rồi làm theo hướng dẫn để hủy thẻ hội viên và nhận lại tiền.",
+   "Đơn hàng của anh/chị bị lỗi địa chỉ, vui lòng truy cập đường link này nhập thông tin thẻ để đóng phí giao lại."
+  ],
+  "keywords": [
+   "shipper giao hang",
+   "don hang thu ho",
+   "gui lai bao ve",
+   "gui nham so tai khoan",
+   "the hoi vien",
+   "tu dong tru tien",
+   "huy goi hoi vien",
+   "phi giao lai",
+   "chuyen khoan tien hang",
+   "don vi van chuyen",
+   "link huy dich vu",
+   "nhan vien giao hang"
+  ],
+  "red_flags": [
+   "Báo có đơn hàng thu hộ dù bạn không đặt mua hoặc cố tình giục chuyển khoản trước khi bạn chưa kiểm tra trực tiếp món hàng.",
+   "Vừa nhận tiền xong lập tức báo chuyển nhầm sang tài khoản hội viên và dọa sẽ bị trừ tiền định kỳ hàng tháng.",
+   "Gửi đường link có tên miền gần giống hãng vận chuyển lớn để yêu cầu đăng nhập tài khoản ngân hàng hoặc điền thông tin thẻ.",
+   "Yêu cầu kết bạn Zalo, chia sẻ màn hình điện thoại hoặc đọc mã OTP để hủy dịch vụ."
+  ],
+  "next_steps": [
+   "Nếu nạn nhân lo lắng bị trừ tiền mỗi tháng và bấm vào đường link hủy hội viên, kẻ gian sẽ dẫn dắt nhập mật khẩu ngân hàng và mã OTP.",
+   "Kẻ gian có thể yêu cầu tải ứng dụng điều khiển từ xa hoặc chuyển khoản xác minh để chiếm đoạt thêm tiền.",
+   "Ngay khi rút được tiền hoặc chiếm tài khoản, kẻ gian chặn số điện thoại và xóa tài khoản Zalo giả."
+  ],
+  "advice": [
+   "Không chuyển khoản trước cho shipper lạ khi chưa kiểm tra đúng mã đơn trên ứng dụng mua sắm hoặc chưa trực tiếp nhận hàng.",
+   "Tuyệt đối không bấm vào đường link hủy thẻ hội viên, không chia sẻ màn hình và không đọc mã OTP; không có đơn vị vận chuyển nào tự động trừ tiền ngân hàng của bạn vì chuyển khoản nhầm.",
+   "Nếu đã lỡ bấm link, cung cấp thông tin ngân hàng hoặc bị mất tiền, hãy khóa thẻ ngay và gọi 113 hoặc đến cơ quan công an gần nhất để trình báo."
+  ],
+  "sources": [
+   {
+    "title": "Khuyến cáo của Bộ Công an về thủ đoạn giả danh nhân viên giao hàng lừa chuyển tiền và hủy gói hội viên (cần bổ sung link)",
+    "url": "",
+    "date": ""
+   }
+  ]
+ },
+ {
+  "id": "hacked_friend_borrow",
+  "name_vi": "Tài khoản Zalo, Facebook người quen bị chiếm để mượn tiền hoặc xin mã",
+  "targets": [
+   "người cao tuổi",
+   "người dùng Zalo và Facebook",
+   "người thân và bạn bè của chủ tài khoản bị chiếm quyền"
+  ],
+  "steps": [
+   "Kẻ gian chiếm quyền tài khoản Zalo hoặc Facebook của người quen rồi xem lịch sử trò chuyện để bắt chước cách xưng hô.",
+   "Nhắn tin hỏi thăm ngắn gọn rồi lấy lý do cần chuyển khoản gấp cho đối tác, thanh toán đơn hàng, đóng viện phí hoặc nhờ gửi hộ mã xác nhận.",
+   "Đưa số tài khoản ngân hàng mang tên người khác với lý do ứng dụng ngân hàng của mình đang lỗi hoặc hết hạn mức.",
+   "Né tránh cuộc gọi thoại, hoặc gọi video cắt ghép rất ngắn và mờ rồi lấy cớ mạng yếu để giục nạn nhân chuyển tiền ngay."
+  ],
+  "typical_phrases": [
+   "Đang có việc gấp quá, trong tài khoản có sẵn tiền không chuyển giúp mình một ít rồi chiều mình gửi lại ngay.",
+   "Ứng dụng ngân hàng của mình đang lỗi, bạn chuyển tạm sang số tài khoản đối tác này giúp mình nhé.",
+   "Mạng chỗ mình đang chập chờn không nghe gọi được, cứ chuyển trước giúp mình lát xong việc mình gọi lại.",
+   "Máy mình bị lỗi không nhận được mã, bạn đọc giúp mình dãy số vừa gửi về máy bạn để mình xác nhận tài khoản nhé."
+  ],
+  "keywords": [
+   "muon tien gap",
+   "chuyen khoan ho",
+   "ngan hang bao tri",
+   "gui lai ngay",
+   "tai khoan doi tac",
+   "gui giup ma",
+   "ma xac nhan",
+   "mang yeu khong nghe may",
+   "dang ban hop",
+   "chuyen giup",
+   "vay tam",
+   "nho thanh toan",
+   "khac ten chu tai khoan"
+  ],
+  "red_flags": [
+   "Giọng điệu, cách xưng hô khác thường ngày hoặc nhắn tin vay tiền vào khung giờ bất thường.",
+   "Số tài khoản nhận tiền đứng tên người lạ, không trùng với tên người thân hay bạn bè của bạn.",
+   "Từ chối nghe điện thoại trực tiếp hoặc gọi video chỉ vài giây, hình ảnh mờ và âm thanh không khớp miệng.",
+   "Thúc giục chuyển tiền ngay lập tức hoặc nhờ gửi tiếp mã OTP, mã đăng nhập gửi về điện thoại bạn."
+  ],
+  "next_steps": [
+   "Nếu nạn nhân chần chừ, kẻ gian có thể gửi ảnh chụp màn hình giả hoặc gọi video cắt ghép ngắn nhằm tạo lòng tin.",
+   "Sau khi nhận được tiền, kẻ gian tiếp tục bịa lý do chuyển thiếu để mượn thêm hoặc tìm cách chiếm luôn tài khoản của nạn nhân.",
+   "Khi bị phát hiện, kẻ gian lập tức chặn liên lạc và tiếp tục nhắn vay tiền những người khác trong danh bạ."
+  ],
+  "advice": [
+   "Luôn gọi điện trực tiếp bằng số điện thoại trong danh bạ (không gọi qua ứng dụng đang nhắn tin) để xác minh đúng người thân trước khi chuyển tiền.",
+   "Tuyệt đối không gửi mã OTP, mã xác thực cho bất kỳ ai và không chuyển tiền vào tài khoản mang tên người lạ.",
+   "Thông báo ngay cho người quen qua điện thoại hoặc SMS rằng tài khoản của họ đã bị chiếm; nếu đã chuyển tiền hãy gọi 113 hoặc đến cơ quan công an gần nhất."
+  ],
+  "sources": [
+   {
+    "title": "Khuyến cáo của Bộ Công an về thủ đoạn chiếm quyền tài khoản mạng xã hội để vay mượn tiền và xin mã xác thực (cần bổ sung link)",
+    "url": "",
+    "date": ""
+   }
+  ]
+ },
+ {
+  "id": "investment_crypto",
+  "name_vi": "Lừa đảo đầu tư tài chính, chứng khoán, tiền ảo lãi suất cao",
+  "targets": [
+   "người trung niên và cao tuổi có tiền nhàn rỗi",
+   "nhà đầu tư cá nhân",
+   "người muốn kiếm lợi nhuận nhanh"
+  ],
+  "steps": [
+   "Chạy quảng cáo trên mạng xã hội hoặc nhắn tin mời tham gia nhóm đầu tư chứng khoán, ngoại hối, vàng, tiền ảo với cam kết lãi cao và có chuyên gia đọc lệnh.",
+   "Dựng nhóm chat kín với nhiều tài khoản đóng vai chuyên gia tài chính và học viên liên tục khoe lãi lớn mỗi ngày để tạo niềm tin.",
+   "Hướng dẫn nạn nhân cài ứng dụng hoặc truy cập sàn giao dịch giả mạo, nạp số tiền nhỏ ban đầu và cho rút lãi vài lần đầu dễ dàng.",
+   "Thúc giục nạp khoản vốn lớn rồi tự ý can thiệp số dư trên sàn giả, khóa lệnh rút tiền và đòi đóng thuế, phí xác minh mới cho rút."
+  ],
+  "typical_phrases": [
+   "Tham gia nhóm VIP có chuyên gia tài chính dẫn dắt, cam kết lợi nhuận 20 đến 30 phần trăm mỗi tháng và bảo toàn vốn.",
+   "Cơ hội vào mã nội bộ chỉ mở trong hôm nay, anh/chị nạp thêm vốn ngay để kịp chốt lời lớn.",
+   "Tài khoản trên sàn của anh/chị đã có lãi lớn nhưng cần nộp trước thuế thu nhập cá nhân và phí xác minh mới rút được tiền.",
+   "Hệ thống phát hiện lỗi giao dịch nên tạm đóng băng tài khoản, vui lòng nạp tiền ký quỹ để mở khóa rút vốn."
+  ],
+  "keywords": [
+   "dau tu tai chinh",
+   "tien ao",
+   "lai suat cao",
+   "chuyen gia doc lenh",
+   "san giao dich",
+   "cam ket loi nhuan",
+   "dong thue rut tien",
+   "phi xac minh rut tien",
+   "nap them von",
+   "bao toan von",
+   "ma co phieu noi bo",
+   "nhom dau tu vip",
+   "tai khoan bi dong bang"
+  ],
+  "red_flags": [
+   "Quảng cáo mức lợi nhuận cao bất thường, cam kết chắc chắn có lãi và không bao giờ thua lỗ.",
+   "Yêu cầu nạp vốn bằng cách chuyển khoản sang nhiều tài khoản cá nhân hoặc công ty không liên quan thay vì tài khoản chứng khoán chính thống.",
+   "Ứng dụng sàn giao dịch chỉ tải được qua đường link lạ ngoài kho ứng dụng và không có giấy phép hoạt động tại Việt Nam.",
+   "Khi rút khoản tiền lớn bị yêu cầu chuyển thêm tiền từ ngoài vào để nộp thuế, phí thanh khoản hoặc tiền ký quỹ."
+  ],
+  "next_steps": [
+   "Kẻ gian hiển thị số dư lãi ảo rất lớn trên màn hình sàn giả để dụ nạn nhân vay mượn tiền nạp thêm các loại phí mở khóa.",
+   "Khi nạn nhân dừng nạp tiền, kẻ gian khóa tài khoản trên sàn, xóa khỏi nhóm chat và đánh sập trang web.",
+   "Sau một thời gian, kẻ gian có thể tiếp cận lại nạn nhân bằng kịch bản giả danh dịch vụ hỗ trợ lấy lại tiền bị lừa."
+  ],
+  "advice": [
+   "Không tin vào các nhóm đọc lệnh hay lời mời đầu tư cam kết lãi cao, không rủi ro; chỉ giao dịch tại các tổ chức tài chính được cấp phép chính thức.",
+   "Tuyệt đối không chuyển thêm bất kỳ khoản thuế hay phí mở khóa nào khi bị chặn rút tiền trên các sàn giao dịch lạ.",
+   "Lưu lại sao kê chuyển khoản, thông tin sàn giả và gọi 113 hoặc đến cơ quan công an gần nhất để trình báo."
+  ],
+  "sources": [
+   {
+    "title": "Khuyến cáo của Bộ Công an về thủ đoạn dụ dỗ đầu tư tài chính, chứng khoán, tiền ảo qua sàn giao dịch giả mạo (cần bổ sung link)",
+    "url": "",
+    "date": ""
+   }
+  ]
+ },
+ {
+  "id": "job_task_scam",
+  "name_vi": "Tuyển cộng tác viên việc nhẹ lương cao, làm nhiệm vụ nạp tiền",
+  "targets": [
+   "sinh viên",
+   "phụ nữ nuôi con nhỏ",
+   "người tìm việc làm thêm",
+   "người cao tuổi có thời gian rảnh"
+  ],
+  "steps": [
+   "Quảng cáo tuyển cộng tác viên làm việc tại nhà trên mạng xã hội hoặc nhắn tin mời làm nhiệm vụ đơn giản như thả tim, xem video, đánh giá sản phẩm, đặt đơn hàng ảo.",
+   "Cho nạn nhân thực hiện vài nhiệm vụ nhỏ ban đầu và trả hoa hồng nhanh chóng, đầy đủ để tạo lòng tin.",
+   "Mời vào nhóm Telegram hoặc Zalo có nhiều tài khoản giả mạo liên tục khoe thu nhập cao, rồi yêu cầu nạp tiền thanh toán đơn hàng hoặc nâng cấp gói nhiệm vụ để hưởng hoa hồng lớn hơn.",
+   "Khi nạn nhân đã nạp số tiền lớn, kẻ gian báo sai cú pháp, lỗi hệ thống hoặc ghép chuỗi đơn liên hoàn để khóa rút tiền và ép nạp thêm mới cho rút vốn."
+  ],
+  "typical_phrases": [
+   "Tuyển cộng tác viên làm tại nhà chỉ cần điện thoại, mỗi ngày làm 30 phút kiếm vài trăm nghìn đến vài triệu đồng.",
+   "Anh/chị chỉ cần ứng tiền thanh toán đơn hàng mẫu để tăng tương tác cho shop, xong nhiệm vụ hệ thống hoàn gốc kèm hoa hồng ngay.",
+   "Do anh/chị thao tác sai cú pháp nên lệnh rút tiền bị treo, cần nạp thêm một đơn bù để mở khóa tài khoản.",
+   "Đây là đơn cuối cùng trong chuỗi nhiệm vụ VIP, hoàn thành xong anh/chị rút toàn bộ gốc và lãi về ngân hàng."
+  ],
+  "keywords": [
+   "viec nhe luong cao",
+   "cong tac vien",
+   "lam nhiem vu",
+   "nap tien nhan hoa hong",
+   "tang tuong tac",
+   "dat don hang ao",
+   "sai cu phap",
+   "khoa rut tien",
+   "hoan von kem hoa hong",
+   "nhom telegram",
+   "nhiem vu vip",
+   "thanh toan don hang",
+   "mo khoa tai khoan"
+  ],
+  "red_flags": [
+   "Công việc quá đơn giản như thả tim, xem video hay bấm đặt đơn nhưng hứa hẹn thu nhập cao bất thường.",
+   "Yêu cầu người làm phải tự chuyển tiền túi vào tài khoản cá nhân trước để nhận đơn hàng hoặc mở khóa rút tiền.",
+   "Nhóm chat có nhiều người liên tục tung hô, khoe ảnh nhận hoa hồng lớn nhằm thúc đẩy bạn nạp tiền nhanh.",
+   "Mỗi khi muốn rút số tiền lớn lại phát sinh lỗi hệ thống, sai nội dung chuyển khoản và buộc phải nạp thêm tiền."
+  ],
+  "next_steps": [
+   "Kẻ gian dựng thêm tài khoản đóng vai chuyên viên hỗ trợ hoặc người làm cùng nhóm thúc giục nạn nhân vay mượn nạp thêm để cứu tiền cũ.",
+   "Số tiền yêu cầu nạp ở mỗi bước tăng gấp nhiều lần cho đến khi nạn nhân cạn kiệt khả năng chi trả.",
+   "Khi nạn nhân dừng nạp tiền, kẻ gian xóa khỏi nhóm chat, khóa tài khoản trên trang web giả và biến mất."
+  ],
+  "advice": [
+   "Cảnh giác với mọi lời mời việc nhẹ lương cao và tuyệt đối không nạp tiền trước để làm nhiệm vụ nhận hoa hồng.",
+   "Nếu đã lỡ nạp tiền và bị yêu cầu nạp thêm để sửa lỗi hoặc rút vốn, hãy dừng lại ngay lập tức vì nạp thêm chỉ mất thêm.",
+   "Lưu lại lịch sử trò chuyện, hóa đơn chuyển khoản và gọi 113 hoặc đến cơ quan công an gần nhất để trình báo."
+  ],
+  "sources": [
+   {
+    "title": "Khuyến cáo của Bộ Công an về thủ đoạn tuyển cộng tác viên làm nhiệm vụ trực tuyến để chiếm đoạt tài sản (cần bổ sung link)",
+    "url": "",
+    "date": ""
+   }
+  ]
+ },
+ {
+  "id": "online_kidnapping",
+  "name_vi": "Bắt cóc online (thao túng nạn nhân tự cách ly để tống tiền gia đình)",
+  "targets": [
+   "học sinh, sinh viên",
+   "thanh niên sống xa nhà",
+   "phụ huynh có con đang đi học"
+  ],
+  "steps": [
+   "Giả danh công an gọi điện đe dọa học sinh, sinh viên rằng họ dính líu đến vụ án rửa tiền hoặc ma túy và bắt giữ bí mật tuyệt đối.",
+   "Thao túng tâm lý, ép nạn nhân cắt liên lạc với gia đình, rời khỏi nhà hoặc ký túc xá để tự đi thuê phòng khách sạn, nhà nghỉ ở một mình.",
+   "Bắt nạn nhân bật gọi video liên tục để giám sát, ép tự quay video cầu cứu, dàn dựng cảnh bị khống chế hoặc giao quyền đăng nhập mạng xã hội.",
+   "Gửi hình ảnh, video vừa dàn dựng cho gia đình và thông báo con đã bị bắt cóc.",
+   "Đe dọa cha mẹ không được báo công an và ép chuyển khoản tiền chuộc số tiền lớn trong thời gian rất ngắn."
+  ],
+  "typical_phrases": [
+   "Muốn chứng minh vô tội em phải ra thuê nhà nghỉ ở một mình, cắt liên lạc với gia đình để phục vụ điều tra kín.",
+   "Làm theo hướng dẫn quay đoạn video cầu cứu này để cơ quan làm hồ sơ bảo vệ, tuyệt đối không kể với ai.",
+   "Con ông bà đang nằm trong tay chúng tôi, muốn con an toàn thì chuyển ngay tiền chuộc, báo công an là không xong đâu.",
+   "Bố mẹ cứu con với, họ giữ con rồi, bố mẹ chuyển tiền ngay cho họ đi đừng báo cho ai biết."
+  ],
+  "keywords": [
+   "bat coc online",
+   "tien chuoc",
+   "thue khach san",
+   "ra nha nghi mot minh",
+   "tat lien lac gia dinh",
+   "quay video cau cuu",
+   "khong duoc bao cong an",
+   "chung minh vo toi",
+   "con dang bi bat",
+   "giu bi mat tuyet doi",
+   "dieu tra kin",
+   "chuyen tien chuoc",
+   "tong tien gia dinh"
+  ],
+  "red_flags": [
+   "Tự xưng cơ quan chức năng nhưng bắt học sinh, sinh viên rời khỏi nhà, thuê khách sạn ở một mình và cắt liên lạc với người thân.",
+   "Yêu cầu bật gọi video liên tục để giám sát, ép tự quay cảnh bị khống chế hoặc đưa mật khẩu mạng xã hội.",
+   "Gia đình nhận tin nhắn hoặc cuộc gọi đòi tiền chuộc kèm video bất thường khi đột nhiên không gọi được cho con.",
+   "Thúc ép chuyển tiền chuộc gấp vào tài khoản ngân hàng và liên tục đe dọa cấm báo công an."
+  ],
+  "next_steps": [
+   "Khi nạn nhân đã bị cô lập trong phòng khách sạn, kẻ gian tiếp tục uy hiếp để khai thác thông tin tài chính gia đình và ép làm theo kịch bản.",
+   "Với gia đình, kẻ gian liên tục gọi thúc giục và nâng mức tiền chuộc nếu thấy phụ huynh hoảng loạn.",
+   "Sau khi nhận được tiền, kẻ gian tiếp tục vòi thêm hoặc cắt liên lạc hoàn toàn."
+  ],
+  "advice": [
+   "Cơ quan công an không bao giờ làm việc qua điện thoại hay yêu cầu công dân tự đi thuê khách sạn, cắt liên lạc với gia đình để điều tra.",
+   "Phụ huynh khi nhận tin báo bắt cóc cần giữ bình tĩnh, tuyệt đối không chuyển tiền chuộc ngay mà lập tức liên hệ nhà trường, bạn bè để xác minh vị trí của con.",
+   "Gọi 113 hoặc đến cơ quan công an gần nhất ngay lập tức để phối hợp xác minh, tìm kiếm và xử lý."
+  ],
+  "sources": [
+   {
+    "title": "Khuyến cáo của Bộ Công an về thủ đoạn bắt cóc online nhắm vào học sinh, sinh viên và gia đình (cần bổ sung link)",
+    "url": "",
+    "date": ""
+   }
+  ]
+ },
+ {
+  "id": "police_impersonation",
+  "name_vi": "Giả danh công an, viện kiểm sát, tòa án",
+  "targets": [
+   "người cao tuổi",
+   "phụ nữ nội trợ",
+   "người ít tiếp xúc pháp luật",
+   "sinh viên"
+  ],
+  "steps": [
+   "Gọi điện hoặc gọi video tự xưng là cán bộ công an, viện kiểm sát hoặc tòa án, gửi ảnh giấy triệu tập hay lệnh bắt giả có sẵn họ tên và số CCCD của nạn nhân.",
+   "Thông báo nạn nhân liên quan đến đường dây rửa tiền, buôn bán ma túy hoặc có tài khoản ngân hàng bị dùng vào việc phạm pháp.",
+   "Yêu cầu giữ bí mật tuyệt đối, không kể với người thân, đồng thời đe dọa sẽ bắt tạm giam ngay nếu không hợp tác điều tra qua mạng.",
+   "Ép nạn nhân chuyển toàn bộ tiền tiết kiệm sang tài khoản tự xưng là tài khoản tạm giữ để chứng minh vô tội, hoặc yêu cầu cài ứng dụng lạ để kiểm soát điện thoại."
+  ],
+  "typical_phrases": [
+   "Tôi là cán bộ điều tra, số CCCD của ông/bà đang dính líu đến đường dây rửa tiền quy mô lớn.",
+   "Đây là vụ án mật, tuyệt đối không được tiết lộ với vợ chồng hay con cái nếu không sẽ bị xử lý hình sự.",
+   "Ông/bà cần chuyển toàn bộ tiền vào tài khoản giám định của cơ quan chức năng để chứng minh nguồn tiền sạch.",
+   "Nếu ngắt máy hoặc không chấp hành lệnh triệu tập ngay, lực lượng chức năng sẽ thực hiện lệnh bắt tạm giam."
+  ],
+  "keywords": [
+   "cong an",
+   "vien kiem sat",
+   "toa an",
+   "rua tien",
+   "lenh bat",
+   "giay trieu tap",
+   "tai khoan tam giu",
+   "chung minh vo toi",
+   "giu bi mat",
+   "duong day ma tuy",
+   "dieu tra qua mang",
+   "phong toa tai khoan"
+  ],
+  "red_flags": [
+   "Làm việc, đọc lệnh bắt hoặc gửi giấy triệu tập qua điện thoại, Zalo thay vì gửi văn bản trực tiếp qua công an địa phương.",
+   "Thúc ép giữ bí mật tuyệt đối, cô lập nạn nhân khỏi gia đình và đe dọa bắt giam ngay lập tức.",
+   "Yêu cầu chuyển tiền để chứng minh trong sạch hoặc yêu cầu cung cấp mã OTP, mật khẩu ngân hàng.",
+   "Yêu cầu tải ứng dụng ngoài kho ứng dụng chính thức hoặc bấm vào đường dẫn lạ để phục vụ điều tra."
+  ],
+  "next_steps": [
+   "Gọi video mặc trang phục giả trong căn phòng dàn dựng giống trụ sở cơ quan để tạo sức ép tâm lý.",
+   "Bắt nạn nhân giữ cuộc gọi liên tục kể cả khi ra ngân hàng rút hoặc chuyển tiền nhằm giám sát và chỉ cách đối phó với nhân viên ngân hàng.",
+   "Ngay khi chiếm đoạt được tiền hoặc quyền điều khiển máy, kẻ gian lập tức cắt liên lạc và tẩu tán toàn bộ số dư."
+  ],
+  "advice": [
+   "Cúp máy ngay lập tức; cơ quan công an, viện kiểm sát, tòa án không bao giờ làm việc, gửi lệnh bắt hay yêu cầu chuyển tiền xác minh qua điện thoại.",
+   "Bình tĩnh trao đổi ngay với người thân trong gia đình, tuyệt đối không chuyển tiền và không cài đặt ứng dụng lạ.",
+   "Gọi 113 hoặc đến cơ quan công an gần nhất để trình báo và xác minh nếu còn nghi ngờ."
+  ],
+  "sources": [
+   {
+    "title": "Khuyến cáo của Bộ Công an về thủ đoạn giả danh cơ quan công an, viện kiểm sát, tòa án để lừa đảo (cần bổ sung link)",
+    "url": "",
+    "date": ""
+   }
+  ]
+ },
+ {
+  "id": "prize_fee",
+  "name_vi": "Thông báo trúng thưởng, quà tri ân yêu cầu đóng phí trước",
+  "targets": [
+   "người cao tuổi",
+   "phụ nữ nội trợ",
+   "người mua sắm trực tuyến",
+   "người dùng mạng xã hội"
+  ],
+  "steps": [
+   "Gửi tin nhắn, gọi điện hoặc gửi phiếu trúng thưởng tự xưng là sàn thương mại điện tử, hãng điện máy, nhà mạng hoặc chương trình truyền hình.",
+   "Thông báo nạn nhân may mắn trúng giải thưởng lớn như xe máy, điện thoại, tiền mặt hoặc được tặng quà tri ân khách hàng giá trị cao.",
+   "Yêu cầu nộp trước các khoản tiền như phí hồ sơ, thuế thu nhập, phí vận chuyển hoặc mua thêm hàng hóa để đủ điều kiện nhận giải.",
+   "Sau mỗi lần nạn nhân chuyển tiền, kẻ gian lại bịa thêm nhiều loại phí phát sinh mới cho đến khi nạn nhân hết tiền."
+  ],
+  "typical_phrases": [
+   "Chúc mừng số điện thoại của quý khách đã trúng giải đặc biệt gồm xe máy và tiền mặt trong chương trình tri ân khách hàng.",
+   "Để hoàn tất thủ tục xuất kho trao thưởng, quý khách cần chuyển trước khoản phí hồ sơ và thuế thu nhập.",
+   "Quà tri ân hoàn toàn miễn phí, anh/chị chỉ cần đóng trước một khoản phí vận chuyển nhỏ là nhân viên giao tận nơi.",
+   "Hồ sơ nhận giải sắp hoàn tất nhưng cần đóng thêm phí xác nhận tài khoản, xong bước này tiền thưởng sẽ chuyển về ngay."
+  ],
+  "keywords": [
+   "trung thuong",
+   "qua tri an",
+   "dong phi nhan qua",
+   "phi van chuyen",
+   "thue thu nhap",
+   "giai dac biet",
+   "phi ho so",
+   "nhan thuong mien phi",
+   "tri an khach hang",
+   "chuong trinh quay so",
+   "chuyen truoc phi",
+   "xac nhan nhan giai"
+  ],
+  "red_flags": [
+   "Thông báo trúng giải lớn từ chương trình khuyến mãi mà bạn chưa từng đăng ký hoặc tham gia.",
+   "Yêu cầu chuyển tiền đóng thuế, phí hồ sơ, phí vận chuyển hoặc nạp thẻ điện thoại trước khi trao thưởng.",
+   "Hối thúc chuyển tiền trong thời gian ngắn với lý do quá hạn sẽ bị hủy suất trúng thưởng.",
+   "Yêu cầu chuyển tiền vào số tài khoản cá nhân thay vì tài khoản doanh nghiệp công khai."
+  ],
+  "next_steps": [
+   "Sau khi nạn nhân đóng khoản phí đầu tiên, kẻ gian tiếp tục bịa ra thuế, phí bảo hiểm, phí giải ngân để dụ chuyển thêm nhiều lần với số tiền ngày càng cao.",
+   "Khi nạn nhân không còn khả năng đóng tiền hoặc đề nghị đến tận nơi nhận thưởng, kẻ gian lập tức cắt liên lạc."
+  ],
+  "advice": [
+   "Tuyệt đối không chuyển tiền trước, nộp thuế hay mua sản phẩm để đổi lấy quà tặng hoặc giải thưởng không rõ nguồn gốc.",
+   "Kiểm tra thông tin khuyến mãi trực tiếp trên trang web hoặc tổng đài chính thức của nhãn hàng, không liên hệ theo số điện thoại trên tin nhắn hay phiếu quà tặng lạ.",
+   "Nếu đã lỡ chuyển tiền, lưu lại chứng từ chuyển khoản và gọi 113 hoặc đến cơ quan công an gần nhất để trình báo."
+  ],
+  "sources": [
+   {
+    "title": "Khuyến cáo của Bộ Công an về thủ đoạn thông báo trúng thưởng, tặng quà tri ân để lừa đóng phí (cần bổ sung link)",
+    "url": "",
+    "date": ""
+   }
+  ]
+ },
+ {
+  "id": "recovery_scam",
+  "name_vi": "Lừa đảo dịch vụ hỗ trợ lấy lại tiền đã bị lừa",
+  "targets": [
+   "nạn nhân từng bị lừa đảo trực tuyến",
+   "người mất tiền vì sàn đầu tư hoặc nhiệm vụ ảo",
+   "người cao tuổi"
+  ],
+  "steps": [
+   "Chạy quảng cáo trên mạng xã hội với danh nghĩa văn phòng luật sư, cơ quan an ninh mạng, trung tâm hỗ trợ nạn nhân hoặc chuyên gia công nghệ nhận thu hồi tiền bị lừa.",
+   "Chủ động tiếp cận hoặc chờ nạn nhân nhắn tin, tỏ ra đồng cảm, yêu cầu gửi sao kê chuyển khoản cũ và khẳng định chắc chắn lấy lại được tiền ngay trong ngày.",
+   "Gửi hình ảnh chỉnh sửa giả mạo cho thấy khoản tiền bị mất đã bị đóng băng trên hệ thống và chờ hoàn trả về tài khoản nạn nhân.",
+   "Yêu cầu nạn nhân nộp trước phí hồ sơ, phí kỹ thuật, thuế hoặc chuyển thêm tiền đối ứng để mở khóa giải ngân số tiền thu hồi."
+  ],
+  "typical_phrases": [
+   "Văn phòng hỗ trợ pháp lý cam kết giúp anh/chị thu hồi toàn bộ số tiền đã bị lừa qua mạng ngay trong ngày.",
+   "Bộ phận kỹ thuật đã truy vết và khóa lại được khoản tiền của anh/chị, vui lòng đóng trước phí xác minh hồ sơ để nhận lại.",
+   "Anh/chị cần chuyển khoản tiền đối ứng theo tỷ lệ vào tài khoản hệ thống để tạo luồng giải ngân hoàn trả tiền cũ.",
+   "Đây là trang hỗ trợ thu hồi tiền treo của cơ quan an ninh mạng, anh/chị gửi hóa đơn chuyển khoản để cán bộ xử lý gấp."
+  ],
+  "keywords": [
+   "lay lai tien bi lua",
+   "thu hoi tien treo",
+   "ho tro nan nhan",
+   "truy vet dong tien",
+   "van phong luat su",
+   "phi thu hoi",
+   "tien doi ung",
+   "giai ngan tien bi lua",
+   "an ninh mang ho tro",
+   "hoan tra tien lua dao",
+   "phi kich hoat he thong",
+   "cam ket lay lai tien"
+  ],
+  "red_flags": [
+   "Quảng cáo trên mạng xã hội nhận lấy lại tiền bị lừa nhanh chóng, thậm chí mạo danh cơ quan công an, an ninh mạng hoặc công ty luật.",
+   "Khẳng định chắc chắn thu hồi 100 phần trăm tiền đã mất mà không qua trình tự tiếp nhận chính thức của cơ quan điều tra.",
+   "Yêu cầu nạn nhân chuyển thêm tiền đóng phí hồ sơ, phí kích hoạt hay tiền đối ứng trước khi được hoàn tiền.",
+   "Gửi ảnh chụp màn hình số dư đóng băng hoặc giấy tờ có dấu hiệu cắt ghép để thúc giục chuyển tiền gấp."
+  ],
+  "next_steps": [
+   "Sau khi nạn nhân đóng khoản phí đầu tiên, kẻ gian tiếp tục bịa lỗi xác thực ngân hàng hoặc thuế thu nhập để moi thêm nhiều lần tiền.",
+   "Khi nạn nhân cạn tiền hoặc bắt đầu nghi ngờ, kẻ gian lập tức chặn liên lạc và xóa trang quảng cáo giả.",
+   "Thông tin cá nhân và sao kê nạn nhân gửi cho kẻ gian có thể bị khai thác tiếp cho các chiêu lừa đảo khác."
+  ],
+  "advice": [
+   "Tuyệt đối không tin các dịch vụ quảng cáo hỗ trợ lấy lại tiền bị lừa trên mạng; cơ quan công an và ngân hàng không thu phí qua mạng để thu hồi tiền.",
+   "Không chuyển thêm bất kỳ khoản phí hồ sơ hay tiền đối ứng nào cho người lạ dù họ đưa ra hình ảnh chứng minh đã giữ được tiền.",
+   "Khi bị lừa đảo, chỉ trình báo qua kênh chính thống bằng cách gọi 113 hoặc đến cơ quan công an gần nhất để được giải quyết."
+  ],
+  "sources": [
+   {
+    "title": "Khuyến cáo của Bộ Công an về thủ đoạn giả danh luật sư, cơ quan chức năng hỗ trợ lấy lại tiền bị lừa đảo (cần bổ sung link)",
+    "url": "",
+    "date": ""
+   }
+  ]
+ },
+ {
+  "id": "relative_emergency",
+  "name_vi": "Giả mạo người thân gặp nạn, cấp cứu cần tiền gấp",
+  "targets": [
+   "cha mẹ có con đang đi học",
+   "người cao tuổi",
+   "gia đình có người thân ở xa"
+  ],
+  "steps": [
+   "Gọi điện từ số lạ tự xưng là giáo viên, bác sĩ, công an giao thông hoặc giả giọng người thân đang hoảng loạn.",
+   "Báo tin khẩn cấp như con bị tai nạn nghiêm trọng đang chờ mổ gấp hoặc người thân gặp sự cố cần nộp tiền đền bù ngay.",
+   "Dựng âm thanh ồn ào giống bệnh viện và liên tục hối thúc chuyển tiền tạm ứng viện phí ngay lập tức kẻo nguy hiểm tính mạng.",
+   "Gửi số tài khoản cá nhân lạ và tìm cách ngăn cản gia đình gọi xác minh với lý do điện thoại nạn nhân đã hỏng hoặc đang ở phòng mổ."
+  ],
+  "typical_phrases": [
+   "Con nhà bác vừa bị tai nạn giao thông nặng, đang nằm phòng cấp cứu phải nộp tiền phẫu thuật gấp ngay bây giờ.",
+   "Tôi là bác sĩ trực, ca mổ cần tạm ứng viện phí ngay, gia đình chuyển khoản trước rồi vào bệnh viện sau.",
+   "Điện thoại của con bị vỡ rồi, bố mẹ đừng gọi số cũ nữa mà chuyển gấp tiền vào số tài khoản này giúp con.",
+   "Tình hình rất nguy kịch, chậm vài phút là không kịp ký giấy mổ đâu."
+  ],
+  "keywords": [
+   "cap cuu gap",
+   "tai nan giao thong",
+   "chuyen tien mo",
+   "tam ung vien phi",
+   "phong cap cuu",
+   "nguy kich",
+   "chuyen khoan gap",
+   "con bi tai nan",
+   "nhap vien gap",
+   "bac si truc",
+   "co giao bao tin",
+   "nop vien phi"
+  ],
+  "red_flags": [
+   "Gọi từ số điện thoại lạ và liên tục hối thúc chuyển số tiền lớn trong vài phút, đánh vào tâm lý hoảng sợ.",
+   "Yêu cầu chuyển tiền vào tài khoản đứng tên cá nhân xa lạ thay vì tài khoản chính thức của bệnh viện.",
+   "Tìm mọi cách ngăn cản bạn gọi kiểm chứng với nhà trường, con cái hoặc người thân khác.",
+   "Lúng túng hoặc né tránh khi bị hỏi chi tiết cụ thể về lớp học, khoa điều trị hay đặc điểm nhận dạng."
+  ],
+  "next_steps": [
+   "Nếu thấy nạn nhân hoảng loạn và đồng ý chuyển tiền, kẻ gian có thể tạo thêm lý do phát sinh tiền thuốc để ép chuyển lần hai.",
+   "Ngay sau khi nhận được tiền, kẻ gian cắt liên lạc và chặn số điện thoại."
+  ],
+  "advice": [
+   "Giữ bình tĩnh, tuyệt đối không chuyển tiền ngay khi nhận được cuộc gọi báo tin dữ từ số lạ.",
+   "Gọi ngay cho người thân, giáo viên chủ nhiệm hoặc số điện thoại chính thức của nhà trường, bệnh viện để kiểm chứng thông tin.",
+   "Nếu phát hiện hành vi lừa đảo hoặc đã chuyển tiền, hãy gọi 113 hoặc đến cơ quan công an gần nhất để trình báo."
+  ],
+  "sources": [
+   {
+    "title": "Khuyến cáo của Bộ Công an về thủ đoạn giả danh giáo viên, bác sĩ báo tin con cấp cứu để lừa chuyển tiền (cần bổ sung link)",
+    "url": "",
+    "date": ""
+   }
+  ]
+ },
+ {
+  "id": "romance_scam",
+  "name_vi": "Lừa đảo tình cảm qua mạng, gửi quà từ nước ngoài đòi đóng phí hải quan",
+  "targets": [
+   "phụ nữ trung niên và độc thân",
+   "người cao tuổi sống một mình",
+   "người dùng mạng xã hội và ứng dụng hẹn hò"
+  ],
+  "steps": [
+   "Tạo tài khoản mạng xã hội giả với hình ảnh lịch lãm, tự nhận là người nước ngoài giàu có, kỹ sư, bác sĩ hoặc quân nhân đang làm việc ở xa.",
+   "Kiên trì trò chuyện, quan tâm mỗi ngày trong thời gian dài để tạo dựng tình cảm sâu đậm và lòng tin tuyệt đối.",
+   "Bịa chuyện gửi tặng kiện quà giá trị cao gồm tiền mặt, trang sức, hàng hiệu về Việt Nam làm quà kỷ niệm hoặc vốn lo tương lai chung.",
+   "Cho đồng phạm giả nhân viên hải quan hoặc hãng vận chuyển liên hệ báo kiện quà bị tạm giữ và yêu cầu nạn nhân chuyển tiền đóng thuế, phí thông quan, phí chống rửa tiền mới được nhận."
+  ],
+  "typical_phrases": [
+   "Anh đã gửi về cho em một thùng quà gồm trang sức và tiền mặt để chúng ta xây dựng tương lai, em giữ bí mật chờ nhận nhé.",
+   "Tôi là nhân viên hải quan sân bay, kiện hàng quốc tế gửi cho chị đang bị tạm giữ vì bên trong có ngoại tệ chưa khai báo.",
+   "Chị cần chuyển gấp khoản thuế nhập khẩu và phí thông quan vào tài khoản này trong hôm nay, nếu không kiện quà sẽ bị tịch thu.",
+   "Anh đang công tác ngoài khơi nên tài khoản bị khóa tạm thời, em ứng trước giúp anh tiền phí hải quan rồi anh bù lại sau."
+  ],
+  "keywords": [
+   "qua tu nuoc ngoai",
+   "phi hai quan",
+   "phi thong quan",
+   "thue nhap khau",
+   "kien hang bi giu",
+   "nhan vien hai quan",
+   "gui qua tang",
+   "ngoai te chua khai bao",
+   "phi chong rua tien",
+   "nguoi yeu qua mang",
+   "quan nhan nuoc ngoai",
+   "ung tien nhan qua",
+   "phi van chuyen quoc te"
+  ],
+  "red_flags": [
+   "Người mới quen qua mạng chưa từng gặp mặt trực tiếp nhưng nhanh chóng bày tỏ tình cảm tha thiết và đòi gửi quà giá trị lớn.",
+   "Luôn tìm đủ lý do né tránh gặp mặt ngoài đời hoặc gọi video rõ mặt.",
+   "Người tự xưng nhân viên hải quan, công ty vận chuyển liên hệ qua số di động cá nhân hoặc Zalo và yêu cầu chuyển tiền thuế vào tài khoản cá nhân.",
+   "Liên tục phát sinh thêm các loại phí vô lý như phí kiểm định, phí chống rửa tiền, phí bảo mật sau khi nạn nhân đã chuyển tiền lần đầu."
+  ],
+  "next_steps": [
+   "Kẻ gian phối hợp giữa vai người yêu ngọt ngào và vai nhân viên hải quan gây sức ép, thậm chí dọa nạn nhân bị xử lý vì nhận ngoại tệ trái phép nếu không đóng phí.",
+   "Sau mỗi lần nạn nhân chuyển tiền, chúng lại bịa thêm giấy phép hoặc khoản phạt mới với số tiền ngày càng cao.",
+   "Khi nạn nhân hết tiền hoặc từ chối chuyển thêm, cả tài khoản người yêu lẫn nhân viên hải quan giả đều biến mất."
+  ],
+  "advice": [
+   "Luôn cảnh giác với các mối quan hệ tình cảm trên mạng xã hội và tuyệt đối không chuyển tiền cho người chưa từng gặp mặt trực tiếp.",
+   "Cơ quan hải quan không bao giờ nhắn Zalo hay yêu cầu chuyển tiền thuế, phí thông quan vào tài khoản ngân hàng cá nhân.",
+   "Nếu nghi ngờ bị lừa hoặc đã lỡ chuyển tiền, hãy chia sẻ ngay với người thân và gọi 113 hoặc đến cơ quan công an gần nhất để trình báo."
+  ],
+  "sources": [
+   {
+    "title": "Khuyến cáo của Bộ Công an về thủ đoạn lừa đảo tình cảm qua mạng kết hợp gửi quà từ nước ngoài yêu cầu đóng phí hải quan (cần bổ sung link)",
+    "url": "",
+    "date": ""
+   }
+  ]
+ },
+ {
+  "id": "utility_cutoff",
+  "name_vi": "Giả danh điện lực, cấp nước hoặc nhà mạng dọa cắt dịch vụ, khóa SIM",
+  "targets": [
+   "người cao tuổi",
+   "chủ hộ gia đình",
+   "chủ thuê bao di động",
+   "mọi người"
+  ],
+  "steps": [
+   "Gọi điện hoặc nhắn tin tự xưng là nhân viên điện lực, công ty cấp nước hoặc nhà mạng viễn thông.",
+   "Thông báo gia đình nợ tiền điện, tiền nước hoặc thuê bao chưa chuẩn hóa thông tin và sẽ bị cắt điện, khóa SIM trong vòng 2 giờ.",
+   "Yêu cầu kết bạn Zalo để gửi hóa đơn giả, dụ bấm đường link thanh toán, tải ứng dụng chăm sóc khách hàng giả mạo hoặc chuyển khoản ngay vào tài khoản cá nhân.",
+   "Một số trường hợp còn dọa chuyển cuộc gọi sang kẻ giả danh công an vu khống số thuê bao của nạn nhân bị dùng phát tán tin nhắn lừa đảo."
+  ],
+  "typical_phrases": [
+   "Tôi là nhân viên điện lực, gia đình anh/chị đang nợ tiền điện hai tháng và sẽ bị cắt điện sau 2 giờ nữa.",
+   "Thuê bao của quý khách chưa chuẩn hóa thông tin cá nhân nên sẽ bị khóa hai chiều trong hôm nay, vui lòng làm theo hướng dẫn.",
+   "Anh/chị kết bạn Zalo này rồi tải ứng dụng chăm sóc khách hàng của điện lực về để thanh toán gấp kẻo bị cắt điện.",
+   "Số điện thoại của anh/chị đang bị phản ánh phát tán tin nhắn rác, tôi sẽ nối máy sang cơ quan công an để anh/chị giải trình."
+  ],
+  "keywords": [
+   "cat dien",
+   "no tien dien",
+   "khoa sim",
+   "chuan hoa thue bao",
+   "khoa hai chieu",
+   "nhan vien dien luc",
+   "hoa don tien nuoc",
+   "nha mang thong bao",
+   "tai app dien luc",
+   "thanh toan hoa don gap",
+   "phat tan tin nhan rac",
+   "chuyen may cong an"
+  ],
+  "red_flags": [
+   "Gọi từ số di động cá nhân dọa cắt điện, cắt nước hoặc khóa SIM gấp trong vài giờ dù không có thông báo chính thức.",
+   "Yêu cầu kết bạn Zalo, bấm đường link lạ hoặc cài ứng dụng điện lực, nhà mạng bằng tệp APK ngoài kho ứng dụng.",
+   "Đề nghị chuyển tiền đóng hóa đơn vào số tài khoản mang tên cá nhân thay vì kênh thanh toán chính thức.",
+   "Tự ý đe dọa nối máy sang cơ quan công an để giải trình qua điện thoại."
+  ],
+  "next_steps": [
+   "Nếu nạn nhân cài ứng dụng giả mạo từ đường link gửi qua Zalo, kẻ gian sẽ chiếm quyền điều khiển điện thoại và rút tiền trong tài khoản ngân hàng.",
+   "Nếu nạn nhân làm theo cú pháp lạ hoặc đọc mã OTP của nhà mạng, kẻ gian có thể chiếm quyền SIM và đánh cắp tài khoản liên kết.",
+   "Nếu nối máy sang kịch bản giả công an, kẻ gian sẽ tiếp tục đe dọa để ép nạn nhân chuyển toàn bộ tiền tiết kiệm."
+  ],
+  "advice": [
+   "Không bấm đường link lạ, không cài ứng dụng từ tin nhắn Zalo và không chuyển tiền đóng hóa đơn vào tài khoản cá nhân.",
+   "Chủ động kiểm tra tiền điện nước trên ứng dụng chính thức, ứng dụng ngân hàng hoặc gọi tổng đài chính thức của điện lực, nhà mạng.",
+   "Nếu phát hiện lừa đảo hoặc đã bị chiếm đoạt tiền, hãy gọi 113 hoặc đến cơ quan công an gần nhất để trình báo."
+  ],
+  "sources": [
+   {
+    "title": "Khuyến cáo của Bộ Công an về thủ đoạn giả danh nhân viên điện lực, nhà mạng dọa cắt điện, khóa SIM để lừa đảo (cần bổ sung link)",
+    "url": "",
+    "date": ""
+   }
+  ]
+ },
+ {
+  "id": "wrong_transfer",
+  "name_vi": "Chuyển khoản nhầm rồi đòi lại hoặc ép thành khoản vay",
+  "targets": [
+   "chủ tài khoản ngân hàng",
+   "người cao tuổi",
+   "người bán hàng trực tuyến",
+   "mọi người"
+  ],
+  "steps": [
+   "Kẻ gian cố tình chuyển một khoản tiền vào tài khoản ngân hàng của nạn nhân kèm nội dung mập mờ như giải ngân khoản vay hoặc để trống.",
+   "Gọi điện hoặc nhắn tin tự nhận đã chuyển khoản nhầm và nài nỉ nạn nhân chuyển trả lại ngay lập tức.",
+   "Yêu cầu chuyển trả sang một số tài khoản khác tên, khác số với tài khoản gửi ban đầu, hoặc gửi đường link xác nhận hoàn tiền để đánh cắp thông tin ngân hàng.",
+   "Ở một biến thể khác, đối tượng giả công ty tài chính gọi điện đòi nợ gốc kèm lãi suất cắt cổ với lý do số tiền vừa nhận là khoản vay nạn nhân đã đăng ký."
+  ],
+  "typical_phrases": [
+   "Em vừa bấm nhầm số tài khoản chuyển tiền sang máy anh/chị, anh/chị chuyển trả lại giúp em sang số tài khoản này nhé.",
+   "Tài khoản cũ của em đang bị khóa chiều nhận nên anh/chị chuyển trả vào tài khoản người nhà em giúp em với.",
+   "Em đang ở nước ngoài nên gửi đường link dịch vụ chuyển tiền quốc tế, anh/chị bấm vào xác nhận để hoàn lại giúp em.",
+   "Khoản tiền vừa về tài khoản là tiền giải ngân hợp đồng vay, đề nghị anh/chị thanh toán cả gốc và lãi đúng kỳ hạn."
+  ],
+  "keywords": [
+   "chuyen khoan nham",
+   "chuyen nham tien",
+   "hoan tra lai",
+   "tai khoan khac",
+   "giai ngan khoan vay",
+   "doi no",
+   "link hoan tien",
+   "chuyen tra gap",
+   "lai suat vay",
+   "nham so tai khoan",
+   "xac nhan hoan tien"
+  ],
+  "red_flags": [
+   "Người đòi tiền yêu cầu chuyển trả vào một số tài khoản khác với tài khoản đã chuyển tiền đến.",
+   "Gửi đường link trang web lạ nhờ đăng nhập tài khoản ngân hàng hoặc nhập mã OTP để hoàn tiền.",
+   "Thúc ép chuyển trả ngay trong vài phút và từ chối làm việc thông qua thủ tục tra soát của ngân hàng.",
+   "Đột ngột xuất hiện người tự xưng bên thu hồi nợ gọi đòi gốc và lãi cho khoản tiền bạn chưa từng vay."
+  ],
+  "next_steps": [
+   "Nếu nạn nhân tự ý chuyển trả sang tài khoản khác do kẻ gian chỉ định, sau đó chủ tài khoản gốc hoặc bên cho vay có thể tiếp tục tìm đến đòi lại đúng số tiền đó.",
+   "Nếu nạn nhân bấm vào đường link hoàn tiền và nhập mã OTP, kẻ gian lập tức chiếm quyền tài khoản và rút sạch tiền.",
+   "Trong kịch bản ép vay, kẻ gian sẽ liên tục gọi điện đe dọa nạn nhân và người thân để ép trả tiền lãi cao."
+  ],
+  "advice": [
+   "Không tiêu số tiền lạ chuyển vào tài khoản, tuyệt đối không tự ý chuyển trả sang số tài khoản khác và không bấm vào đường link lạ.",
+   "Chủ động liên hệ ngân hàng nơi mở tài khoản để báo nhận tiền nhầm và thực hiện tra soát, hoàn trả đúng quy trình ngân hàng.",
+   "Nếu bị đe dọa đòi nợ hoặc nghi ngờ lừa đảo, lưu lại sao kê cùng tin nhắn và gọi 113 hoặc đến cơ quan công an gần nhất để trình báo."
+  ],
+  "sources": [
+   {
+    "title": "Khuyến cáo của Bộ Công an về thủ đoạn cố tình chuyển khoản nhầm để lừa đảo và ép vay nặng lãi (cần bổ sung link)",
+    "url": "",
+    "date": ""
+   }
+  ]
+ }
+]

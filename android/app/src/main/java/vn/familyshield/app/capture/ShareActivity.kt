@@ -11,12 +11,11 @@ import kotlinx.coroutines.*
 import kotlinx.coroutines.tasks.await
 import vn.familyshield.app.shield
 import vn.familyshield.app.ui.MainActivity
-import java.io.ByteArrayOutputStream
 
 class ShareActivity : ComponentActivity() {
  override fun onCreate(savedInstanceState: Bundle?) {
   super.onCreate(savedInstanceState)
-  // Route every exported share through the same biometric, consent and login gate.
+  // Route every exported share through the same biometric and consent gate.
   val forward = Intent(this, MainActivity::class.java).setAction(Intent.ACTION_SEND).setType(intent.type)
    .addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION)
   forward.putExtra(Intent.EXTRA_TEXT, intent.getCharSequenceExtra(Intent.EXTRA_TEXT))
@@ -51,27 +50,7 @@ object SharedInput {
    try {
     val recognized = recognizer.process(InputImage.fromBitmap(bitmap, 0)).await()
     val text = recognized.text
-    // Never transmit source pixels: OCR can miss entire sensitive regions.
-    // Render only the masked OCR transcript onto a fresh bitmap.
-    val safe = vn.familyshield.app.domain.PiiMasker().mask(text)
-    val sanitized = Bitmap.createBitmap(1200, 1600, Bitmap.Config.ARGB_8888)
-    val canvas = Canvas(sanitized).apply { drawColor(Color.WHITE) }
-    val paint = Paint(Paint.ANTI_ALIAS_FLAG).apply { color = Color.BLACK; textSize = 26f }
-    var y = 40f
-    safe.split('\n').forEach { line ->
-     var rest = line
-     while (rest.isNotEmpty() && y < 1560) {
-      val count = paint.breakText(rest, true, 1120f, null).coerceAtLeast(1)
-      canvas.drawText(rest.take(count), 40f, y, paint); rest = rest.drop(count); y += 34f
-     }
-     y += 12f
-    }
-    val output = ByteArrayOutputStream()
-    var quality = 90
-    do { output.reset(); sanitized.compress(Bitmap.CompressFormat.JPEG, quality, output); quality -= 10 }
-    while (output.size() > 4 * 1024 * 1024 && quality >= 30)
-    require(output.size() <= 4 * 1024 * 1024)
-    try { activity.shield.repository.ingest(source, "", safe, output.toByteArray()) } finally { sanitized.recycle() }
+    activity.shield.repository.ingest(source, "", text)
    } finally { recognizer.close(); bitmap.recycle() }
   }
   true

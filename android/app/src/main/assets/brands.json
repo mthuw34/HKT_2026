@@ -1,0 +1,451 @@
+{
+ "vietcombank": {
+  "official": [
+   "vietcombank.com.vn"
+  ],
+  "aliases": [
+   "vcb"
+  ]
+ },
+ "techcombank": {
+  "official": [
+   "techcombank.com.vn",
+   "techcombank.com"
+  ],
+  "aliases": [
+   "tcb"
+  ]
+ },
+ "bidv": {
+  "official": [
+   "bidv.com.vn"
+  ],
+  "aliases": []
+ },
+ "vietinbank": {
+  "official": [
+   "vietinbank.vn"
+  ],
+  "aliases": []
+ },
+ "agribank": {
+  "official": [
+   "agribank.com.vn"
+  ],
+  "aliases": []
+ },
+ "mbbank": {
+  "official": [
+   "mbbank.com.vn"
+  ],
+  "aliases": []
+ },
+ "vpbank": {
+  "official": [
+   "vpbank.com.vn"
+  ],
+  "aliases": []
+ },
+ "tpbank": {
+  "official": [
+   "tpb.vn"
+  ],
+  "aliases": []
+ },
+ "momo": {
+  "official": [
+   "momo.vn"
+  ],
+  "aliases": []
+ },
+ "zalopay": {
+  "official": [
+   "zalopay.vn"
+  ],
+  "aliases": []
+ },
+ "shopee": {
+  "official": [
+   "shopee.vn",
+   "shopeepay.vn"
+  ],
+  "aliases": []
+ },
+ "lazada": {
+  "official": [
+   "lazada.vn"
+  ],
+  "aliases": []
+ },
+ "tiki": {
+  "official": [
+   "tiki.vn"
+  ],
+  "aliases": []
+ },
+ "facebook": {
+  "official": [
+   "facebook.com",
+   "fb.com",
+   "fb.me"
+  ],
+  "aliases": [
+   "fb"
+  ]
+ },
+ "instagram": {
+  "official": [
+   "instagram.com"
+  ],
+  "aliases": []
+ },
+ "tiktok": {
+  "official": [
+   "tiktok.com",
+   "tiktokv.com",
+   "tiktokcdn.com",
+   "tiktokshop.com",
+   "tiktokglobalshop.com"
+  ],
+  "aliases": []
+ },
+ "snapchat": {
+  "official": [
+   "snapchat.com",
+   "snap.com"
+  ],
+  "aliases": []
+ },
+ "zalo": {
+  "official": [
+   "zalo.me",
+   "zalo.vn"
+  ],
+  "aliases": []
+ },
+ "vneid": {
+  "official": [
+   "vneid.gov.vn"
+  ],
+  "aliases": []
+ },
+ "gdt": {
+  "official": [
+   "gdt.gov.vn"
+  ],
+  "aliases": [
+   "thuedientu",
+   "tongcucthue"
+  ]
+ },
+ "sacombank": {
+  "official": [
+   "sacombank.com.vn"
+  ],
+  "aliases": []
+ },
+ "hdbank": {
+  "official": [
+   "hdbank.com.vn",
+   "hdbank.vn"
+  ],
+  "aliases": []
+ },
+ "acb": {
+  "official": [
+   "acb.com.vn",
+   "acb.vn"
+  ],
+  "aliases": []
+ },
+ "vib": {
+  "official": [
+   "vib.com.vn"
+  ],
+  "aliases": []
+ },
+ "shb": {
+  "official": [
+   "shb.com.vn"
+  ],
+  "aliases": []
+ },
+ "msb": {
+  "official": [
+   "msb.com.vn"
+  ],
+  "aliases": []
+ },
+ "ocb": {
+  "official": [
+   "ocb.com.vn"
+  ],
+  "aliases": []
+ },
+ "scb": {
+  "official": [
+   "scb.com.vn"
+  ],
+  "aliases": []
+ },
+ "vietbank": {
+  "official": [
+   "vietbank.com.vn"
+  ],
+  "aliases": []
+ },
+ "seabank": {
+  "official": [
+   "seabank.com.vn"
+  ],
+  "aliases": []
+ },
+ "eximbank": {
+  "official": [
+   "eximbank.com.vn"
+  ],
+  "aliases": []
+ },
+ "baovietbank": {
+  "official": [
+   "baovietbank.vn"
+  ],
+  "aliases": []
+ },
+ "vietabank": {
+  "official": [
+   "vietabank.com.vn"
+  ],
+  "aliases": []
+ },
+ "lpbank": {
+  "official": [
+   "lpbank.com.vn"
+  ],
+  "aliases": []
+ },
+ "namabank": {
+  "official": [
+   "namabank.com.vn"
+  ],
+  "aliases": []
+ },
+ "pvcombank": {
+  "official": [
+   "pvcombank.com.vn"
+  ],
+  "aliases": []
+ },
+ "kienlongbank": {
+  "official": [
+   "kienlongbank.com"
+  ],
+  "aliases": []
+ },
+ "garena": {
+  "official": [
+   "garena.vn",
+   "garena.com",
+   "garena.co.id",
+   "garena.sg",
+   "garena.tw",
+   "garena.my",
+   "garena.in.th",
+   "garena.co.th",
+   "garena.ph"
+  ],
+  "aliases": [
+   "lienquan",
+   "freefire"
+  ]
+ },
+ "shein": {
+  "official": [
+   "shein.com",
+   "shein.com.vn"
+  ],
+  "aliases": []
+ },
+ "saigoncentre": {
+  "official": [
+   "saigoncentre.com.vn"
+  ],
+  "aliases": []
+ },
+ "shinhan": {
+  "official": [
+   "shinhan.com.vn",
+   "shinhan.com",
+   "shinhanfinance.com.vn"
+  ],
+  "aliases": []
+ },
+ "woori": {
+  "official": [
+   "woori.com.vn",
+   "wooribank.com"
+  ],
+  "aliases": []
+ },
+ "pgbank": {
+  "official": [
+   "pgbank.com.vn"
+  ],
+  "aliases": []
+ },
+ "saigonbank": {
+  "official": [
+   "saigonbank.com.vn"
+  ],
+  "aliases": []
+ },
+ "vnpt": {
+  "official": [
+   "vnpt.vn",
+   "vnptpay.vn",
+   "vnptmoney.vn",
+   "vinaphone.com.vn"
+  ],
+  "aliases": []
+ },
+ "evn": {
+  "official": [
+   "evn.com.vn"
+  ],
+  "aliases": []
+ },
+ "csgt": {
+  "official": [
+   "csgt.vn",
+   "bocongan.gov.vn"
+  ],
+  "aliases": []
+ },
+ "bocongan": {
+  "official": [
+   "bocongan.gov.vn"
+  ],
+  "aliases": []
+ },
+ "ticketbox": {
+  "official": [
+   "ticketbox.vn"
+  ],
+  "aliases": []
+ },
+ "bitis": {
+  "official": [
+   "bitis.com.vn"
+  ],
+  "aliases": []
+ },
+ "dienmayxanh": {
+  "official": [
+   "dienmayxanh.com"
+  ],
+  "aliases": []
+ },
+ "mcredit": {
+  "official": [
+   "mcredit.com.vn"
+  ],
+  "aliases": []
+ },
+ "easycredit": {
+  "official": [
+   "easycredit.vn"
+  ],
+  "aliases": []
+ },
+ "vietjet": {
+  "official": [
+   "vietjetair.com"
+  ],
+  "aliases": []
+ },
+ "binance": {
+  "official": [
+   "binance.com",
+   "binance.us",
+   "binance.info"
+  ],
+  "aliases": []
+ },
+ "coinbase": {
+  "official": [
+   "coinbase.com"
+  ],
+  "aliases": []
+ },
+ "huobi": {
+  "official": [
+   "huobi.com",
+   "htx.com"
+  ],
+  "aliases": []
+ },
+ "locket": {
+  "official": [
+   "locket.camera",
+   "locketcamera.com"
+  ],
+  "aliases": []
+ },
+ "vnpay": {
+  "official": [
+   "vnpay.vn"
+  ],
+  "aliases": []
+ },
+ "napas": {
+  "official": [
+   "napas.com.vn"
+  ],
+  "aliases": []
+ },
+ "vinaphone": {
+  "official": [
+   "vinaphone.com.vn",
+   "vnpt.vn"
+  ],
+  "aliases": []
+ },
+ "viettelpost": {
+  "official": [
+   "viettelpost.vn",
+   "viettelpost.com.vn"
+  ],
+  "aliases": []
+ },
+ "vnpost": {
+  "official": [
+   "vnpost.vn",
+   "vietnampost.vn"
+  ],
+  "aliases": [
+   "vietnampost"
+  ]
+ },
+ "ghn": {
+  "official": [
+   "ghn.vn"
+  ],
+  "aliases": []
+ },
+ "ghtk": {
+  "official": [
+   "ghtk.vn"
+  ],
+  "aliases": []
+ },
+ "baohiemxahoi": {
+  "official": [
+   "baohiemxahoi.gov.vn",
+   "bhxh.gov.vn",
+   "vss.gov.vn"
+  ],
+  "aliases": [
+   "bhxh"
+  ]
+ }
+}

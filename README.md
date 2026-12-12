@@ -16,13 +16,11 @@ Lừa đảo trực tuyến tại Việt Nam ngày càng tinh vi, gây ra hơn 8
 > Trang demo và API `/demo/analyze` (không cần đăng nhập) **chỉ bật khi `APP_ENV` khác `production`**.
 
 
-## 📱 Chạy bản APP trên điện thoại Android (bản demo)
-1. Bấm đúp **`chay_server_cho_app.bat`** trên máy tính, ghi lại địa chỉ IPv4 hiện ra (ví dụ `192.168.1.5`). Nếu Windows hỏi tường lửa, chọn **Allow** cho mạng Private.
-2. Cài file APK lên điện thoại (bật "Cài ứng dụng không rõ nguồn gốc"). Build APK: xem `android/README.md`.
-3. Mở app → ô **"Địa chỉ máy chủ (bản demo)"** nhập IP ở bước 1 → **Lưu** → nhập SĐT → **mã OTP hiện trong cửa sổ máy chủ** → đăng nhập.
-4. Đồng ý và cấp quyền SMS, thông báo. Dùng một điện thoại khác nhắn thử tin lừa đảo → app hiện cảnh báo.
-
-> Điện thoại và máy tính phải chung một mạng Wi‑Fi. Ô nhập địa chỉ máy chủ và kết nối HTTP **chỉ có ở bản debug**; bản phát hành bắt buộc HTTPS.
+## 📱 Chạy bản APP trên điện thoại Android
+**Cài APK là dùng được ngay, không cần máy chủ, không cần đăng nhập.** Toàn bộ phân tích chạy offline trên điện thoại (app không xin quyền Internet, tin nhắn không rời khỏi máy).
+1. Cài file APK (build theo `android/README.md`).
+2. Mở app → mở khóa → đồng ý → cấp quyền SMS, danh bạ, thông báo.
+3. Nhắn thử tin lừa đảo từ một máy khác, hoặc chia sẻ ảnh chụp tin nhắn vào app → hiện cảnh báo 🔴/🟡/🟢.
 
 ## Tính năng chính
 

@@ -56,7 +56,3 @@ dependencies {
  implementation(libs.tasks)
  testImplementation(libs.junit)
 }
-
-tasks.matching { it.name == "preReleaseBuild" }.configureEach {
- doFirst { require(parsed.scheme == "https") { "Configure familyshield.baseUrl with HTTPS for release" } }
-}
