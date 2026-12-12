@@ -49,7 +49,7 @@ def main():
     X, y = matrix([t for t, _ in train]), np.array([l for _, l in train])
     # Small held-out slice of the training data picks the decision threshold (never the test sets).
     from sklearn.model_selection import StratifiedKFold, cross_val_predict
-    make = lambda: LogisticRegression(C=16.0, class_weight="balanced", max_iter=3000)
+    make = lambda: LogisticRegression(C=32.0, class_weight="balanced", max_iter=3000)
     # Threshold from 5-fold CV on TRAIN only: best F1 with false-positive rate <= 3% (wrong alarms make elders uninstall).
     cv = cross_val_predict(make(), X, y, cv=StratifiedKFold(5, shuffle=True, random_state=0), method="predict_proba")[:, 1]
     best = (0.5, -1)
@@ -79,7 +79,8 @@ def main():
     # Golden vectors so the Kotlin port of the featurizer can be checked for exact equality.
     samples = ["Chiều nay mẹ nấu canh chua nhé", "Gui giup minh cai ma vua nhan duoc nhe",
                "VCB: TK cua QK bi khoa, xac thuc tai https://vietcombank.vn-gll.top/login ngay",
-               "Mẹ ơi chuyển con 5 triệu vào STK 0123456789 nha 😭", "Đ/c Công An Phường: ông liên quan đường dây rửa tiền!!!"]
+               "Mẹ ơi chuyển con 5 triệu vào STK 0123456789 nha 😭", "Đ/c Công An Phường: ông liên quan đường dây rửa tiền!!!",
+               "Tai Khoan Moi Nhan Loc [MONEY] Luc Dang Ky. LH ebmld.kejda.me", "THÔNG BÁO KHẨN 🚨🚨 Ⓥ ｖｃｂ \u0301 thử NFD"]
     from app.ml.featurizer import normalize
     from app.ml.model import ScamModel
     model = ScamModel.load(OUT)

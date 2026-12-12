@@ -1,0 +1,23 @@
+# Official domains (registered domain or suffix). Links whose host ends with one of these are treated as safe.
+# Shared by backend (app/pipeline/url_check.py) and Android (assets/trusted_domains.txt). Brand domains in brands.json are trusted too.
+gov.vn
+chinhphu.vn
+vnpt.com.vn
+vnpt.vn
+vinaphone.com.vn
+viettel.vn
+viettel.com.vn
+viettelmoney.vn
+mobifone.vn
+mobifone.com.vn
+vietnamobile.com.vn
+itel.vn
+evn.com.vn
+evnhanoi.vn
+evnhcmc.vn
+evnspc.vn
+evncpc.vn
+evnnpc.vn
+vnpost.vn
+ghtk.vn
+ghn.vn

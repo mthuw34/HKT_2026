@@ -21,9 +21,18 @@ class ScamModelTest {
    assertTrue(text, kotlin.math.abs(vector.getValue("probability").jsonPrimitive.double - model.probability(text)) < 1e-4)
   }
  }
- @Test fun emptyFeaturesHaveZeroProbability() { assertEquals(0.0, model.probability("\uD83E\uDD16 !!!"), 0.0) }
+ @Test fun shapeMetaFeaturesMatchBackend() {
+  assertEquals(2, ScamModel.VERSION)
+  assertEquals(2, Json.parseToJsonElement(metadata).jsonObject.getValue("featurizer_version").jsonPrimitive.int)
+  assertEquals(listOf("m:title2", "m:upper0", "m:tld:me", "m:acc0", "m:len0"),
+   ScamModel.metaFeatures("Tai Khoan Moi Nhan Loc LH ebmld.kejda.me"))
+ }
+ @Test fun emojiOnlyStillHasMetaFeatures() {
+  assertEquals(listOf("m:acc0", "m:len0"), ScamModel.metaFeatures("\uD83E\uDD16 !!!"))
+  assertTrue(ScamModel.featureIndices("\uD83E\uDD16 !!!").isNotEmpty())
+ }
  @Test fun invalidMetadataAndBinaryAreRejected() {
-  for (invalid in listOf(metadata.replace("\"featurizer_version\": 1", "\"featurizer_version\": 2"), metadata.replace("262144", "1"))) {
+  for (invalid in listOf(metadata.replace("\"featurizer_version\": 2", "\"featurizer_version\": 1"), metadata.replace("262144", "1"))) {
    try { ScamModel.load(bytes, invalid); fail("Expected incompatible model to fail") }
    catch (expected: IllegalArgumentException) { assertTrue(expected.message.orEmpty().isNotBlank()) }
   }

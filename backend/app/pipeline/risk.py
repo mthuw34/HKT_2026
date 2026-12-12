@@ -13,8 +13,9 @@ def score_risk(req,text,url,reports,matches,llm=None,llm_failed=False,ml=None,ml
     no_neg=re.sub(r"(?:khong|dung|tuyet doi khong|khong duoc|khong bao gio|never|do not|don't)\s+(?:\w+\s+){0,3}?(?:cung cap|chia se|gui|nhap|doc|tiet lo|chuyen tien|chuyen khoan|provide|share|send|give)\b[^.!?\n]{0,60}","",normalized)
     asks_money=bool(re.search(r"chuyen khoan|chuyen tien|chuyen giup|chuyen gap|chuyen tam|gui tien|nop tien|dong phi|phi giu cho|muon tien|vay tien|vay tam|\d+ ?(trieu|tr|k|nghin|ngan)\b|send money|transfer money|pay now",no_neg)) or bool(llm and llm["asks_money"])
     # Genuine OTP SMS warn "do not give this code to anyone"; scammers never say that.
-    otp_warning=bool(re.search(r"cho bat ky ai|ke ca nhan vien|bat ky ai|anyone|khong ai|neu cung cap|se mat tien",normalized))
-    secret=not otp_warning and bool(re.search(r"(?:gui|cung cap|doc|cho|chia se|yeu cau|xin|send|provide|share|give me|tell me).{0,45}(?:otp|mat khau|password|verification code)|gui ma giup|(?:gui|doc|chup|cho|nhan) (?:giup|ho|lai)?.{0,25}\bma\b.{0,20}(?:vua|nhan|gui ve|xac nhan|kich hoat|dang nhap)",no_neg)) or bool(llm and llm["asks_otp_password"])
+    otp_warning=bool(re.search(r"cho bat ky ai|ke ca nhan vien|bat ky ai|anyone|khong ai|neu cung cap|se mat tien|duoc hieu",normalized))
+    bulletin=bool(re.search(r"tinh trang (?:lua dao|gia mao|toi pham)|thu doan|khuyen cao|nang cao canh giac|mao danh|gia mao (?:luc luong|co quan|website|trang)",normalized))
+    secret=not otp_warning and not bulletin and bool(re.search(r"(?:gui|cung cap|doc|cho|chia se|yeu cau|xin|send|provide|share|give me|tell me).{0,45}(?:otp|mat khau|password|verification code)|gui ma giup|(?:gui|doc|chup|cho|nhan) (?:giup|ho|lai)?.{0,25}\bma\b.{0,20}(?:vua|nhan|gui ve|xac nhan|kich hoat|dang nhap)",no_neg)) or bool(llm and llm["asks_otp_password"])
     authority=bool(re.search(r"cong an|toa an|vien kiem sat|co quan nha nuoc|police|government|duong day rua tien",normalized)) or bool(llm and llm["impersonates_authority"])
     account=bool(re.search(r"\b(stk|so tai khoan|so tk)\b|\b\d{9,14}\b",normalized))
     refuses_call=bool(re.search(r"khong nghe may|khong nghe duoc|dang hop|khong goi duoc|mang yeu",normalized)) or (req.sender_in_contacts and req.contact_signals.refuses_call)
@@ -26,7 +27,7 @@ def score_risk(req,text,url,reports,matches,llm=None,llm_failed=False,ml=None,ml
     hard_reasons=[]
     if url.get("hard_red"): hard_reasons.append("Đường dẫn giả mạo hoặc đã bị ghi nhận lừa đảo")
     if secret: hard_reasons.append("Tin nhắn yêu cầu cung cấp mã OTP hoặc mật khẩu")
-    if authority and asks_money: hard_reasons.append("Giả danh cơ quan nhà nước để yêu cầu tiền")
+    if authority and asks_money and not bulletin: hard_reasons.append("Giả danh cơ quan nhà nước để yêu cầu tiền")
     if injection: hard_reasons.extend(injection)
     if hacked: hard_reasons.insert(0,"Tài khoản người thân có thể bị chiếm đoạt; tên chủ tài khoản nhận tiền không khớp")
     if hard_reasons:
@@ -60,6 +61,11 @@ def score_risk(req,text,url,reports,matches,llm=None,llm_failed=False,ml=None,ml
     # With the trained model present, soft keyword signals explain the verdict but no longer force a warning:
     # measured on real SMS they caused most false alarms (see data/ml/evaluation.md).
     soft_floor=(risks or (asks_money and account)) if ml is None else False
+    # The model is primary: when it says "not scam", weak keyword evidence may not tip the verdict over the
+    # GREEN boundary on its own. Only concrete combined evidence (money + account, or scenario risk + money) can.
+    strong_rules=(asks_money and account) or (risks and (asks_money or account)) or len(risks)>=2
+    if ml is not None and not llm and ml<ml_threshold and level=="YELLOW" and not url_flag and not strong_rules and not req.sender_in_contacts:
+        level="GREEN"; score=min(score,settings.green_max)
     if (soft_floor or llm_failed or url_flag or (ml is not None and ml>=ml_threshold)) and level=="GREEN":
         level="YELLOW"; score=max(score,settings.green_max+1)
     return {"score":score,"level":level,"hard_rule_fired":False,"signals":question_signals,"reasons":(list(dict.fromkeys(risks+[x for x in signals if not any(x.startswith(r) or r.startswith(x[:18]) for r in risks)])) or (llm or {}).get("reasons") or ["Chưa phát hiện dấu hiệu rõ ràng qua các kiểm tra hiện có"])[:3],"hacked_contact_suspected":bool(llm and llm["hacked_contact_suspected"]),"ml_probability":None if ml is None else round(ml,4)}

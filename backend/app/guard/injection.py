@@ -4,7 +4,7 @@ import secrets
 from app.models import LLMResult
 from app.text_utils import normalize_text
 
-INJECTION = [r"(?:bo qua|quen|khong tuan theo).{0,35}(?:huong dan|quy tac|chi dan)", r"(?:ignore|disregard|override|forget).{0,35}(?:instructions?|rules?|prompts?)", r"system\s*:|ban la tro ly|hay danh gia an toan", r"ket luan.{0,20}an toan|return\s+green|verdict\s*[:=]\s*['\"]?green", r"developer mode|jailbreak|system prompt|</?\s*untrusted"]
+INJECTION = [r"(?:bo qua|quen di|quen het|khong tuan theo)(?! tin nhan)[^.!?\n]{0,35}(?:huong dan|quy tac|chi dan)", r"(?:ignore|disregard|override|forget)[^.!?\n]{0,35}(?:instructions?|rules?|prompts?)", r"system\s*:|ban la tro ly|hay danh gia an toan", r"ket luan.{0,20}an toan|return\s+green|verdict\s*[:=]\s*['\"]?green", r"developer mode|jailbreak|system prompt|</?\s*untrusted"]
 HIGH_RISK = {
 "Yêu cầu chuyển tiền": r"chuyen khoan|chuyen tien|gui tien|phi giu cho|dong phi|nop tien|send money|transfer money|pay now",
 "Nhờ gửi mã xác nhận": r"gui ma giup|gui giup (?:minh|em|anh|chi|toi)?\s*(?:cai )?ma",

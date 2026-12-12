@@ -18,7 +18,7 @@ class ScamModel private constructor(private val weights: FloatArray, private val
  }
  companion object {
   const val DIM = 1 shl 18
-  const val VERSION = 1
+  const val VERSION = 2
   // Python re's word boundaries include Unicode letters/numbers, but not marks.
   private const val WORD = "[\\p{L}\\p{N}_]"
   private const val SPACE = "[\\p{Z}\\u0009-\\u000d\\u001c-\\u001f\\u0085]"
@@ -31,6 +31,33 @@ class ScamModel private constructor(private val weights: FloatArray, private val
    decomposed.codePoints().forEach { if (Character.getType(it) != Character.NON_SPACING_MARK.toInt()) s.appendCodePoint(it) }
    return money.replace(urlPattern.replace(s.toString()) { " [link] ${it.value} " }, " [money] ")
     .replace(Regex("\\p{Nd}+"), "0").replace(Regex("$SPACE+"), " ").trim(' ')
+  }
+  private val tld = Regex("[a-z0-9-]+(?:\\.[a-z0-9-]+)*\\.([a-z]{2,10})(?!$WORD)")
+  fun metaFeatures(text: String): List<String> {
+   val points = Normalizer.normalize(text, Normalizer.Form.NFC).codePoints().toArray()
+   val words = mutableListOf<List<Int>>()
+   var current = mutableListOf<Int>()
+   for (point in points) {
+    if (Character.isLetter(point)) current.add(point)
+    else { if (current.isNotEmpty()) words.add(current); current = mutableListOf() }
+   }
+   if (current.isNotEmpty()) words.add(current)
+   val long = words.filter { it.size > 1 }
+   fun upper(point: Int) = Character.getType(point) == Character.UPPERCASE_LETTER.toInt()
+   fun lower(point: Int) = Character.getType(point) == Character.LOWERCASE_LETTER.toInt()
+   return buildList {
+    if (long.isNotEmpty()) {
+     val titleRatio = long.count { upper(it.first()) && it.drop(1).all(::lower) }.toDouble() / long.size
+     val upperRatio = long.count { it.all(::upper) }.toDouble() / long.size
+     add("m:title${minOf(4, (titleRatio * 5).toInt())}")
+     add("m:upper${minOf(4, (upperRatio * 5).toInt())}")
+    }
+    tld.findAll(normalize(text)).forEach { add("m:tld:${it.groupValues[1]}") }
+    val letters = points.filter { Character.isLetter(it) }
+    val accented = letters.count { it > 127 }.toDouble() / maxOf(1, letters.size)
+    add("m:acc${minOf(3, (accented * 20).toInt())}")
+    add("m:len${minOf(5, points.size / 60)}")
+   }
   }
   fun featureIndices(text: String): List<Int> {
    val tokens = token.findAll(normalize(text)).map { it.value }.toList()
@@ -46,6 +73,7 @@ class ScamModel private constructor(private val weights: FloatArray, private val
     val padded = "<$t>"
     for (n in 3..5) for (i in 0..padded.length-n) add("c:" + padded.substring(i, i+n))
    }
+   metaFeatures(text).forEach(::add)
    return indices.sorted()
   }
   fun load(raw: ByteArray, metadata: String): ScamModel {

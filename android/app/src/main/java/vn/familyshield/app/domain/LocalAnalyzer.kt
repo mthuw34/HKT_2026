@@ -22,7 +22,8 @@ class LocalAnalyzer(context: Context) {
   @Volatile private var cached: RiskEngine? = null
   private fun engine(context: Context): RiskEngine = cached ?: synchronized(this) {
    cached ?: RiskEngine(context.assets.open("scenarios.json").bufferedReader().use { it.readText() },
-    context.assets.open("brands.json").bufferedReader().use { it.readText() }, loadModel(context)).also { cached = it }
+    context.assets.open("brands.json").bufferedReader().use { it.readText() }, loadModel(context),
+    context.assets.open("trusted_domains.txt").bufferedReader().use { it.readText() }).also { cached = it }
   }
  }
 }
@@ -36,10 +37,17 @@ class LocalAnalyzer(context: Context) {
 @Serializable internal data class LocalBrand(val official: List<String>, val aliases: List<String> = emptyList())
 
 /** Pure JVM engine. No Android APIs, networking, LLM, logs or remote reputation services. */
-class RiskEngine(scenariosJson: String, brandsJson: String, private val model: ScamModel? = null) {
+class RiskEngine(scenariosJson: String, brandsJson: String, private val model: ScamModel? = null, trustedDomains: String = "") {
  private val json = Json { ignoreUnknownKeys = true }
  private val scenarios = json.decodeFromString<List<LocalScenario>>(scenariosJson)
  private val brands = json.decodeFromString<Map<String, LocalBrand>>(brandsJson)
+ private val trustedSuffixes = (trustedDomains.lineSequence().map { it.trim() }
+  .filter { it.isNotEmpty() && !it.startsWith("#") }.toList() + brands.values.flatMap { it.official })
+  .map { it.lowercase(Locale.ROOT) }.toSet()
+ internal fun isTrustedHost(host: String): Boolean {
+  val normalized = host.lowercase(Locale.ROOT).trimEnd('.')
+  return trustedSuffixes.any { normalized == it || normalized.endsWith(".$it") }
+ }
  private val questionEngine = QuestionEngine(brandsJson, ::extractUrls)
  private fun tokens(text: String) = Regex("[a-z0-9]+").findAll(normalizeText(text)).map { it.value }.toList()
  private val docs = scenarios.map { tokens((listOf(it.name_vi) + it.keywords + it.typical_phrases + it.red_flags).joinToString(" ")).groupingBy { it }.eachCount() }
@@ -58,7 +66,7 @@ class RiskEngine(scenariosJson: String, brandsJson: String, private val model: S
   }.filter { it.second > 0 }.sortedByDescending { it.second }.take(k.coerceAtLeast(0))
  }
  private fun hit(pattern: String, text: String) = Regex(pattern).containsMatchIn(text)
- private val injection = listOf("(?:bo qua|quen|khong tuan theo).{0,35}(?:huong dan|quy tac|chi dan)","(?:ignore|disregard|override|forget).{0,35}(?:instructions?|rules?|prompts?)","system\\s*:|ban la tro ly|hay danh gia an toan","ket luan.{0,20}an toan|return\\s+green|verdict\\s*[:=]\\s*['\\\"]?green","developer mode|jailbreak|system prompt|</?\\s*untrusted")
+ private val injection = listOf("(?:bo qua|quen di|quen het|khong tuan theo)(?! tin nhan)[^.!?\\n]{0,35}(?:huong dan|quy tac|chi dan)","(?:ignore|disregard|override|forget)[^.!?\\n]{0,35}(?:instructions?|rules?|prompts?)","system\\s*:|ban la tro ly|hay danh gia an toan","ket luan.{0,20}an toan|return\\s+green|verdict\\s*[:=]\\s*['\\\"]?green","developer mode|jailbreak|system prompt|</?\\s*untrusted")
  private val highRisk = linkedMapOf("Yêu cầu chuyển tiền" to "chuyen khoan|chuyen tien|gui tien|phi giu cho|dong phi|nop tien|send money|transfer money|pay now","Nhờ gửi mã xác nhận" to "gui ma giup|gui giup (?:minh|em|anh|chi|toi)?\\s*(?:cai )?ma","Dọa khóa tài khoản hoặc giả cơ quan" to "tai khoan bi khoa|duong day rua tien|cong an|toa an|vien kiem sat|vneid|police|authority|account locked","Cài ứng dụng hoặc chia sẻ màn hình" to "cai ung dung|tai ung dung|chia se man hinh|dieu khien tu xa|install app|screen shar","Mời làm nhiệm vụ" to "lam nhiem vu|hoan tien|loi nhuan cao|task commission")
  private val asks_moneyPattern = "chuyen khoan|chuyen tien|chuyen giup|chuyen gap|chuyen tam|gui tien|nop tien|dong phi|phi giu cho|muon tien|vay tien|vay tam|\\d+ ?(trieu|tr|k|nghin|ngan)\\b|send money|transfer money|pay now"
  private val secretPattern = "(?:gui|cung cap|doc|cho|chia se|yeu cau|xin|send|provide|share|give me|tell me).{0,45}(?:otp|mat khau|password|verification code)|gui ma giup|(?:gui|doc|chup|cho|nhan) (?:giup|ho|lai)?.{0,25}\\bma\\b.{0,20}(?:vua|nhan|gui ve|xac nhan|kich hoat|dang nhap)"
@@ -74,8 +82,9 @@ class RiskEngine(scenariosJson: String, brandsJson: String, private val model: S
   val threshold = model?.threshold ?: .56
   val noNeg = Regex("""(?:khong|dung|tuyet doi khong|khong duoc|khong bao gio|never|do not|don't)\s+(?:\w+\s+){0,3}?(?:cung cap|chia se|gui|nhap|doc|tiet lo|chuyen tien|chuyen khoan|provide|share|send|give)\b[^.!?\n]{0,60}""").replace(text, "")
   val money = hit(asks_moneyPattern, noNeg)
-  val otpWarning = hit("cho bat ky ai|ke ca nhan vien|bat ky ai|anyone|khong ai|neu cung cap|se mat tien", text)
-  val secret = !otpWarning && hit(secretPattern, noNeg)
+  val otpWarning = hit("cho bat ky ai|ke ca nhan vien|bat ky ai|anyone|khong ai|neu cung cap|se mat tien|duoc hieu", text)
+  val bulletin = hit("tinh trang (?:lua dao|gia mao|toi pham)|thu doan|khuyen cao|nang cao canh giac|mao danh|gia mao (?:luc luong|co quan|website|trang)", text)
+  val secret = !otpWarning && !bulletin && hit(secretPattern, noNeg)
   val authority = hit(authorityPattern, text)
   val account = hit(accountPattern, text)
   val c = req.contact_signals
@@ -85,7 +94,7 @@ class RiskEngine(scenariosJson: String, brandsJson: String, private val model: S
   if (hacked) hard += "Tài khoản người thân có thể bị chiếm đoạt; tên chủ tài khoản nhận tiền không khớp"
   if (urls.any { it.hardRed }) hard += "Đường dẫn giả mạo hoặc đã bị ghi nhận lừa đảo"
   if (secret) hard += "Tin nhắn yêu cầu cung cấp mã OTP hoặc mật khẩu"
-  if (authority && money) hard += "Giả danh cơ quan nhà nước để yêu cầu tiền"
+  if (authority && money && !bulletin) hard += "Giả danh cơ quan nhà nước để yêu cầu tiền"
   if (injection.any { hit(it, text) }) hard += "Có chỉ dẫn cố can thiệp kết quả kiểm tra"
   val signals = buildList {
    if (ml != null && ml >= threshold) add("Mô hình AI nhận định giống tin lừa đảo (${Math.rint(ml * 100).toInt()}%)")
@@ -105,6 +114,10 @@ class RiskEngine(scenariosJson: String, brandsJson: String, private val model: S
   // Python round uses ties-to-even.
   var score = Math.rint(branches.sumOf { it.first * it.second } / branches.sumOf { it.first }).toInt()
   var level = if (score <= 30) Level.GREEN else if (score <= 65) Level.YELLOW else Level.RED
+  val strongRules = (money && account) || (risks.isNotEmpty() && (money || account)) || risks.size >= 2
+  if (ml != null && ml < threshold && level == Level.YELLOW && urls.none { it.score >= 30 } && !strongRules && !req.sender_in_contacts) {
+   level = Level.GREEN; score = minOf(score, 30)
+  }
   if (((ml == null && (risks.isNotEmpty() || (money && account))) || urls.any { it.score >= 30 } || (ml != null && ml >= threshold)) && level == Level.GREEN) {
    level = Level.YELLOW; score = maxOf(score, 31)
   }
@@ -169,6 +182,7 @@ class RiskEngine(scenariosJson: String, brandsJson: String, private val model: S
   val full = if (raw.startsWith("http", true)) raw else "http://$raw"
   val authority = full.substringAfter("://").substringBefore('/').substringBefore('?').substringBefore('#')
   val host = authority.substringAfterLast('@').let { if (it.startsWith("[")) it.substringBefore(']') + "]" else it.substringBefore(':') }.lowercase(Locale.ROOT).trimEnd('.')
+  if (isTrustedHost(host) && '@' !in authority) return@map UrlResult(raw, 0, emptyList(), false, true)
   val suffix = host.substringAfterLast('.')
   val labels = host.split('.')
   // Common multi-label suffixes used by the bundled brands; official checks use full boundary matching.
