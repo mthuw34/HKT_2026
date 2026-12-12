@@ -50,7 +50,7 @@ class MainActivity : FragmentActivity() {
       Text(stringResource(R.string.lock_explanation), fontSize = 24.sp)
       Action(R.string.unlock) { authenticate() }
       Action(R.string.setup_lock) { startActivity(Intent(Settings.ACTION_SECURITY_SETTINGS)) }
-     } else ShieldRoot(this, incoming) { incoming = null }
+     } else ShieldRoot(this, incoming, consumed = { incoming = null })
     }
    }
   }
@@ -105,6 +105,15 @@ class MainActivity : FragmentActivity() {
  val busy by vm.busy.collectAsState()
  Column(verticalArrangement = Arrangement.spacedBy(16.dp)) {
   Text(stringResource(R.string.login), fontSize = 28.sp)
+  if (vn.familyshield.app.BuildConfig.DEBUG && request == null) {
+   val ctx = androidx.compose.ui.platform.LocalContext.current
+   var server by rememberSaveable { mutableStateOf(vn.familyshield.app.data.DebugServer.current()) }
+   var saved by remember { mutableStateOf<Boolean?>(null) }
+   OutlinedTextField(server, { server = it; saved = null }, label = { Text("Địa chỉ máy chủ (bản demo), ví dụ 192.168.1.5") }, singleLine = true)
+   TextButton(onClick = { saved = vn.familyshield.app.data.DebugServer.save(ctx, server); if (saved == true) server = vn.familyshield.app.data.DebugServer.current() }) {
+    Text(when (saved) { true -> "✓ Đã lưu địa chỉ máy chủ"; false -> "✗ Địa chỉ không hợp lệ"; null -> "Lưu địa chỉ máy chủ" })
+   }
+  }
   if (request == null) {
    OutlinedTextField(phone, { phone = it }, label = { Text(stringResource(R.string.phone)) }, keyboardOptions = androidx.compose.foundation.text.KeyboardOptions(keyboardType = androidx.compose.ui.text.input.KeyboardType.Phone))
    Button(enabled = !busy && phone.matches(Regex("\\+?[0-9]{9,15}")), onClick = { vm.requestOtp(phone) }) { Text(stringResource(R.string.request_otp)) }

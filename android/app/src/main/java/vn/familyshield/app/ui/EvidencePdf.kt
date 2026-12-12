@@ -12,6 +12,9 @@ import java.io.File
 import java.security.MessageDigest
 import java.time.Instant
 
+// PdfDocument has close() but does not implement Closeable.
+private inline fun <R> PdfDocument.use(block: (PdfDocument) -> R): R = try { block(this) } finally { close() }
+
 object EvidencePdf {
  fun create(context: Context, messages: List<Message>): File {
   val directory = File(context.filesDir, "evidence").apply { mkdirs() }
@@ -57,6 +60,6 @@ object EvidencePdf {
     .setInitialDelay(10, java.util.concurrent.TimeUnit.MINUTES).build())
   val uri = FileProvider.getUriForFile(context, "${context.packageName}.evidence", pdf)
   context.startActivity(Intent.createChooser(Intent(Intent.ACTION_SEND).setType("application/pdf").putExtra(Intent.EXTRA_STREAM, uri)
-   .setClipData(android.content.ClipData.newRawUri("evidence", uri)).addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION), context.getString(R.string.share_evidence)))
+   .apply { clipData = android.content.ClipData.newRawUri("evidence", uri); addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION) }, context.getString(R.string.share_evidence)))
  }
 }

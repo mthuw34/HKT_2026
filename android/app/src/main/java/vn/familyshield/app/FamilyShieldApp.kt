@@ -13,6 +13,7 @@ class FamilyShieldApp : Application() {
  val repository by lazy { Repository(this, db.store(), vault) }
  override fun onCreate() {
   super.onCreate()
+  DebugServer.load(this)
   if (vault.consent != 0L && vault.access != null) repository.schedule()
   WorkManager.getInstance(this).enqueueUniquePeriodicWork("retention", ExistingPeriodicWorkPolicy.KEEP,
    PeriodicWorkRequestBuilder<RetentionWorker>(24, TimeUnit.HOURS).build())

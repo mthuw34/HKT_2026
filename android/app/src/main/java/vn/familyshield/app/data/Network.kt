@@ -13,6 +13,7 @@ class Network(private val vault: Vault) {
  private fun builder() = OkHttpClient.Builder().connectTimeout(20, TimeUnit.SECONDS).readTimeout(60, TimeUnit.SECONDS)
   .connectionSpecs(if (BuildConfig.DEBUG) listOf(ConnectionSpec.Builder(ConnectionSpec.MODERN_TLS).tlsVersions(TlsVersion.TLS_1_3).build(), ConnectionSpec.CLEARTEXT) else listOf(ConnectionSpec.Builder(ConnectionSpec.MODERN_TLS).tlsVersions(TlsVersion.TLS_1_3).build()))
   .followRedirects(false).followSslRedirects(false).apply {
+   if (BuildConfig.DEBUG) addInterceptor(DebugServer.interceptor)
    // TODO deployment: provision current + backup SPKI pins before release.
    val pins = BuildConfig.CERTIFICATE_PINS.split(',').map(String::trim).filter(String::isNotEmpty)
    if (pins.isNotEmpty()) certificatePinner(CertificatePinner.Builder().add(host, *pins.toTypedArray()).build())

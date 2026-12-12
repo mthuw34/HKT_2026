@@ -1,4 +1,4 @@
 <network-security-config>
- <base-config cleartextTrafficPermitted="false"/>
- <domain-config cleartextTrafficPermitted="true"><domain>10.0.2.2</domain><domain>localhost</domain></domain-config>
+ <!-- DEBUG BUILD ONLY: allows HTTP to the demo laptop on the local Wi-Fi. Release builds use src/main config (HTTPS only). -->
+ <base-config cleartextTrafficPermitted="true"/>
 </network-security-config>
