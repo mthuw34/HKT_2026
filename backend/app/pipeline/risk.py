@@ -19,6 +19,10 @@ def score_risk(req,text,url,reports,matches,llm=None,llm_failed=False,ml=None,ml
     account=bool(re.search(r"\b(stk|so tai khoan|so tk)\b|\b\d{9,14}\b",normalized))
     refuses_call=bool(re.search(r"khong nghe may|khong nghe duoc|dang hop|khong goi duoc|mang yeu",normalized)) or (req.sender_in_contacts and req.contact_signals.refuses_call)
     hacked=req.sender_in_contacts and asks_money and req.contact_signals.account_name_mismatch
+    question_signals={"asks_money":asks_money,"account":account,"refuses_call":refuses_call,
+        "secret":secret,"asks_otp_password":secret,"authority":authority,
+        "urgency":bool(re.search(r"\b(?:ngay|gap|hom nay)\b|trong \d+ phut",normalized)),
+        "has_link":bool(url.get("results")),"high_risk":bool(risks),"injection":bool(injection)}
     hard_reasons=[]
     if url.get("hard_red"): hard_reasons.append("Đường dẫn giả mạo hoặc đã bị ghi nhận lừa đảo")
     if secret: hard_reasons.append("Tin nhắn yêu cầu cung cấp mã OTP hoặc mật khẩu")
@@ -26,7 +30,7 @@ def score_risk(req,text,url,reports,matches,llm=None,llm_failed=False,ml=None,ml
     if injection: hard_reasons.extend(injection)
     if hacked: hard_reasons.insert(0,"Tài khoản người thân có thể bị chiếm đoạt; tên chủ tài khoản nhận tiền không khớp")
     if hard_reasons:
-        return {"score":100,"level":"RED","ml_probability":None if ml is None else round(ml,4),"reasons":hard_reasons[:3],"hacked_contact_suspected":bool(hacked or (llm and llm["hacked_contact_suspected"]))}
+        return {"score":100,"level":"RED","hard_rule_fired":True,"signals":question_signals,"ml_probability":None if ml is None else round(ml,4),"reasons":hard_reasons[:3],"hacked_contact_suspected":bool(hacked or (llm and llm["hacked_contact_suspected"]))}
     # Saturating BM25 normalization independent of corpus size; keyword risk supplies a floor.
     bm25=100*matches[0][1]/(matches[0][1]+4) if matches else 0
     # Without an LLM, keyword overlap alone is weak evidence: concrete signals carry the score.
@@ -58,4 +62,4 @@ def score_risk(req,text,url,reports,matches,llm=None,llm_failed=False,ml=None,ml
     soft_floor=(risks or (asks_money and account)) if ml is None else False
     if (soft_floor or llm_failed or url_flag or (ml is not None and ml>=ml_threshold)) and level=="GREEN":
         level="YELLOW"; score=max(score,settings.green_max+1)
-    return {"score":score,"level":level,"reasons":(list(dict.fromkeys(risks+[x for x in signals if not any(x.startswith(r) or r.startswith(x[:18]) for r in risks)])) or (llm or {}).get("reasons") or ["Chưa phát hiện dấu hiệu rõ ràng qua các kiểm tra hiện có"])[:3],"hacked_contact_suspected":bool(llm and llm["hacked_contact_suspected"]),"ml_probability":None if ml is None else round(ml,4)}
+    return {"score":score,"level":level,"hard_rule_fired":False,"signals":question_signals,"reasons":(list(dict.fromkeys(risks+[x for x in signals if not any(x.startswith(r) or r.startswith(x[:18]) for r in risks)])) or (llm or {}).get("reasons") or ["Chưa phát hiện dấu hiệu rõ ràng qua các kiểm tra hiện có"])[:3],"hacked_contact_suspected":bool(llm and llm["hacked_contact_suspected"]),"ml_probability":None if ml is None else round(ml,4)}

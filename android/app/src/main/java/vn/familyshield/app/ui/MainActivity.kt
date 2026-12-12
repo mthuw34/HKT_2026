@@ -166,12 +166,42 @@ class MainActivity : FragmentActivity() {
  }
 }
 @Composable private fun Detail(activity: MainActivity, vm: ShieldViewModel, message: Message) {
+ val verdict = remember(message.verdictJson) { message.verdictJson?.let { runCatching { WireJson.decodeFromString<Verdict>(it) }.getOrNull() } }
+ val busy by vm.busy.collectAsState()
+ if (verdict != null && verdict.answers.any { "money_sent" in it.sets }) {
+  Card(colors = CardDefaults.cardColors(containerColor = Color(0xFFB71C1C), contentColor = Color.White), modifier = Modifier.fillMaxWidth()) {
+   Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
+    Text("🚨 Cần xử lý khẩn cấp", fontSize = 26.sp)
+    Text(verdict.advice.firstOrNull().orEmpty(), fontSize = 22.sp)
+    Button(onClick = { activity.openSafely(Intent(Intent.ACTION_DIAL, Uri.fromParts("tel", "113", null))) }, modifier = Modifier.fillMaxWidth().heightIn(min = 56.dp)) { Text("Gọi công an 113", fontSize = 22.sp) }
+   }
+  }
+ }
  RiskLabel(message)
+ verdict?.previous_level?.let { old ->
+  fun icon(level: Level) = when(level) { Level.GREEN -> "🟢"; Level.YELLOW -> "🟡"; Level.RED -> "🔴" }
+  Text("Đã cập nhật: ${icon(old)} → ${icon(verdict.level)}", fontSize = 22.sp)
+ }
  Text(message.sender, fontSize = 24.sp)
  Text(message.textMasked, fontSize = 22.sp)
  LaunchedEffect(message.id) { vm.evidence.value = null }
- val verdict = remember(message.verdictJson) { message.verdictJson?.let { runCatching { WireJson.decodeFromString<Verdict>(it) }.getOrNull() } }
  if (verdict != null) {
+  verdict.answer_labels.forEach { Text("✓ $it", fontSize = 20.sp) }
+  if (verdict.questions.isNotEmpty()) {
+   Text("🤔 Trả lời giúp để kiểm tra chính xác hơn", fontSize = 24.sp)
+   verdict.questions.forEach { question ->
+    Card(Modifier.fillMaxWidth()) {
+     Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+      Text(question.text, fontSize = 22.sp)
+      Text(question.why, fontSize = 16.sp)
+      question.options.forEach { option ->
+       Button(enabled = !busy, onClick = { vm.answer(message.id, question.id, option.id) },
+        modifier = Modifier.fillMaxWidth().heightIn(min = 56.dp)) { Text(option.label, fontSize = 20.sp) }
+      }
+     }
+    }
+   }
+  }
   if (verdict.hacked_contact_suspected) {
    val contact = remember(message.contactPhone) { vm.app.repository.contact(message.contactPhone ?: message.sender) }
    Text(stringResource(R.string.hacked_banner, contact?.name ?: message.sender), color = MaterialTheme.colorScheme.error, fontSize = 24.sp)

@@ -789,6 +789,192 @@
       text-align: right;
     }
 
+    /* Emergency Box (advice[0] contains "phong tỏa") */
+    .emergency-box {
+      background: #C62828;
+      color: #FFFFFF;
+      border: 3px solid #8E0000;
+      border-radius: 14px;
+      padding: 1.15rem 1.25rem;
+      box-shadow: 0 6px 20px rgba(198, 40, 40, 0.28);
+    }
+
+    .emergency-box-title {
+      margin: 0 0 0.4rem;
+      font-size: 1.12rem;
+      font-weight: 800;
+      letter-spacing: 0.01em;
+    }
+
+    .emergency-box-text {
+      margin: 0;
+      font-size: 1.05rem;
+      font-weight: 700;
+      line-height: 1.5;
+      word-break: break-word;
+    }
+
+    /* Updated-after-answer Note */
+    .update-note {
+      background: var(--accent-soft);
+      border: 1.5px solid var(--accent-border);
+      color: var(--accent-dark);
+      border-radius: 12px;
+      padding: 0.65rem 0.95rem;
+      font-size: 0.92rem;
+      font-weight: 700;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.4rem 0.75rem;
+    }
+
+    .update-note-progress {
+      background: #FFFFFF;
+      border: 1px solid var(--accent-border);
+      color: var(--accent-dark);
+      border-radius: 999px;
+      padding: 0.15rem 0.65rem;
+      font-size: 0.85rem;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    /* Follow-up Questions Section */
+    .questions-section {
+      background: #F4F9FF;
+      border: 2px solid var(--accent-border);
+      border-radius: 14px;
+      padding: 1.15rem 1.2rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.95rem;
+    }
+
+    .questions-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem 0.75rem;
+    }
+
+    .questions-title {
+      margin: 0;
+      font-size: 1.12rem;
+      font-weight: 800;
+      color: var(--accent-dark);
+    }
+
+    .questions-progress {
+      background: #FFFFFF;
+      border: 1px solid var(--accent-border);
+      color: var(--accent-dark);
+      border-radius: 999px;
+      padding: 0.25rem 0.75rem;
+      font-size: 0.88rem;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .questions-status {
+      margin: 0;
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--accent);
+    }
+
+    .questions-error {
+      margin: 0;
+      background: var(--red-bg);
+      color: var(--red);
+      border: 1px solid var(--red-border);
+      border-radius: 10px;
+      padding: 0.7rem 0.9rem;
+      font-size: 0.92rem;
+      font-weight: 600;
+    }
+
+    .questions-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.9rem;
+    }
+
+    .question-card {
+      background: #FFFFFF;
+      border: 1.5px solid var(--border);
+      border-radius: 14px;
+      padding: 1.05rem 1.15rem;
+      box-shadow: 0 2px 8px rgba(15, 35, 66, 0.05);
+      display: flex;
+      flex-direction: column;
+      gap: 0.45rem;
+    }
+
+    .question-text {
+      margin: 0;
+      font-size: 1.12rem;
+      font-weight: 700;
+      color: var(--text);
+      line-height: 1.45;
+      word-break: break-word;
+    }
+
+    .question-why {
+      margin: 0 0 0.35rem;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      line-height: 1.45;
+      word-break: break-word;
+    }
+
+    .question-options {
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+      margin-top: 0.25rem;
+    }
+
+    .question-option-btn {
+      appearance: none;
+      font-family: inherit;
+      width: 100%;
+      min-height: 54px;
+      text-align: left;
+      font-size: 1.04rem;
+      font-weight: 700;
+      line-height: 1.4;
+      color: var(--accent-dark);
+      background: #FFFFFF;
+      border: 2px solid var(--accent);
+      border-radius: 12px;
+      padding: 0.85rem 1.1rem;
+      cursor: pointer;
+      transition: background 0.15s ease, color 0.15s ease, transform 0.1s ease;
+      word-break: break-word;
+    }
+
+    .question-option-btn:hover:not(:disabled) {
+      background: var(--accent);
+      color: #FFFFFF;
+    }
+
+    .question-option-btn:active:not(:disabled) {
+      transform: scale(0.99);
+    }
+
+    .question-option-btn:focus-visible {
+      outline: 3px solid var(--accent);
+      outline-offset: 2px;
+    }
+
+    .question-option-btn:disabled {
+      opacity: 0.65;
+      cursor: wait;
+    }
+
     /* Footer */
     .site-footer {
       border-top: 1px solid var(--border);
@@ -1058,6 +1244,30 @@
         return "level-yellow";
       }
 
+      function levelEmoji(level) {
+        if (level === "RED") return "🔴";
+        if (level === "GREEN") return "🟢";
+        return "🟡";
+      }
+
+      function normalizeResult(data) {
+        return {
+          level: normalizeLevel(data && data.level),
+          score: clampScore(data && data.score),
+          scenario_vi: data && typeof data.scenario_vi === "string" ? data.scenario_vi : null,
+          hacked_contact_suspected: Boolean(data && data.hacked_contact_suspected),
+          reasons: Array.isArray(data && data.reasons) ? data.reasons : [],
+          next_steps_predicted: Array.isArray(data && data.next_steps_predicted) ? data.next_steps_predicted : [],
+          advice: Array.isArray(data && data.advice) ? data.advice : [],
+          sources: Array.isArray(data && data.sources) ? data.sources : [],
+          analyzed_by: data && typeof data.analyzed_by === "string" ? data.analyzed_by : "",
+          questions: Array.isArray(data && data.questions) ? data.questions : [],
+          answered: typeof (data && data.answered) === "number" && Number.isFinite(data.answered)
+            ? Math.max(0, Math.floor(data.answered))
+            : 0
+        };
+      }
+
       function getBubbleBadgeText(level, scenarioVi) {
         if (level === "RED") {
           const scenario = typeof scenarioVi === "string" ? scenarioVi.trim() : "";
@@ -1282,15 +1492,121 @@
         return sec;
       }
 
+      async function handleAnswerClick(item, question, option) {
+        if (item.answering) return;
+
+        item.answering = true;
+        item.answerError = "";
+        if (state.selectedId === item.id) {
+          renderDetailPanel(item);
+        }
+
+        const chosenAnswer = {
+          question_id: question.id,
+          option_id: option.id,
+          risk_delta: option.risk_delta,
+          sets: Array.isArray(option.sets) ? option.sets.slice() : []
+        };
+        const nextAnswers = item.answers.concat([chosenAnswer]);
+        let updatedSuccess = false;
+
+        try {
+          const response = await fetch("/demo/analyze", {
+            method: "POST",
+            headers: {
+              "Content-Type": "application/json"
+            },
+            body: JSON.stringify({
+              text: item.requestBody.text,
+              sender: item.requestBody.sender,
+              sender_in_contacts: item.requestBody.sender_in_contacts,
+              account_name_mismatch: item.requestBody.account_name_mismatch,
+              answers: nextAnswers
+            })
+          });
+
+          if (response.status === 429) {
+            item.answerError = "Bạn thử quá nhanh, đợi 1 phút";
+            return;
+          }
+
+          if (!response.ok) {
+            item.answerError = "Không thể cập nhật kết quả lúc này (mã lỗi " + response.status + "). Vui lòng thử lại sau.";
+            return;
+          }
+
+          let data;
+          try {
+            data = await response.json();
+          } catch (_) {
+            item.answerError = "Phản hồi từ máy chủ không hợp lệ. Vui lòng thử lại sau.";
+            return;
+          }
+
+          const oldLevel = item.result.level;
+          const updatedResult = normalizeResult(data);
+          item.answers = nextAnswers;
+          item.result = updatedResult;
+          item.lastUpdateNote = {
+            oldLevel: oldLevel,
+            newLevel: updatedResult.level
+          };
+          item.answerError = "";
+          updatedSuccess = true;
+        } catch (_) {
+          item.answerError = "Không thể kết nối đến máy chủ. Vui lòng kiểm tra kết nối và thử lại.";
+        } finally {
+          item.answering = false;
+          renderPhoneList();
+          if (state.selectedId === item.id) {
+            renderDetailPanel(item);
+            if (updatedSuccess) {
+              const rect = detailCard.getBoundingClientRect();
+              if (rect.top < 0) {
+                detailCard.scrollIntoView({ behavior: "smooth", block: "start" });
+              }
+            }
+          }
+        }
+      }
+
       function renderDetailPanel(item) {
         detailPanel.replaceChildren();
         const res = item.result;
         const level = res.level;
         const levelCls = levelCssClass(level);
         const score = res.score;
+        const validQuestions = Array.isArray(res.questions)
+          ? res.questions.filter(function (q) {
+              return q && typeof q === "object" && typeof q.text === "string" && q.text.trim() && Array.isArray(q.options) && q.options.length > 0;
+            })
+          : [];
 
         const wrapper = document.createElement("div");
         wrapper.className = "detail-content";
+
+        // 0. Red emergency box at top of panel if advice[0] contains "phong tỏa"
+        const firstAdvice = Array.isArray(res.advice) && typeof res.advice[0] === "string"
+          ? res.advice[0].trim()
+          : "";
+        const firstAdviceLower = firstAdvice.toLowerCase();
+        if (firstAdvice && (firstAdviceLower.includes("phong tỏa") || firstAdviceLower.includes("phong toả"))) {
+          const emergencyBox = document.createElement("div");
+          emergencyBox.className = "emergency-box";
+          emergencyBox.setAttribute("role", "alert");
+
+          const emergencyTitle = document.createElement("p");
+          emergencyTitle.className = "emergency-box-title";
+          emergencyTitle.textContent = "🚨 KHẨN CẤP – HÀNH ĐỘNG NGAY";
+
+          const emergencyText = document.createElement("p");
+          emergencyText.className = "emergency-box-text";
+          emergencyText.textContent = firstAdvice;
+
+          emergencyBox.appendChild(emergencyTitle);
+          emergencyBox.appendChild(emergencyText);
+          wrapper.appendChild(emergencyBox);
+        }
 
         // 1. Colored Verdict Banner
         const banner = document.createElement("div");
@@ -1314,6 +1630,29 @@
         banner.appendChild(metaEl);
 
         wrapper.appendChild(banner);
+
+        // 1b. Update note after answering follow-up questions
+        if (item.lastUpdateNote) {
+          const noteEl = document.createElement("div");
+          noteEl.className = "update-note";
+
+          const noteText = document.createElement("span");
+          noteText.textContent =
+            "Đã cập nhật kết quả sau câu trả lời của bạn: " +
+            levelEmoji(item.lastUpdateNote.oldLevel) +
+            " → " +
+            levelEmoji(item.lastUpdateNote.newLevel);
+          noteEl.appendChild(noteText);
+
+          if (validQuestions.length === 0 && res.answered > 0) {
+            const noteProgress = document.createElement("span");
+            noteProgress.className = "update-note-progress";
+            noteProgress.textContent = "Đã trả lời: " + res.answered + " câu";
+            noteEl.appendChild(noteProgress);
+          }
+
+          wrapper.appendChild(noteEl);
+        }
 
         // 2. Hacked contact suspected callout
         if (res.hacked_contact_suspected) {
@@ -1402,6 +1741,84 @@
           wrapper.appendChild(actionsBox);
         }
 
+        // 4b. Follow-up Questions Section (shown only when questions is non-empty)
+        if (validQuestions.length > 0) {
+          const qSection = document.createElement("div");
+          qSection.className = "questions-section";
+
+          const qHeader = document.createElement("div");
+          qHeader.className = "questions-header";
+
+          const qTitle = document.createElement("h3");
+          qTitle.className = "questions-title";
+          qTitle.textContent = "🤔 Trả lời giúp để kiểm tra chính xác hơn";
+
+          const qProgress = document.createElement("span");
+          qProgress.className = "questions-progress";
+          qProgress.textContent = "Đã trả lời: " + res.answered + " câu";
+
+          qHeader.appendChild(qTitle);
+          qHeader.appendChild(qProgress);
+          qSection.appendChild(qHeader);
+
+          if (item.answering) {
+            const statusEl = document.createElement("p");
+            statusEl.className = "questions-status";
+            statusEl.textContent = "Đang cập nhật kết quả...";
+            qSection.appendChild(statusEl);
+          }
+
+          if (item.answerError) {
+            const errEl = document.createElement("p");
+            errEl.className = "questions-error";
+            errEl.setAttribute("role", "alert");
+            errEl.textContent = item.answerError;
+            qSection.appendChild(errEl);
+          }
+
+          const qList = document.createElement("div");
+          qList.className = "questions-list";
+
+          validQuestions.forEach(function (question) {
+            const qCard = document.createElement("div");
+            qCard.className = "question-card";
+
+            const qText = document.createElement("p");
+            qText.className = "question-text";
+            qText.textContent = question.text;
+            qCard.appendChild(qText);
+
+            if (typeof question.why === "string" && question.why.trim()) {
+              const qWhy = document.createElement("p");
+              qWhy.className = "question-why";
+              qWhy.textContent = question.why.trim();
+              qCard.appendChild(qWhy);
+            }
+
+            const optWrap = document.createElement("div");
+            optWrap.className = "question-options";
+
+            question.options.forEach(function (option) {
+              if (!option || typeof option !== "object") return;
+              const optBtn = document.createElement("button");
+              optBtn.type = "button";
+              optBtn.className = "question-option-btn";
+              optBtn.disabled = Boolean(item.answering);
+              optBtn.textContent = typeof option.label === "string" ? option.label : String(option.id || "");
+              optBtn.addEventListener("click", function () {
+                handleAnswerClick(item, question, option);
+              });
+              optWrap.appendChild(optBtn);
+            });
+
+            qCard.appendChild(optWrap);
+            qList.appendChild(qCard);
+          });
+
+          qSection.appendChild(qList);
+          wrapper.appendChild(qSection);
+        }
+
         // 5. Structured Sections
         const sectionsWrap = document.createElement("div");
         sectionsWrap.className = "detail-sections";
@@ -1462,17 +1879,19 @@
         setLoading(true);
 
         try {
+          const requestBody = {
+            text: rawText,
+            sender: sender,
+            sender_in_contacts: senderInContacts,
+            account_name_mismatch: accountNameMismatch
+          };
+
           const response = await fetch("/demo/analyze", {
             method: "POST",
             headers: {
               "Content-Type": "application/json"
             },
-            body: JSON.stringify({
-              text: rawText,
-              sender: sender,
-              sender_in_contacts: senderInContacts,
-              account_name_mismatch: accountNameMismatch
-            })
+            body: JSON.stringify(requestBody)
           });
 
           if (response.status === 429) {
@@ -1493,17 +1912,7 @@
             return;
           }
 
-          const normalizedResult = {
-            level: normalizeLevel(data && data.level),
-            score: clampScore(data && data.score),
-            scenario_vi: data && typeof data.scenario_vi === "string" ? data.scenario_vi : null,
-            hacked_contact_suspected: Boolean(data && data.hacked_contact_suspected),
-            reasons: Array.isArray(data && data.reasons) ? data.reasons : [],
-            next_steps_predicted: Array.isArray(data && data.next_steps_predicted) ? data.next_steps_predicted : [],
-            advice: Array.isArray(data && data.advice) ? data.advice : [],
-            sources: Array.isArray(data && data.sources) ? data.sources : [],
-            analyzed_by: data && typeof data.analyzed_by === "string" ? data.analyzed_by : ""
-          };
+          const normalizedResult = normalizeResult(data);
 
           const entry = {
             id: state.nextId++,
@@ -1511,6 +1920,11 @@
             sender: sender,
             sender_in_contacts: senderInContacts,
             account_name_mismatch: accountNameMismatch,
+            requestBody: requestBody,
+            answers: [],
+            lastUpdateNote: null,
+            answering: false,
+            answerError: "",
             time: formatNow(),
             result: normalizedResult
           };

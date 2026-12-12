@@ -9,6 +9,8 @@ from app.pipeline.url_check import check_urls, extract_urls
 from app.pipeline.reports_db import ReportsDB
 from app.pipeline.llm import NullProvider, create_provider
 from app.pipeline.risk import score_risk
+from app.pipeline.questions import extract_entities, generate_questions, sanitize_llm_questions, apply_answers, domain_from_url
+from app.text_utils import normalize_text
 from app.guard.injection import wrap_untrusted_content
 
 CALL_RELATIVE="Gọi trực tiếp cho người thân bằng số điện thoại quen thuộc, không trả lời trong khung chat"
@@ -58,14 +60,39 @@ class Orchestrator:
         scenario=next((s for s,_ in matches if llm and s["id"]==llm["scenario_id"]),matches[0][0] if matches else None)
         if risk["level"]=="GREEN": scenario=None
         advice=list(scenario["advice"]) if scenario else ["Không cung cấp mã OTP, mật khẩu hoặc chuyển tiền khi chưa xác minh"]
+        hard_rule_fired=risk.pop("hard_rule_fired")
+        signals=risk.pop("signals")
+        if req.answers:
+            risk["advice"]=advice
+            risk=apply_answers(risk,req.answers,hard_rule_fired)
+            advice=risk.pop("advice")
+        if risk["level"]=="GREEN": scenario=None
         if risk["hacked_contact_suspected"]: advice.insert(0,CALL_RELATIVE)
+        # Emergency guidance must remain first even when a contact was also hacked.
+        if req.answers and any("money_sent" in a.sets for a in req.answers):
+            advice.sort(key=lambda a: "phong tỏa" not in a)
+        normalized=normalize_text(text)
+        entities=extract_entities(text,normalized)
+        entities["sender"]=req.sender
+        entities["domains"]=list(dict.fromkeys(domain_from_url(r["url"]) for r in url["results"] if r.get("url")))
+        answered_ids={a.question_id for a in req.answers}
+        questions=generate_questions(req,normalized,entities,signals,risk["level"],scenario["id"] if scenario else None,answered_ids)
+        seen={q.id for q in questions} | answered_ids
+        if risk["level"]!="GREEN" or any(signals.values()):
+            for question in sanitize_llm_questions((llm or {}).get("questions")):
+                if question.id not in seen:
+                    questions.append(question)
+                    seen.add(question.id)
+        questions=questions[:3]
         reasons=list(risk["reasons"])
-        if "image_analysis" in unavailable: reasons.insert(0,"Chưa phân tích được nội dung ảnh; cần xác minh thêm")
+        if "image_analysis" in unavailable:
+            image_reason="Chưa phân tích được nội dung ảnh; cần xác minh thêm"
+            reasons=([image_reason,*reasons[:1],reasons[-1]] if req.answers else [image_reason,*reasons])
         evidence=list(reports["evidence"])
         for item in url["results"]:
             if item.get("reasons_vi"):
                 evidence.append({"type":"url","value":item["url"],"finding":"; ".join(item["reasons_vi"][:3])})
-        verdict=Verdict(event_id=req.event_id,**{**risk,"reasons":reasons[:3]},scenario_id=scenario["id"] if scenario else None,scenario_vi=scenario["name_vi"] if scenario else None,advice=advice[:3],next_steps_predicted=((llm or {}).get("next_steps_predicted") or (scenario["next_steps"] if scenario else []))[:2],sources=[{"title":s["title"],"url":s["url"]} for s in (scenario["sources"] if scenario else [])],evidence=evidence,unavailable_checks=unavailable,analyzed_by="rules"+("+ml" if ml is not None else "")+("+llm" if llm else ""))
+        verdict=Verdict(event_id=req.event_id,**{**risk,"reasons":reasons[:3]},questions=questions,answered=len(answered_ids),scenario_id=scenario["id"] if scenario else None,scenario_vi=scenario["name_vi"] if scenario else None,advice=advice[:3],next_steps_predicted=((llm or {}).get("next_steps_predicted") or (scenario["next_steps"] if scenario else []))[:2],sources=[{"title":s["title"],"url":s["url"]} for s in (scenario["sources"] if scenario else [])],evidence=evidence,unavailable_checks=unavailable,analyzed_by="rules"+("+ml" if ml is not None else "")+("+llm" if llm else ""))
         logging.getLogger(__name__).info("event_id=%s level=%s scenario_id=%s duration_ms=%.1f",req.event_id,verdict.level,verdict.scenario_id,(time.perf_counter()-started)*1000)
         return verdict
 

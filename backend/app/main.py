@@ -1,7 +1,7 @@
 from fastapi import FastAPI, APIRouter, Depends, Request, HTTPException
 from fastapi.exceptions import RequestValidationError
 from fastapi.responses import JSONResponse
-from app.models import AnalyzeRequest, Verdict, ReportRequest
+from app.models import AnalyzeRequest, Verdict, ReportRequest, Answer
 from app.security.auth import router as auth_router, require_user
 from app.security.ratelimit import limiter
 from app.pipeline.orchestrator import Orchestrator
@@ -64,13 +64,14 @@ def create_app(orchestrator=None):
             sender:str=Field(default="demo",max_length=60)
             sender_in_contacts:bool=False
             account_name_mismatch:bool=False
+            answers:list[Answer]=Field(default_factory=list,max_length=10)
         @app.post("/demo/analyze",response_model=Verdict)
         async def demo_analyze(body:DemoRequest,request:Request):
             limiter.check("demo-ip:"+request.client.host,20)
             from app.security.pii import mask_pii
             req=AnalyzeRequest(event_id=uuid4(),source="shared_text",sender=body.sender,sender_type="display_name",
                 sender_in_contacts=body.sender_in_contacts,text_masked=mask_pii(body.text),
-                contact_signals={"account_name_mismatch":body.account_name_mismatch},received_at=datetime.now(timezone.utc))
+                contact_signals={"account_name_mismatch":body.account_name_mismatch},answers=body.answers,received_at=datetime.now(timezone.utc))
             return await app.state.orchestrator.analyze(req)
         web=Path(__file__).resolve().parent.parent/"web"/"index.html"
         @app.get("/",include_in_schema=False)

@@ -10,6 +10,24 @@ class ContactSignals(BaseModel):
     account_name_mismatch: bool = False
     refuses_call: bool = False
 
+class QuestionOption(BaseModel):
+    id: str
+    label: str
+    risk_delta: int
+    sets: list[str] = Field(default_factory=list)
+
+class Question(BaseModel):
+    id: str
+    text: str
+    why: str
+    options: list[QuestionOption] = Field(min_length=2, max_length=3)
+
+class Answer(BaseModel):
+    question_id: str
+    option_id: str
+    risk_delta: int
+    sets: list[str] = Field(default_factory=list)
+
 class AnalyzeRequest(BaseModel):
     event_id: UUID
     source: Literal["sms", "zalo", "messenger", "shared_image", "shared_text"]
@@ -20,6 +38,7 @@ class AnalyzeRequest(BaseModel):
     image_base64: str | None = None
     contact_signals: ContactSignals = Field(default_factory=ContactSignals)
     received_at: datetime
+    answers: list[Answer] = Field(default_factory=list, max_length=10)
 
     @model_validator(mode="after")
     def validate_image(self):
@@ -60,6 +79,8 @@ class Verdict(BaseModel):
     unavailable_checks: list[str] = Field(default_factory=list)
     analyzed_by: Literal["rules", "rules+ml", "rules+llm", "rules+ml+llm"] = "rules"
     ml_probability: float | None = None
+    questions: list[Question] = Field(default_factory=list, max_length=3)
+    answered: int = 0
 
 class Indicator(BaseModel):
     type: Literal["phone", "url", "account"]
@@ -79,3 +100,5 @@ class LLMResult(BaseModel):
     hacked_contact_suspected: bool
     reasons: list[str] = Field(max_length=3)
     next_steps_predicted: list[str] = Field(max_length=2)
+    # Validate untrusted suggestions separately so a bad question cannot discard the verdict.
+    questions: list[dict] | None = None

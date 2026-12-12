@@ -86,6 +86,43 @@ Mọi request (trừ `/v1/health`, `/v1/auth/*`) cần header `Authorization: Be
 3. Ngưỡng (cấu hình được): 0–30 GREEN, 31–65 YELLOW, 66–100 RED.
 4. Guardrail (từ dundun): có tín hiệu nguy cơ hoặc injection → **không bao giờ GREEN**; LLM lỗi/timeout → tối thiểu YELLOW.
 
+## 4b. Câu hỏi xác minh động (follow-up questions)
+Sau khi chấm điểm, hệ thống sinh **0–3 câu hỏi** dành riêng cho nội dung tin nhắn đó để người dùng tự xác minh; câu trả lời được dùng để chấm lại.
+
+### Nguồn câu hỏi
+1. **Bộ sinh câu hỏi theo nội dung** (`backend/app/pipeline/questions.py`, port sang Android `domain/QuestionEngine.kt`): trích thực thể từ tin nhắn (tên người gửi, số tiền, số tài khoản + tên chủ tài khoản, tên miền trong link, thương hiệu được nhắc tới, cơ quan được nhắc tới, mã đơn hàng...) rồi chọn các câu hỏi **liên quan đến tín hiệu thực sự có trong tin** và điền thực thể vào câu hỏi. Không có tín hiệu tương ứng thì không hỏi.
+2. **LLM** (khi được cấu hình): được yêu cầu đề xuất thêm câu hỏi trong JSON; câu hỏi của LLM phải qua bộ lọc an toàn (mục dưới).
+
+### Schema (thêm vào `Verdict`)
+```json
+"questions": [{
+  "id": "call_verify",                      // ổn định theo nội dung: cùng tin nhắn -> cùng id
+  "text": "Bạn đã gọi cho Nam bằng số điện thoại quen thuộc để hỏi lại chưa?",
+  "why": "Tài khoản người quen bị hack là chiêu phổ biến nhất hiện nay",
+  "options": [
+    {"id": "confirmed", "label": "Đã gọi, đúng là Nam nhờ", "risk_delta": -35, "sets": ["verified_legit"]},
+    {"id": "denied",    "label": "Đã gọi, Nam nói không hề nhắn", "risk_delta": 60, "sets": ["hacked_contact"]},
+    {"id": "unknown",   "label": "Chưa gọi / không gọi được", "risk_delta": 10, "sets": []}
+  ]
+}],
+"answered": 0
+```
+`AnalyzeRequest` và `/demo/analyze` nhận thêm `"answers": [{"question_id","option_id","risk_delta","sets"}]`: client gửi lại **nguyên văn** option đã chọn cùng nội dung tin nhắn (máy chủ **không lưu** tin nhắn hay câu hỏi giữa hai lần gọi — stateless).
+
+### Chấm lại
+- `score_mới = clamp(score_gốc + Σ risk_delta, 0, 100)`; mỗi `risk_delta` bị kẹp trong [-40, +60]; tổng phần giảm tối đa -50.
+- **Luật cứng không bị câu trả lời ghi đè**: nếu tin đã RED do luật cứng (đòi OTP, link giả, giả công an đòi tiền, injection) thì mức thấp nhất sau khi trả lời vẫn là **YELLOW** — kẻ gian có thể "hướng dẫn" nạn nhân trả lời.
+- `sets`: `hacked_contact` → RED + `hacked_contact_suspected=true`; `money_sent` → RED + lời khuyên khẩn cấp đặt đầu (gọi ngay tổng đài ngân hàng yêu cầu phong tỏa giao dịch, báo công an 113, bấm Lưu bằng chứng); `verified_legit` → chỉ có tác dụng qua `risk_delta`. Flag lạ bị bỏ qua.
+- Câu đã trả lời không hỏi lại; tối đa 3 câu mới mỗi lượt; `reasons` thêm 1 dòng tóm tắt câu trả lời có tác động lớn nhất.
+
+### Khi nào hỏi
+- GREEN chắc chắn (không tín hiệu nào): không hỏi.
+- YELLOW: luôn hỏi (đây là vùng không chắc chắn).
+- RED: hỏi câu "Bạn đã lỡ chuyển tiền / cung cấp mã / bấm link chưa?" (để kích hoạt hướng dẫn khẩn cấp) + câu xác minh liên quan.
+
+### An toàn cho câu hỏi do LLM sinh
+Loại bỏ câu hỏi/option nếu: chứa link, số điện thoại, số tài khoản; yêu cầu người dùng **nhập/gửi** OTP, mật khẩu, số thẻ, CCCD; dài quá 160 ký tự; `risk_delta` ngoài khoảng cho phép (bị kẹp). Câu hỏi là **câu hỏi có/không hoặc lựa chọn**, không có ô nhập tự do (không thu thập thêm dữ liệu cá nhân).
+
 ## 5. Thư viện kịch bản (`backend/data/scenarios/*.yaml`)
 Mỗi file một kịch bản, tóm tắt **bằng lời của đội** từ nguồn chính thống (không chép nguyên văn bài báo):
 ```yaml

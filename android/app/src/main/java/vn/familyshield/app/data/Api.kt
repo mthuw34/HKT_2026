@@ -15,8 +15,11 @@ val WireJson = Json { ignoreUnknownKeys = true; encodeDefaults = true }
 @Serializable data class AnalyzeRequest(
  val event_id: String, val source: String, val sender: String, val sender_type: String,
  val sender_in_contacts: Boolean, val text_masked: String, val image_base64: String? = null,
- val contact_signals: ContactSignals = ContactSignals(), val received_at: String
+ val contact_signals: ContactSignals = ContactSignals(), val received_at: String, val answers: List<Answer> = emptyList()
 )
+@Serializable data class QuestionOption(val id: String, val label: String, val risk_delta: Int, val sets: List<String> = emptyList())
+@Serializable data class Question(val id: String, val text: String, val why: String, val options: List<QuestionOption>)
+@Serializable data class Answer(val question_id: String, val option_id: String, val risk_delta: Int, val sets: List<String> = emptyList())
 @Serializable enum class Level { RED, YELLOW, GREEN }
 @Serializable data class Evidence(val type: String, val value: String, val finding: String)
 @Serializable data class Reference(val title: String, val url: String)
@@ -25,7 +28,12 @@ val WireJson = Json { ignoreUnknownKeys = true; encodeDefaults = true }
  val scenario_vi: String? = null, val hacked_contact_suspected: Boolean,
  val reasons: List<String>, val next_steps_predicted: List<String>, val advice: List<String>,
  val evidence: List<Evidence>, val sources: List<Reference>,
- val unavailable_checks: List<String> = emptyList(), val analyzed_by: String, val ml_probability: Double? = null
+ val unavailable_checks: List<String> = emptyList(), val analyzed_by: String, val ml_probability: Double? = null,
+ val questions: List<Question> = emptyList(), val answered: Int = 0,
+ // Stored locally in verdictJson; old records decode with these defaults.
+ val answers: List<Answer> = emptyList(), val answer_labels: List<String> = emptyList(),
+ val signals: Map<String, Boolean> = emptyMap(), val hard_rule_fired: Boolean = false,
+ val previous_level: Level? = null
 )
 interface Api {
  @POST("v1/auth/request-otp") suspend fun requestOtp(@Body request: PhoneRequest): OtpResponse

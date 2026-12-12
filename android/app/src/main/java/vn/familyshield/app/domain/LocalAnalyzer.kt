@@ -40,6 +40,7 @@ class RiskEngine(scenariosJson: String, brandsJson: String, private val model: S
  private val json = Json { ignoreUnknownKeys = true }
  private val scenarios = json.decodeFromString<List<LocalScenario>>(scenariosJson)
  private val brands = json.decodeFromString<Map<String, LocalBrand>>(brandsJson)
+ private val questionEngine = QuestionEngine(brandsJson, ::extractUrls)
  private fun tokens(text: String) = Regex("[a-z0-9]+").findAll(normalizeText(text)).map { it.value }.toList()
  private val docs = scenarios.map { tokens((listOf(it.name_vi) + it.keywords + it.typical_phrases + it.red_flags).joinToString(" ")).groupingBy { it }.eachCount() }
  private val average = docs.sumOf { it.values.sum() }.toDouble() / docs.size.coerceAtLeast(1)
@@ -114,15 +115,28 @@ class RiskEngine(scenariosJson: String, brandsJson: String, private val model: S
    reasons = listOf("Ảnh không có chữ để kiểm tra, hãy cẩn thận")
   }
   if (hard.isNotEmpty()) { level = Level.RED; score = 100; reasons = hard }
-  val scenario = if (level == Level.GREEN) null else matches.firstOrNull()?.first
-  val advice = (if (hacked) listOf("Gọi trực tiếp cho người thân bằng số điện thoại quen thuộc, không trả lời trong khung chat") else emptyList()) +
-   (scenario?.advice ?: listOf("Không cung cấp mã OTP, mật khẩu hoặc chuyển tiền khi chưa xác minh"))
-  return Verdict(event_id = req.event_id, level = level, score = score, scenario_id = scenario?.id,
+  var scenario = if (level == Level.GREEN) null else matches.firstOrNull()?.first
+  val advice = scenario?.advice ?: listOf("Không cung cấp mã OTP, mật khẩu hoặc chuyển tiền khi chưa xác minh")
+  val questionSignals = linkedMapOf("asks_money" to money, "account" to account, "refuses_call" to refuses,
+   "secret" to secret, "asks_otp_password" to secret, "authority" to authority,
+   "urgency" to hit("\\b(?:ngay|gap|hom nay)\\b|trong \\d+ phut", text),
+   "has_link" to urls.isNotEmpty(), "high_risk" to risks.isNotEmpty(), "injection" to injection.any { hit(it,text) })
+  val base = Verdict(event_id = req.event_id, level = level, score = score, scenario_id = scenario?.id,
    scenario_vi = scenario?.name_vi, hacked_contact_suspected = hacked, reasons = reasons.take(3),
    next_steps_predicted = scenario?.next_steps.orEmpty().take(2), advice = advice.take(3),
    evidence = urls.filter { it.reasons.isNotEmpty() }.map { Evidence("url", it.url, it.reasons.take(3).joinToString("; ")) },
    sources = scenario?.sources.orEmpty().map { Reference(it.title, it.url) }, analyzed_by = if (model != null) "on-device+ml" else "on-device",
-   ml_probability = ml?.let { Math.rint(it * 10000) / 10000 })
+   ml_probability = ml?.let { Math.rint(it * 10000) / 10000 }, signals = questionSignals, hard_rule_fired = hard.isNotEmpty())
+  var result = QuestionEngine.applyAnswers(base, req.answers, hard.isNotEmpty())
+  if (result.level == Level.GREEN) scenario = null
+  val call = "Gọi trực tiếp cho người thân bằng số điện thoại quen thuộc, không trả lời trong khung chat"
+  var finalAdvice = if (result.hacked_contact_suspected) listOf(call) + result.advice else result.advice
+  if (req.answers.any { "money_sent" in it.sets }) finalAdvice = finalAdvice.sortedBy { "phong tỏa" !in it }
+  result = result.copy(scenario_id = scenario?.id, scenario_vi = scenario?.name_vi,
+   next_steps_predicted = scenario?.next_steps.orEmpty().take(2), sources = scenario?.sources.orEmpty().map { Reference(it.title,it.url) },
+   advice = finalAdvice.take(3), answers = req.answers.distinctBy { it.question_id }, answered = req.answers.map { it.question_id }.toSet().size)
+  return result.copy(questions = questionEngine.generateQuestions(req, text, questionEngine.extractEntities(req.text_masked,text).copy(sender=req.sender),
+   questionSignals, result.level, scenario?.id, req.answers.map { it.question_id }.toSet()))
  }
 
  private data class UrlResult(val url: String, val score: Int, val reasons: List<String>, val hardRed: Boolean, val official: Boolean = false)
@@ -187,7 +201,7 @@ class RiskEngine(scenariosJson: String, brandsJson: String, private val model: S
    }
    if (brand != null) {
     val points = if (containsBrand(brand.key,domainName) || (brand.key.length > 5 && similarity(brandNormalize(domainName),brand.key) >= .85)) 40 else 35
-    add(points,"Tên miền giả dạng ${brand.key}"); lookalike = true
+    add(points,"Tên miền giả dạng ${QuestionEngine.display(brand.key)}"); lookalike = true
    }
   }
   val score = findings.sumOf { it.first }.coerceAtMost(100)
