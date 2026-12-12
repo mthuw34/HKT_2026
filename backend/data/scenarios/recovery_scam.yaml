@@ -1,0 +1,46 @@
+id: recovery_scam
+name_vi: "Lừa đảo dịch vụ hỗ trợ lấy lại tiền đã bị lừa"
+targets:
+  - "nạn nhân từng bị lừa đảo trực tuyến"
+  - "người mất tiền vì sàn đầu tư hoặc nhiệm vụ ảo"
+  - "người cao tuổi"
+steps:
+  - "Chạy quảng cáo trên mạng xã hội với danh nghĩa văn phòng luật sư, cơ quan an ninh mạng, trung tâm hỗ trợ nạn nhân hoặc chuyên gia công nghệ nhận thu hồi tiền bị lừa."
+  - "Chủ động tiếp cận hoặc chờ nạn nhân nhắn tin, tỏ ra đồng cảm, yêu cầu gửi sao kê chuyển khoản cũ và khẳng định chắc chắn lấy lại được tiền ngay trong ngày."
+  - "Gửi hình ảnh chỉnh sửa giả mạo cho thấy khoản tiền bị mất đã bị đóng băng trên hệ thống và chờ hoàn trả về tài khoản nạn nhân."
+  - "Yêu cầu nạn nhân nộp trước phí hồ sơ, phí kỹ thuật, thuế hoặc chuyển thêm tiền đối ứng để mở khóa giải ngân số tiền thu hồi."
+typical_phrases:
+  - "Văn phòng hỗ trợ pháp lý cam kết giúp anh/chị thu hồi toàn bộ số tiền đã bị lừa qua mạng ngay trong ngày."
+  - "Bộ phận kỹ thuật đã truy vết và khóa lại được khoản tiền của anh/chị, vui lòng đóng trước phí xác minh hồ sơ để nhận lại."
+  - "Anh/chị cần chuyển khoản tiền đối ứng theo tỷ lệ vào tài khoản hệ thống để tạo luồng giải ngân hoàn trả tiền cũ."
+  - "Đây là trang hỗ trợ thu hồi tiền treo của cơ quan an ninh mạng, anh/chị gửi hóa đơn chuyển khoản để cán bộ xử lý gấp."
+keywords:
+  - "lay lai tien bi lua"
+  - "thu hoi tien treo"
+  - "ho tro nan nhan"
+  - "truy vet dong tien"
+  - "van phong luat su"
+  - "phi thu hoi"
+  - "tien doi ung"
+  - "giai ngan tien bi lua"
+  - "an ninh mang ho tro"
+  - "hoan tra tien lua dao"
+  - "phi kich hoat he thong"
+  - "cam ket lay lai tien"
+red_flags:
+  - "Quảng cáo trên mạng xã hội nhận lấy lại tiền bị lừa nhanh chóng, thậm chí mạo danh cơ quan công an, an ninh mạng hoặc công ty luật."
+  - "Khẳng định chắc chắn thu hồi 100 phần trăm tiền đã mất mà không qua trình tự tiếp nhận chính thức của cơ quan điều tra."
+  - "Yêu cầu nạn nhân chuyển thêm tiền đóng phí hồ sơ, phí kích hoạt hay tiền đối ứng trước khi được hoàn tiền."
+  - "Gửi ảnh chụp màn hình số dư đóng băng hoặc giấy tờ có dấu hiệu cắt ghép để thúc giục chuyển tiền gấp."
+next_steps:
+  - "Sau khi nạn nhân đóng khoản phí đầu tiên, kẻ gian tiếp tục bịa lỗi xác thực ngân hàng hoặc thuế thu nhập để moi thêm nhiều lần tiền."
+  - "Khi nạn nhân cạn tiền hoặc bắt đầu nghi ngờ, kẻ gian lập tức chặn liên lạc và xóa trang quảng cáo giả."
+  - "Thông tin cá nhân và sao kê nạn nhân gửi cho kẻ gian có thể bị khai thác tiếp cho các chiêu lừa đảo khác."
+advice:
+  - "Tuyệt đối không tin các dịch vụ quảng cáo hỗ trợ lấy lại tiền bị lừa trên mạng; cơ quan công an và ngân hàng không thu phí qua mạng để thu hồi tiền."
+  - "Không chuyển thêm bất kỳ khoản phí hồ sơ hay tiền đối ứng nào cho người lạ dù họ đưa ra hình ảnh chứng minh đã giữ được tiền."
+  - "Khi bị lừa đảo, chỉ trình báo qua kênh chính thống bằng cách gọi 113 hoặc đến cơ quan công an gần nhất để được giải quyết."
+sources:
+  - title: "Khuyến cáo của Bộ Công an về thủ đoạn giả danh luật sư, cơ quan chức năng hỗ trợ lấy lại tiền bị lừa đảo (cần bổ sung link)"
+    url: ""
+    date: ""

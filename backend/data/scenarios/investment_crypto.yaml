@@ -1,0 +1,47 @@
+id: investment_crypto
+name_vi: "Lừa đảo đầu tư tài chính, chứng khoán, tiền ảo lãi suất cao"
+targets:
+  - "người trung niên và cao tuổi có tiền nhàn rỗi"
+  - "nhà đầu tư cá nhân"
+  - "người muốn kiếm lợi nhuận nhanh"
+steps:
+  - "Chạy quảng cáo trên mạng xã hội hoặc nhắn tin mời tham gia nhóm đầu tư chứng khoán, ngoại hối, vàng, tiền ảo với cam kết lãi cao và có chuyên gia đọc lệnh."
+  - "Dựng nhóm chat kín với nhiều tài khoản đóng vai chuyên gia tài chính và học viên liên tục khoe lãi lớn mỗi ngày để tạo niềm tin."
+  - "Hướng dẫn nạn nhân cài ứng dụng hoặc truy cập sàn giao dịch giả mạo, nạp số tiền nhỏ ban đầu và cho rút lãi vài lần đầu dễ dàng."
+  - "Thúc giục nạp khoản vốn lớn rồi tự ý can thiệp số dư trên sàn giả, khóa lệnh rút tiền và đòi đóng thuế, phí xác minh mới cho rút."
+typical_phrases:
+  - "Tham gia nhóm VIP có chuyên gia tài chính dẫn dắt, cam kết lợi nhuận 20 đến 30 phần trăm mỗi tháng và bảo toàn vốn."
+  - "Cơ hội vào mã nội bộ chỉ mở trong hôm nay, anh/chị nạp thêm vốn ngay để kịp chốt lời lớn."
+  - "Tài khoản trên sàn của anh/chị đã có lãi lớn nhưng cần nộp trước thuế thu nhập cá nhân và phí xác minh mới rút được tiền."
+  - "Hệ thống phát hiện lỗi giao dịch nên tạm đóng băng tài khoản, vui lòng nạp tiền ký quỹ để mở khóa rút vốn."
+keywords:
+  - "dau tu tai chinh"
+  - "tien ao"
+  - "lai suat cao"
+  - "chuyen gia doc lenh"
+  - "san giao dich"
+  - "cam ket loi nhuan"
+  - "dong thue rut tien"
+  - "phi xac minh rut tien"
+  - "nap them von"
+  - "bao toan von"
+  - "ma co phieu noi bo"
+  - "nhom dau tu vip"
+  - "tai khoan bi dong bang"
+red_flags:
+  - "Quảng cáo mức lợi nhuận cao bất thường, cam kết chắc chắn có lãi và không bao giờ thua lỗ."
+  - "Yêu cầu nạp vốn bằng cách chuyển khoản sang nhiều tài khoản cá nhân hoặc công ty không liên quan thay vì tài khoản chứng khoán chính thống."
+  - "Ứng dụng sàn giao dịch chỉ tải được qua đường link lạ ngoài kho ứng dụng và không có giấy phép hoạt động tại Việt Nam."
+  - "Khi rút khoản tiền lớn bị yêu cầu chuyển thêm tiền từ ngoài vào để nộp thuế, phí thanh khoản hoặc tiền ký quỹ."
+next_steps:
+  - "Kẻ gian hiển thị số dư lãi ảo rất lớn trên màn hình sàn giả để dụ nạn nhân vay mượn tiền nạp thêm các loại phí mở khóa."
+  - "Khi nạn nhân dừng nạp tiền, kẻ gian khóa tài khoản trên sàn, xóa khỏi nhóm chat và đánh sập trang web."
+  - "Sau một thời gian, kẻ gian có thể tiếp cận lại nạn nhân bằng kịch bản giả danh dịch vụ hỗ trợ lấy lại tiền bị lừa."
+advice:
+  - "Không tin vào các nhóm đọc lệnh hay lời mời đầu tư cam kết lãi cao, không rủi ro; chỉ giao dịch tại các tổ chức tài chính được cấp phép chính thức."
+  - "Tuyệt đối không chuyển thêm bất kỳ khoản thuế hay phí mở khóa nào khi bị chặn rút tiền trên các sàn giao dịch lạ."
+  - "Lưu lại sao kê chuyển khoản, thông tin sàn giả và gọi 113 hoặc đến cơ quan công an gần nhất để trình báo."
+sources:
+  - title: "Khuyến cáo của Bộ Công an về thủ đoạn dụ dỗ đầu tư tài chính, chứng khoán, tiền ảo qua sàn giao dịch giả mạo (cần bổ sung link)"
+    url: ""
+    date: ""

@@ -1,0 +1,30 @@
+# Secrets
+.env
+*.env
+!.env.example
+local.properties
+*.jks
+*.keystore
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+backend/var/
+*.db
+
+# Android
+android/.gradle/
+android/build/
+android/app/build/
+android/.idea/
+android/captures/
+*.apk
+*.aab
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/

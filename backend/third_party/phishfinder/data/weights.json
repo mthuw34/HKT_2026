@@ -1,0 +1,25 @@
+{
+    "bias": -0.5459149261256566,
+    "l2": 0.01,
+    "targets": {
+        "red_fpr": 0.0005,
+        "yellow_fpr": 0.004
+    },
+    "thresholds": {
+        "red": 98,
+        "yellow": 90
+    },
+    "val_recall_yellow": 0.16833333333333333,
+    "weights": {
+        "check_keywords": 0.31074525520773677,
+        "check_long_url": 0.13215119374348666,
+        "check_lookalike": 0.27179931598691787,
+        "check_many_subdomains": 0.10108396936461192,
+        "check_no_https": -0.5072463356965554,
+        "check_punycode": -0.003129506112767538,
+        "check_shortener": 0.009842407385969554,
+        "check_suspicious_tld": 1.0478657969588165,
+        "domain_age": 1.6125178257148494,
+        "tls": 1.3316888381508427
+    }
+}

@@ -1,0 +1,48 @@
+id: bank_impersonation
+name_vi: "Giả danh nhân viên ngân hàng"
+targets:
+  - "người cao tuổi"
+  - "chủ thẻ tín dụng"
+  - "người dùng ngân hàng số"
+  - "mọi người"
+steps:
+  - "Nhắn tin SMS giả mạo tên thương hiệu ngân hàng hoặc gọi điện tự xưng là nhân viên chăm sóc khách hàng."
+  - "Thông báo tài khoản sắp bị khóa, phát sinh giao dịch lạ, cần cập nhật sinh trắc học hoặc nâng hạn mức thẻ tín dụng gấp."
+  - "Gửi đường link trang web có giao diện giống hệt ngân hàng thật hoặc yêu cầu cài ứng dụng hỗ trợ từ xa."
+  - "Dụ nạn nhân đăng nhập tài khoản, nhập thông tin thẻ, mã PIN và cung cấp mã OTP để chiếm đoạt tiền."
+typical_phrases:
+  - "Tài khoản của quý khách có dấu hiệu bất thường và sẽ bị khóa trong 2 giờ nếu không xác thực lại ngay."
+  - "Ngân hàng hỗ trợ cập nhật sinh trắc học trực tuyến miễn phí, anh/chị bấm vào đường link này để thao tác."
+  - "Hệ thống ghi nhận giao dịch thanh toán lạ, vui lòng đọc mã OTP vừa gửi về máy để nhân viên hỗ trợ hủy lệnh."
+  - "Quý khách đủ điều kiện nâng hạn mức thẻ tín dụng miễn phí, chỉ cần cung cấp số thẻ và mã bảo mật phía sau."
+keywords:
+  - "khoa tai khoan"
+  - "cap nhat sinh trac hoc"
+  - "xac thuc tai khoan"
+  - "ma otp"
+  - "giao dich bat thuong"
+  - "nang han muc the"
+  - "nhan vien ngan hang"
+  - "huy giao dich"
+  - "dang nhap link"
+  - "phi thuong nien"
+  - "so the cvv"
+  - "tai khoan bi dong bang"
+  - "xac minh danh tinh"
+red_flags:
+  - "Tin nhắn kèm đường link có tên miền lạ, nhái gần giống tên ngân hàng nhưng thừa hoặc sai ký tự."
+  - "Người gọi dùng số di động cá nhân và hối thúc thực hiện thao tác ngay trong vài phút."
+  - "Yêu cầu cung cấp mật khẩu đăng nhập, mã PIN, mã CVV sau thẻ hoặc mã OTP gửi về điện thoại."
+  - "Hướng dẫn cài ứng dụng chia sẻ màn hình hoặc tải tệp cài đặt APK từ đường dẫn ngoài kho ứng dụng."
+next_steps:
+  - "Sau khi thu thập được tên đăng nhập và mật khẩu, kẻ gian lập tức tạo lệnh chuyển tiền rồi giục nạn nhân đọc mã OTP."
+  - "Nếu nạn nhân lỡ cài ứng dụng điều khiển từ xa, kẻ gian có thể tự xem tin nhắn OTP và rút toàn bộ tiền trong tài khoản."
+  - "Một số đối tượng còn gọi lại giả vờ hỗ trợ hoàn tiền để moi thêm thông tin từ tài khoản ngân hàng khác."
+advice:
+  - "Tuyệt đối không bấm vào đường link trong tin nhắn lạ và không bao giờ cung cấp mật khẩu, mã PIN hay mã OTP cho bất kỳ ai."
+  - "Chủ động gọi số tổng đài chính thức in ở mặt sau thẻ ngân hàng hoặc đến trực tiếp chi nhánh để kiểm tra và cập nhật sinh trắc học."
+  - "Nếu đã lỡ cung cấp thông tin hoặc mất tiền, lập tức khóa thẻ, liên hệ ngân hàng và gọi 113 hoặc đến cơ quan công an gần nhất để trình báo."
+sources:
+  - title: "Khuyến cáo của Bộ Công an về thủ đoạn giả danh ngân hàng, hỗ trợ cập nhật sinh trắc học để chiếm đoạt tài sản (cần bổ sung link)"
+    url: ""
+    date: ""

@@ -1,0 +1,47 @@
+id: hacked_friend_borrow
+name_vi: "Tài khoản Zalo, Facebook người quen bị chiếm để mượn tiền hoặc xin mã"
+targets:
+  - "người cao tuổi"
+  - "người dùng Zalo và Facebook"
+  - "người thân và bạn bè của chủ tài khoản bị chiếm quyền"
+steps:
+  - "Kẻ gian chiếm quyền tài khoản Zalo hoặc Facebook của người quen rồi xem lịch sử trò chuyện để bắt chước cách xưng hô."
+  - "Nhắn tin hỏi thăm ngắn gọn rồi lấy lý do cần chuyển khoản gấp cho đối tác, thanh toán đơn hàng, đóng viện phí hoặc nhờ gửi hộ mã xác nhận."
+  - "Đưa số tài khoản ngân hàng mang tên người khác với lý do ứng dụng ngân hàng của mình đang lỗi hoặc hết hạn mức."
+  - "Né tránh cuộc gọi thoại, hoặc gọi video cắt ghép rất ngắn và mờ rồi lấy cớ mạng yếu để giục nạn nhân chuyển tiền ngay."
+typical_phrases:
+  - "Đang có việc gấp quá, trong tài khoản có sẵn tiền không chuyển giúp mình một ít rồi chiều mình gửi lại ngay."
+  - "Ứng dụng ngân hàng của mình đang lỗi, bạn chuyển tạm sang số tài khoản đối tác này giúp mình nhé."
+  - "Mạng chỗ mình đang chập chờn không nghe gọi được, cứ chuyển trước giúp mình lát xong việc mình gọi lại."
+  - "Máy mình bị lỗi không nhận được mã, bạn đọc giúp mình dãy số vừa gửi về máy bạn để mình xác nhận tài khoản nhé."
+keywords:
+  - "muon tien gap"
+  - "chuyen khoan ho"
+  - "ngan hang bao tri"
+  - "gui lai ngay"
+  - "tai khoan doi tac"
+  - "gui giup ma"
+  - "ma xac nhan"
+  - "mang yeu khong nghe may"
+  - "dang ban hop"
+  - "chuyen giup"
+  - "vay tam"
+  - "nho thanh toan"
+  - "khac ten chu tai khoan"
+red_flags:
+  - "Giọng điệu, cách xưng hô khác thường ngày hoặc nhắn tin vay tiền vào khung giờ bất thường."
+  - "Số tài khoản nhận tiền đứng tên người lạ, không trùng với tên người thân hay bạn bè của bạn."
+  - "Từ chối nghe điện thoại trực tiếp hoặc gọi video chỉ vài giây, hình ảnh mờ và âm thanh không khớp miệng."
+  - "Thúc giục chuyển tiền ngay lập tức hoặc nhờ gửi tiếp mã OTP, mã đăng nhập gửi về điện thoại bạn."
+next_steps:
+  - "Nếu nạn nhân chần chừ, kẻ gian có thể gửi ảnh chụp màn hình giả hoặc gọi video cắt ghép ngắn nhằm tạo lòng tin."
+  - "Sau khi nhận được tiền, kẻ gian tiếp tục bịa lý do chuyển thiếu để mượn thêm hoặc tìm cách chiếm luôn tài khoản của nạn nhân."
+  - "Khi bị phát hiện, kẻ gian lập tức chặn liên lạc và tiếp tục nhắn vay tiền những người khác trong danh bạ."
+advice:
+  - "Luôn gọi điện trực tiếp bằng số điện thoại trong danh bạ (không gọi qua ứng dụng đang nhắn tin) để xác minh đúng người thân trước khi chuyển tiền."
+  - "Tuyệt đối không gửi mã OTP, mã xác thực cho bất kỳ ai và không chuyển tiền vào tài khoản mang tên người lạ."
+  - "Thông báo ngay cho người quen qua điện thoại hoặc SMS rằng tài khoản của họ đã bị chiếm; nếu đã chuyển tiền hãy gọi 113 hoặc đến cơ quan công an gần nhất."
+sources:
+  - title: "Khuyến cáo của Bộ Công an về thủ đoạn chiếm quyền tài khoản mạng xã hội để vay mượn tiền và xin mã xác thực (cần bổ sung link)"
+    url: ""
+    date: ""

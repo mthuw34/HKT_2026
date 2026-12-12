@@ -1,0 +1,48 @@
+id: fake_gov_app
+name_vi: "Giả mạo ứng dụng dịch vụ công, VNeID, thuế qua đường link tải APK"
+targets:
+  - "người cao tuổi"
+  - "hộ kinh doanh"
+  - "người dùng điện thoại Android"
+  - "mọi người"
+steps:
+  - "Gọi điện tự xưng là công an phường, cán bộ xã, cán bộ thuế hoặc bảo hiểm xã hội."
+  - "Lấy lý do cần kích hoạt định danh điện tử VNeID mức 2, cập nhật CCCD, tích hợp giấy tờ, quyết toán thuế hoặc nhận tiền hỗ trợ an sinh trực tuyến."
+  - "Kết bạn Zalo rồi gửi đường link trang web giả mạo cổng dịch vụ công hoặc gửi trực tiếp tệp cài đặt đuôi APK để cài ứng dụng giả trên điện thoại Android."
+  - "Hướng dẫn nạn nhân cấp quyền trợ năng (Accessibility) và quyền đọc tin nhắn cho ứng dụng giả nhằm chiếm quyền điều khiển điện thoại từ xa, đọc mã OTP và rút sạch tiền."
+typical_phrases:
+  - "Tôi là công an phường, hồ sơ VNeID của bác còn thiếu thông tin, bác kết bạn Zalo để tôi gửi ứng dụng dịch vụ công cập nhật tại nhà."
+  - "Anh/chị bấm vào đường link này tải tệp APK về máy rồi bật quyền hỗ trợ truy cập để hệ thống tự đồng bộ dữ liệu dân cư."
+  - "Hộ kinh doanh của anh/chị cần cài ngay phiên bản mới của ứng dụng thuế điện tử gửi qua Zalo kẻo bị xử phạt."
+  - "Cài xong ứng dụng, anh/chị mở app ngân hàng và quét khuôn mặt để hoàn tất xác thực liên kết tài khoản."
+keywords:
+  - "dich vu cong"
+  - "vneid gia"
+  - "dinh danh muc 2"
+  - "tai tep apk"
+  - "cai app apk"
+  - "cong an phuong"
+  - "cap quyen tro nang"
+  - "cap nhat cccd"
+  - "tich hop giay to"
+  - "quyet toan thue"
+  - "dong bo du lieu dan cu"
+  - "app thue dien tu"
+  - "link cai ung dung"
+red_flags:
+  - "Người tự xưng cán bộ nhà nước yêu cầu cài VNeID, ứng dụng dịch vụ công hay thuế qua link gửi trên Zalo thay vì tải từ Google Play hoặc App Store."
+  - "Tệp cài đặt có đuôi APK và điện thoại hiện cảnh báo ứng dụng không rõ nguồn gốc nhưng đối tượng vẫn giục bấm cho phép."
+  - "Ứng dụng đòi cấp quyền trợ năng (Accessibility), quyền đọc tin nhắn SMS hoặc quyền hiển thị trên ứng dụng khác."
+  - "Thúc giục đăng nhập ứng dụng ngân hàng hoặc quét khuôn mặt sinh trắc học ngay sau khi cài đặt."
+next_steps:
+  - "Sau khi ứng dụng APK độc hại có quyền trợ năng, kẻ gian có thể làm tối màn hình điện thoại, tự mở ứng dụng ngân hàng và đọc trộm mã OTP."
+  - "Kẻ gian còn có thể dụ nạn nhân quét khuôn mặt sinh trắc học trên màn hình giả để vượt qua bước xác thực giao dịch giá trị lớn."
+  - "Toàn bộ tiền trong tài khoản ngân hàng và ví điện tử bị chuyển đi trong vài phút."
+advice:
+  - "Tuyệt đối không tải và cài đặt tệp APK hay ứng dụng từ đường link lạ gửi qua Zalo, tin nhắn; chỉ tải VNeID và ứng dụng chính thống trên Google Play hoặc App Store."
+  - "Không bật quyền trợ năng cho ứng dụng không rõ nguồn gốc; thủ tục định danh điện tử mức 2 phải thực hiện trực tiếp tại cơ quan công an địa phương."
+  - "Nếu lỡ cài tệp APK lạ, lập tức tắt Wi-Fi và dữ liệu di động, gọi tổng đài ngân hàng khóa tài khoản, khôi phục cài đặt gốc máy và gọi 113 hoặc đến cơ quan công an gần nhất."
+sources:
+  - title: "Khuyến cáo của Bộ Công an về thủ đoạn lừa cài đặt ứng dụng dịch vụ công, VNeID giả mạo chứa mã độc qua tệp APK (cần bổ sung link)"
+    url: ""
+    date: ""

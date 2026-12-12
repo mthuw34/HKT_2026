@@ -1,0 +1,4 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="8dp">
+ <TextView android:id="@+id/warning_text" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="22sp" android:textStyle="bold" android:textColor="#B71C1C" android:maxLines="3"/>
+ <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/open_warning" android:textSize="20sp" android:textColor="#333333"/>
+</LinearLayout>

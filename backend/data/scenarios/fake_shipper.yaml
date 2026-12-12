@@ -1,0 +1,46 @@
+id: fake_shipper
+name_vi: "Giả danh shipper giao hàng thu phí hoặc dụ bấm link hủy hội viên"
+targets:
+  - "người mua sắm trực tuyến"
+  - "nhân viên văn phòng"
+  - "người cao tuổi ở nhà một mình"
+steps:
+  - "Gọi điện từ số lạ tự xưng là shipper, đọc đúng họ tên, địa chỉ và báo có đơn hàng thu hộ giá trị nhỏ cần giao ngay lúc nạn nhân không có mặt ở nhà."
+  - "Hối thúc nạn nhân chuyển khoản trước vài chục đến vài trăm nghìn đồng để người giao hàng gửi lại ở bảo vệ hoặc hàng xóm."
+  - "Ngay sau khi nhận tiền, kẻ gian báo đã gửi nhầm số tài khoản đăng ký thẻ hội viên giao hàng và dọa hệ thống sẽ tự động trừ vài triệu đồng mỗi tháng."
+  - "Dụ nạn nhân bấm vào đường link giả mạo hãng vận chuyển hoặc cài ứng dụng hủy gói hội viên để đánh cắp thông tin ngân hàng và mã OTP."
+typical_phrases:
+  - "Em là shipper đang đứng trước cổng nhà anh/chị có đơn hàng thu hộ, anh/chị vắng nhà thì chuyển khoản trước giúp em để em gửi lại bảo vệ nhé."
+  - "Chết rồi em gửi nhầm số tài khoản đăng ký thẻ hội viên giao hàng, không hủy trong 30 phút ngân hàng sẽ tự động trừ vài triệu mỗi tháng."
+  - "Anh/chị bấm gấp vào đường link chăm sóc khách hàng của đơn vị vận chuyển rồi làm theo hướng dẫn để hủy thẻ hội viên và nhận lại tiền."
+  - "Đơn hàng của anh/chị bị lỗi địa chỉ, vui lòng truy cập đường link này nhập thông tin thẻ để đóng phí giao lại."
+keywords:
+  - "shipper giao hang"
+  - "don hang thu ho"
+  - "gui lai bao ve"
+  - "gui nham so tai khoan"
+  - "the hoi vien"
+  - "tu dong tru tien"
+  - "huy goi hoi vien"
+  - "phi giao lai"
+  - "chuyen khoan tien hang"
+  - "don vi van chuyen"
+  - "link huy dich vu"
+  - "nhan vien giao hang"
+red_flags:
+  - "Báo có đơn hàng thu hộ dù bạn không đặt mua hoặc cố tình giục chuyển khoản trước khi bạn chưa kiểm tra trực tiếp món hàng."
+  - "Vừa nhận tiền xong lập tức báo chuyển nhầm sang tài khoản hội viên và dọa sẽ bị trừ tiền định kỳ hàng tháng."
+  - "Gửi đường link có tên miền gần giống hãng vận chuyển lớn để yêu cầu đăng nhập tài khoản ngân hàng hoặc điền thông tin thẻ."
+  - "Yêu cầu kết bạn Zalo, chia sẻ màn hình điện thoại hoặc đọc mã OTP để hủy dịch vụ."
+next_steps:
+  - "Nếu nạn nhân lo lắng bị trừ tiền mỗi tháng và bấm vào đường link hủy hội viên, kẻ gian sẽ dẫn dắt nhập mật khẩu ngân hàng và mã OTP."
+  - "Kẻ gian có thể yêu cầu tải ứng dụng điều khiển từ xa hoặc chuyển khoản xác minh để chiếm đoạt thêm tiền."
+  - "Ngay khi rút được tiền hoặc chiếm tài khoản, kẻ gian chặn số điện thoại và xóa tài khoản Zalo giả."
+advice:
+  - "Không chuyển khoản trước cho shipper lạ khi chưa kiểm tra đúng mã đơn trên ứng dụng mua sắm hoặc chưa trực tiếp nhận hàng."
+  - "Tuyệt đối không bấm vào đường link hủy thẻ hội viên, không chia sẻ màn hình và không đọc mã OTP; không có đơn vị vận chuyển nào tự động trừ tiền ngân hàng của bạn vì chuyển khoản nhầm."
+  - "Nếu đã lỡ bấm link, cung cấp thông tin ngân hàng hoặc bị mất tiền, hãy khóa thẻ ngay và gọi 113 hoặc đến cơ quan công an gần nhất để trình báo."
+sources:
+  - title: "Khuyến cáo của Bộ Công an về thủ đoạn giả danh nhân viên giao hàng lừa chuyển tiền và hủy gói hội viên (cần bổ sung link)"
+    url: ""
+    date: ""

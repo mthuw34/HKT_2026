@@ -1,0 +1,46 @@
+id: prize_fee
+name_vi: "Thông báo trúng thưởng, quà tri ân yêu cầu đóng phí trước"
+targets:
+  - "người cao tuổi"
+  - "phụ nữ nội trợ"
+  - "người mua sắm trực tuyến"
+  - "người dùng mạng xã hội"
+steps:
+  - "Gửi tin nhắn, gọi điện hoặc gửi phiếu trúng thưởng tự xưng là sàn thương mại điện tử, hãng điện máy, nhà mạng hoặc chương trình truyền hình."
+  - "Thông báo nạn nhân may mắn trúng giải thưởng lớn như xe máy, điện thoại, tiền mặt hoặc được tặng quà tri ân khách hàng giá trị cao."
+  - "Yêu cầu nộp trước các khoản tiền như phí hồ sơ, thuế thu nhập, phí vận chuyển hoặc mua thêm hàng hóa để đủ điều kiện nhận giải."
+  - "Sau mỗi lần nạn nhân chuyển tiền, kẻ gian lại bịa thêm nhiều loại phí phát sinh mới cho đến khi nạn nhân hết tiền."
+typical_phrases:
+  - "Chúc mừng số điện thoại của quý khách đã trúng giải đặc biệt gồm xe máy và tiền mặt trong chương trình tri ân khách hàng."
+  - "Để hoàn tất thủ tục xuất kho trao thưởng, quý khách cần chuyển trước khoản phí hồ sơ và thuế thu nhập."
+  - "Quà tri ân hoàn toàn miễn phí, anh/chị chỉ cần đóng trước một khoản phí vận chuyển nhỏ là nhân viên giao tận nơi."
+  - "Hồ sơ nhận giải sắp hoàn tất nhưng cần đóng thêm phí xác nhận tài khoản, xong bước này tiền thưởng sẽ chuyển về ngay."
+keywords:
+  - "trung thuong"
+  - "qua tri an"
+  - "dong phi nhan qua"
+  - "phi van chuyen"
+  - "thue thu nhap"
+  - "giai dac biet"
+  - "phi ho so"
+  - "nhan thuong mien phi"
+  - "tri an khach hang"
+  - "chuong trinh quay so"
+  - "chuyen truoc phi"
+  - "xac nhan nhan giai"
+red_flags:
+  - "Thông báo trúng giải lớn từ chương trình khuyến mãi mà bạn chưa từng đăng ký hoặc tham gia."
+  - "Yêu cầu chuyển tiền đóng thuế, phí hồ sơ, phí vận chuyển hoặc nạp thẻ điện thoại trước khi trao thưởng."
+  - "Hối thúc chuyển tiền trong thời gian ngắn với lý do quá hạn sẽ bị hủy suất trúng thưởng."
+  - "Yêu cầu chuyển tiền vào số tài khoản cá nhân thay vì tài khoản doanh nghiệp công khai."
+next_steps:
+  - "Sau khi nạn nhân đóng khoản phí đầu tiên, kẻ gian tiếp tục bịa ra thuế, phí bảo hiểm, phí giải ngân để dụ chuyển thêm nhiều lần với số tiền ngày càng cao."
+  - "Khi nạn nhân không còn khả năng đóng tiền hoặc đề nghị đến tận nơi nhận thưởng, kẻ gian lập tức cắt liên lạc."
+advice:
+  - "Tuyệt đối không chuyển tiền trước, nộp thuế hay mua sản phẩm để đổi lấy quà tặng hoặc giải thưởng không rõ nguồn gốc."
+  - "Kiểm tra thông tin khuyến mãi trực tiếp trên trang web hoặc tổng đài chính thức của nhãn hàng, không liên hệ theo số điện thoại trên tin nhắn hay phiếu quà tặng lạ."
+  - "Nếu đã lỡ chuyển tiền, lưu lại chứng từ chuyển khoản và gọi 113 hoặc đến cơ quan công an gần nhất để trình báo."
+sources:
+  - title: "Khuyến cáo của Bộ Công an về thủ đoạn thông báo trúng thưởng, tặng quà tri ân để lừa đóng phí (cần bổ sung link)"
+    url: ""
+    date: ""

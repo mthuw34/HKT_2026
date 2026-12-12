@@ -1,0 +1,47 @@
+id: police_impersonation
+name_vi: "Giả danh công an, viện kiểm sát, tòa án"
+targets:
+  - "người cao tuổi"
+  - "phụ nữ nội trợ"
+  - "người ít tiếp xúc pháp luật"
+  - "sinh viên"
+steps:
+  - "Gọi điện hoặc gọi video tự xưng là cán bộ công an, viện kiểm sát hoặc tòa án, gửi ảnh giấy triệu tập hay lệnh bắt giả có sẵn họ tên và số CCCD của nạn nhân."
+  - "Thông báo nạn nhân liên quan đến đường dây rửa tiền, buôn bán ma túy hoặc có tài khoản ngân hàng bị dùng vào việc phạm pháp."
+  - "Yêu cầu giữ bí mật tuyệt đối, không kể với người thân, đồng thời đe dọa sẽ bắt tạm giam ngay nếu không hợp tác điều tra qua mạng."
+  - "Ép nạn nhân chuyển toàn bộ tiền tiết kiệm sang tài khoản tự xưng là tài khoản tạm giữ để chứng minh vô tội, hoặc yêu cầu cài ứng dụng lạ để kiểm soát điện thoại."
+typical_phrases:
+  - "Tôi là cán bộ điều tra, số CCCD của ông/bà đang dính líu đến đường dây rửa tiền quy mô lớn."
+  - "Đây là vụ án mật, tuyệt đối không được tiết lộ với vợ chồng hay con cái nếu không sẽ bị xử lý hình sự."
+  - "Ông/bà cần chuyển toàn bộ tiền vào tài khoản giám định của cơ quan chức năng để chứng minh nguồn tiền sạch."
+  - "Nếu ngắt máy hoặc không chấp hành lệnh triệu tập ngay, lực lượng chức năng sẽ thực hiện lệnh bắt tạm giam."
+keywords:
+  - "cong an"
+  - "vien kiem sat"
+  - "toa an"
+  - "rua tien"
+  - "lenh bat"
+  - "giay trieu tap"
+  - "tai khoan tam giu"
+  - "chung minh vo toi"
+  - "giu bi mat"
+  - "duong day ma tuy"
+  - "dieu tra qua mang"
+  - "phong toa tai khoan"
+red_flags:
+  - "Làm việc, đọc lệnh bắt hoặc gửi giấy triệu tập qua điện thoại, Zalo thay vì gửi văn bản trực tiếp qua công an địa phương."
+  - "Thúc ép giữ bí mật tuyệt đối, cô lập nạn nhân khỏi gia đình và đe dọa bắt giam ngay lập tức."
+  - "Yêu cầu chuyển tiền để chứng minh trong sạch hoặc yêu cầu cung cấp mã OTP, mật khẩu ngân hàng."
+  - "Yêu cầu tải ứng dụng ngoài kho ứng dụng chính thức hoặc bấm vào đường dẫn lạ để phục vụ điều tra."
+next_steps:
+  - "Gọi video mặc trang phục giả trong căn phòng dàn dựng giống trụ sở cơ quan để tạo sức ép tâm lý."
+  - "Bắt nạn nhân giữ cuộc gọi liên tục kể cả khi ra ngân hàng rút hoặc chuyển tiền nhằm giám sát và chỉ cách đối phó với nhân viên ngân hàng."
+  - "Ngay khi chiếm đoạt được tiền hoặc quyền điều khiển máy, kẻ gian lập tức cắt liên lạc và tẩu tán toàn bộ số dư."
+advice:
+  - "Cúp máy ngay lập tức; cơ quan công an, viện kiểm sát, tòa án không bao giờ làm việc, gửi lệnh bắt hay yêu cầu chuyển tiền xác minh qua điện thoại."
+  - "Bình tĩnh trao đổi ngay với người thân trong gia đình, tuyệt đối không chuyển tiền và không cài đặt ứng dụng lạ."
+  - "Gọi 113 hoặc đến cơ quan công an gần nhất để trình báo và xác minh nếu còn nghi ngờ."
+sources:
+  - title: "Khuyến cáo của Bộ Công an về thủ đoạn giả danh cơ quan công an, viện kiểm sát, tòa án để lừa đảo (cần bổ sung link)"
+    url: ""
+    date: ""

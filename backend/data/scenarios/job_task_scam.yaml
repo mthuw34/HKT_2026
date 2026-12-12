@@ -1,0 +1,48 @@
+id: job_task_scam
+name_vi: "Tuyển cộng tác viên việc nhẹ lương cao, làm nhiệm vụ nạp tiền"
+targets:
+  - "sinh viên"
+  - "phụ nữ nuôi con nhỏ"
+  - "người tìm việc làm thêm"
+  - "người cao tuổi có thời gian rảnh"
+steps:
+  - "Quảng cáo tuyển cộng tác viên làm việc tại nhà trên mạng xã hội hoặc nhắn tin mời làm nhiệm vụ đơn giản như thả tim, xem video, đánh giá sản phẩm, đặt đơn hàng ảo."
+  - "Cho nạn nhân thực hiện vài nhiệm vụ nhỏ ban đầu và trả hoa hồng nhanh chóng, đầy đủ để tạo lòng tin."
+  - "Mời vào nhóm Telegram hoặc Zalo có nhiều tài khoản giả mạo liên tục khoe thu nhập cao, rồi yêu cầu nạp tiền thanh toán đơn hàng hoặc nâng cấp gói nhiệm vụ để hưởng hoa hồng lớn hơn."
+  - "Khi nạn nhân đã nạp số tiền lớn, kẻ gian báo sai cú pháp, lỗi hệ thống hoặc ghép chuỗi đơn liên hoàn để khóa rút tiền và ép nạp thêm mới cho rút vốn."
+typical_phrases:
+  - "Tuyển cộng tác viên làm tại nhà chỉ cần điện thoại, mỗi ngày làm 30 phút kiếm vài trăm nghìn đến vài triệu đồng."
+  - "Anh/chị chỉ cần ứng tiền thanh toán đơn hàng mẫu để tăng tương tác cho shop, xong nhiệm vụ hệ thống hoàn gốc kèm hoa hồng ngay."
+  - "Do anh/chị thao tác sai cú pháp nên lệnh rút tiền bị treo, cần nạp thêm một đơn bù để mở khóa tài khoản."
+  - "Đây là đơn cuối cùng trong chuỗi nhiệm vụ VIP, hoàn thành xong anh/chị rút toàn bộ gốc và lãi về ngân hàng."
+keywords:
+  - "viec nhe luong cao"
+  - "cong tac vien"
+  - "lam nhiem vu"
+  - "nap tien nhan hoa hong"
+  - "tang tuong tac"
+  - "dat don hang ao"
+  - "sai cu phap"
+  - "khoa rut tien"
+  - "hoan von kem hoa hong"
+  - "nhom telegram"
+  - "nhiem vu vip"
+  - "thanh toan don hang"
+  - "mo khoa tai khoan"
+red_flags:
+  - "Công việc quá đơn giản như thả tim, xem video hay bấm đặt đơn nhưng hứa hẹn thu nhập cao bất thường."
+  - "Yêu cầu người làm phải tự chuyển tiền túi vào tài khoản cá nhân trước để nhận đơn hàng hoặc mở khóa rút tiền."
+  - "Nhóm chat có nhiều người liên tục tung hô, khoe ảnh nhận hoa hồng lớn nhằm thúc đẩy bạn nạp tiền nhanh."
+  - "Mỗi khi muốn rút số tiền lớn lại phát sinh lỗi hệ thống, sai nội dung chuyển khoản và buộc phải nạp thêm tiền."
+next_steps:
+  - "Kẻ gian dựng thêm tài khoản đóng vai chuyên viên hỗ trợ hoặc người làm cùng nhóm thúc giục nạn nhân vay mượn nạp thêm để cứu tiền cũ."
+  - "Số tiền yêu cầu nạp ở mỗi bước tăng gấp nhiều lần cho đến khi nạn nhân cạn kiệt khả năng chi trả."
+  - "Khi nạn nhân dừng nạp tiền, kẻ gian xóa khỏi nhóm chat, khóa tài khoản trên trang web giả và biến mất."
+advice:
+  - "Cảnh giác với mọi lời mời việc nhẹ lương cao và tuyệt đối không nạp tiền trước để làm nhiệm vụ nhận hoa hồng."
+  - "Nếu đã lỡ nạp tiền và bị yêu cầu nạp thêm để sửa lỗi hoặc rút vốn, hãy dừng lại ngay lập tức vì nạp thêm chỉ mất thêm."
+  - "Lưu lại lịch sử trò chuyện, hóa đơn chuyển khoản và gọi 113 hoặc đến cơ quan công an gần nhất để trình báo."
+sources:
+  - title: "Khuyến cáo của Bộ Công an về thủ đoạn tuyển cộng tác viên làm nhiệm vụ trực tuyến để chiếm đoạt tài sản (cần bổ sung link)"
+    url: ""
+    date: ""

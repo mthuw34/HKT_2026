@@ -1,0 +1,47 @@
+id: romance_scam
+name_vi: "Lừa đảo tình cảm qua mạng, gửi quà từ nước ngoài đòi đóng phí hải quan"
+targets:
+  - "phụ nữ trung niên và độc thân"
+  - "người cao tuổi sống một mình"
+  - "người dùng mạng xã hội và ứng dụng hẹn hò"
+steps:
+  - "Tạo tài khoản mạng xã hội giả với hình ảnh lịch lãm, tự nhận là người nước ngoài giàu có, kỹ sư, bác sĩ hoặc quân nhân đang làm việc ở xa."
+  - "Kiên trì trò chuyện, quan tâm mỗi ngày trong thời gian dài để tạo dựng tình cảm sâu đậm và lòng tin tuyệt đối."
+  - "Bịa chuyện gửi tặng kiện quà giá trị cao gồm tiền mặt, trang sức, hàng hiệu về Việt Nam làm quà kỷ niệm hoặc vốn lo tương lai chung."
+  - "Cho đồng phạm giả nhân viên hải quan hoặc hãng vận chuyển liên hệ báo kiện quà bị tạm giữ và yêu cầu nạn nhân chuyển tiền đóng thuế, phí thông quan, phí chống rửa tiền mới được nhận."
+typical_phrases:
+  - "Anh đã gửi về cho em một thùng quà gồm trang sức và tiền mặt để chúng ta xây dựng tương lai, em giữ bí mật chờ nhận nhé."
+  - "Tôi là nhân viên hải quan sân bay, kiện hàng quốc tế gửi cho chị đang bị tạm giữ vì bên trong có ngoại tệ chưa khai báo."
+  - "Chị cần chuyển gấp khoản thuế nhập khẩu và phí thông quan vào tài khoản này trong hôm nay, nếu không kiện quà sẽ bị tịch thu."
+  - "Anh đang công tác ngoài khơi nên tài khoản bị khóa tạm thời, em ứng trước giúp anh tiền phí hải quan rồi anh bù lại sau."
+keywords:
+  - "qua tu nuoc ngoai"
+  - "phi hai quan"
+  - "phi thong quan"
+  - "thue nhap khau"
+  - "kien hang bi giu"
+  - "nhan vien hai quan"
+  - "gui qua tang"
+  - "ngoai te chua khai bao"
+  - "phi chong rua tien"
+  - "nguoi yeu qua mang"
+  - "quan nhan nuoc ngoai"
+  - "ung tien nhan qua"
+  - "phi van chuyen quoc te"
+red_flags:
+  - "Người mới quen qua mạng chưa từng gặp mặt trực tiếp nhưng nhanh chóng bày tỏ tình cảm tha thiết và đòi gửi quà giá trị lớn."
+  - "Luôn tìm đủ lý do né tránh gặp mặt ngoài đời hoặc gọi video rõ mặt."
+  - "Người tự xưng nhân viên hải quan, công ty vận chuyển liên hệ qua số di động cá nhân hoặc Zalo và yêu cầu chuyển tiền thuế vào tài khoản cá nhân."
+  - "Liên tục phát sinh thêm các loại phí vô lý như phí kiểm định, phí chống rửa tiền, phí bảo mật sau khi nạn nhân đã chuyển tiền lần đầu."
+next_steps:
+  - "Kẻ gian phối hợp giữa vai người yêu ngọt ngào và vai nhân viên hải quan gây sức ép, thậm chí dọa nạn nhân bị xử lý vì nhận ngoại tệ trái phép nếu không đóng phí."
+  - "Sau mỗi lần nạn nhân chuyển tiền, chúng lại bịa thêm giấy phép hoặc khoản phạt mới với số tiền ngày càng cao."
+  - "Khi nạn nhân hết tiền hoặc từ chối chuyển thêm, cả tài khoản người yêu lẫn nhân viên hải quan giả đều biến mất."
+advice:
+  - "Luôn cảnh giác với các mối quan hệ tình cảm trên mạng xã hội và tuyệt đối không chuyển tiền cho người chưa từng gặp mặt trực tiếp."
+  - "Cơ quan hải quan không bao giờ nhắn Zalo hay yêu cầu chuyển tiền thuế, phí thông quan vào tài khoản ngân hàng cá nhân."
+  - "Nếu nghi ngờ bị lừa hoặc đã lỡ chuyển tiền, hãy chia sẻ ngay với người thân và gọi 113 hoặc đến cơ quan công an gần nhất để trình báo."
+sources:
+  - title: "Khuyến cáo của Bộ Công an về thủ đoạn lừa đảo tình cảm qua mạng kết hợp gửi quà từ nước ngoài yêu cầu đóng phí hải quan (cần bổ sung link)"
+    url: ""
+    date: ""

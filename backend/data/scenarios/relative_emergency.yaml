@@ -1,0 +1,45 @@
+id: relative_emergency
+name_vi: "Giả mạo người thân gặp nạn, cấp cứu cần tiền gấp"
+targets:
+  - "cha mẹ có con đang đi học"
+  - "người cao tuổi"
+  - "gia đình có người thân ở xa"
+steps:
+  - "Gọi điện từ số lạ tự xưng là giáo viên, bác sĩ, công an giao thông hoặc giả giọng người thân đang hoảng loạn."
+  - "Báo tin khẩn cấp như con bị tai nạn nghiêm trọng đang chờ mổ gấp hoặc người thân gặp sự cố cần nộp tiền đền bù ngay."
+  - "Dựng âm thanh ồn ào giống bệnh viện và liên tục hối thúc chuyển tiền tạm ứng viện phí ngay lập tức kẻo nguy hiểm tính mạng."
+  - "Gửi số tài khoản cá nhân lạ và tìm cách ngăn cản gia đình gọi xác minh với lý do điện thoại nạn nhân đã hỏng hoặc đang ở phòng mổ."
+typical_phrases:
+  - "Con nhà bác vừa bị tai nạn giao thông nặng, đang nằm phòng cấp cứu phải nộp tiền phẫu thuật gấp ngay bây giờ."
+  - "Tôi là bác sĩ trực, ca mổ cần tạm ứng viện phí ngay, gia đình chuyển khoản trước rồi vào bệnh viện sau."
+  - "Điện thoại của con bị vỡ rồi, bố mẹ đừng gọi số cũ nữa mà chuyển gấp tiền vào số tài khoản này giúp con."
+  - "Tình hình rất nguy kịch, chậm vài phút là không kịp ký giấy mổ đâu."
+keywords:
+  - "cap cuu gap"
+  - "tai nan giao thong"
+  - "chuyen tien mo"
+  - "tam ung vien phi"
+  - "phong cap cuu"
+  - "nguy kich"
+  - "chuyen khoan gap"
+  - "con bi tai nan"
+  - "nhap vien gap"
+  - "bac si truc"
+  - "co giao bao tin"
+  - "nop vien phi"
+red_flags:
+  - "Gọi từ số điện thoại lạ và liên tục hối thúc chuyển số tiền lớn trong vài phút, đánh vào tâm lý hoảng sợ."
+  - "Yêu cầu chuyển tiền vào tài khoản đứng tên cá nhân xa lạ thay vì tài khoản chính thức của bệnh viện."
+  - "Tìm mọi cách ngăn cản bạn gọi kiểm chứng với nhà trường, con cái hoặc người thân khác."
+  - "Lúng túng hoặc né tránh khi bị hỏi chi tiết cụ thể về lớp học, khoa điều trị hay đặc điểm nhận dạng."
+next_steps:
+  - "Nếu thấy nạn nhân hoảng loạn và đồng ý chuyển tiền, kẻ gian có thể tạo thêm lý do phát sinh tiền thuốc để ép chuyển lần hai."
+  - "Ngay sau khi nhận được tiền, kẻ gian cắt liên lạc và chặn số điện thoại."
+advice:
+  - "Giữ bình tĩnh, tuyệt đối không chuyển tiền ngay khi nhận được cuộc gọi báo tin dữ từ số lạ."
+  - "Gọi ngay cho người thân, giáo viên chủ nhiệm hoặc số điện thoại chính thức của nhà trường, bệnh viện để kiểm chứng thông tin."
+  - "Nếu phát hiện hành vi lừa đảo hoặc đã chuyển tiền, hãy gọi 113 hoặc đến cơ quan công an gần nhất để trình báo."
+sources:
+  - title: "Khuyến cáo của Bộ Công an về thủ đoạn giả danh giáo viên, bác sĩ báo tin con cấp cứu để lừa chuyển tiền (cần bổ sung link)"
+    url: ""
+    date: ""

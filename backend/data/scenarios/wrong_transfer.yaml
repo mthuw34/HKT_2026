@@ -1,0 +1,46 @@
+id: wrong_transfer
+name_vi: "Chuyển khoản nhầm rồi đòi lại hoặc ép thành khoản vay"
+targets:
+  - "chủ tài khoản ngân hàng"
+  - "người cao tuổi"
+  - "người bán hàng trực tuyến"
+  - "mọi người"
+steps:
+  - "Kẻ gian cố tình chuyển một khoản tiền vào tài khoản ngân hàng của nạn nhân kèm nội dung mập mờ như giải ngân khoản vay hoặc để trống."
+  - "Gọi điện hoặc nhắn tin tự nhận đã chuyển khoản nhầm và nài nỉ nạn nhân chuyển trả lại ngay lập tức."
+  - "Yêu cầu chuyển trả sang một số tài khoản khác tên, khác số với tài khoản gửi ban đầu, hoặc gửi đường link xác nhận hoàn tiền để đánh cắp thông tin ngân hàng."
+  - "Ở một biến thể khác, đối tượng giả công ty tài chính gọi điện đòi nợ gốc kèm lãi suất cắt cổ với lý do số tiền vừa nhận là khoản vay nạn nhân đã đăng ký."
+typical_phrases:
+  - "Em vừa bấm nhầm số tài khoản chuyển tiền sang máy anh/chị, anh/chị chuyển trả lại giúp em sang số tài khoản này nhé."
+  - "Tài khoản cũ của em đang bị khóa chiều nhận nên anh/chị chuyển trả vào tài khoản người nhà em giúp em với."
+  - "Em đang ở nước ngoài nên gửi đường link dịch vụ chuyển tiền quốc tế, anh/chị bấm vào xác nhận để hoàn lại giúp em."
+  - "Khoản tiền vừa về tài khoản là tiền giải ngân hợp đồng vay, đề nghị anh/chị thanh toán cả gốc và lãi đúng kỳ hạn."
+keywords:
+  - "chuyen khoan nham"
+  - "chuyen nham tien"
+  - "hoan tra lai"
+  - "tai khoan khac"
+  - "giai ngan khoan vay"
+  - "doi no"
+  - "link hoan tien"
+  - "chuyen tra gap"
+  - "lai suat vay"
+  - "nham so tai khoan"
+  - "xac nhan hoan tien"
+red_flags:
+  - "Người đòi tiền yêu cầu chuyển trả vào một số tài khoản khác với tài khoản đã chuyển tiền đến."
+  - "Gửi đường link trang web lạ nhờ đăng nhập tài khoản ngân hàng hoặc nhập mã OTP để hoàn tiền."
+  - "Thúc ép chuyển trả ngay trong vài phút và từ chối làm việc thông qua thủ tục tra soát của ngân hàng."
+  - "Đột ngột xuất hiện người tự xưng bên thu hồi nợ gọi đòi gốc và lãi cho khoản tiền bạn chưa từng vay."
+next_steps:
+  - "Nếu nạn nhân tự ý chuyển trả sang tài khoản khác do kẻ gian chỉ định, sau đó chủ tài khoản gốc hoặc bên cho vay có thể tiếp tục tìm đến đòi lại đúng số tiền đó."
+  - "Nếu nạn nhân bấm vào đường link hoàn tiền và nhập mã OTP, kẻ gian lập tức chiếm quyền tài khoản và rút sạch tiền."
+  - "Trong kịch bản ép vay, kẻ gian sẽ liên tục gọi điện đe dọa nạn nhân và người thân để ép trả tiền lãi cao."
+advice:
+  - "Không tiêu số tiền lạ chuyển vào tài khoản, tuyệt đối không tự ý chuyển trả sang số tài khoản khác và không bấm vào đường link lạ."
+  - "Chủ động liên hệ ngân hàng nơi mở tài khoản để báo nhận tiền nhầm và thực hiện tra soát, hoàn trả đúng quy trình ngân hàng."
+  - "Nếu bị đe dọa đòi nợ hoặc nghi ngờ lừa đảo, lưu lại sao kê cùng tin nhắn và gọi 113 hoặc đến cơ quan công an gần nhất để trình báo."
+sources:
+  - title: "Khuyến cáo của Bộ Công an về thủ đoạn cố tình chuyển khoản nhầm để lừa đảo và ép vay nặng lãi (cần bổ sung link)"
+    url: ""
+    date: ""

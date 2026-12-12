@@ -1,0 +1,47 @@
+id: utility_cutoff
+name_vi: "Giả danh điện lực, cấp nước hoặc nhà mạng dọa cắt dịch vụ, khóa SIM"
+targets:
+  - "người cao tuổi"
+  - "chủ hộ gia đình"
+  - "chủ thuê bao di động"
+  - "mọi người"
+steps:
+  - "Gọi điện hoặc nhắn tin tự xưng là nhân viên điện lực, công ty cấp nước hoặc nhà mạng viễn thông."
+  - "Thông báo gia đình nợ tiền điện, tiền nước hoặc thuê bao chưa chuẩn hóa thông tin và sẽ bị cắt điện, khóa SIM trong vòng 2 giờ."
+  - "Yêu cầu kết bạn Zalo để gửi hóa đơn giả, dụ bấm đường link thanh toán, tải ứng dụng chăm sóc khách hàng giả mạo hoặc chuyển khoản ngay vào tài khoản cá nhân."
+  - "Một số trường hợp còn dọa chuyển cuộc gọi sang kẻ giả danh công an vu khống số thuê bao của nạn nhân bị dùng phát tán tin nhắn lừa đảo."
+typical_phrases:
+  - "Tôi là nhân viên điện lực, gia đình anh/chị đang nợ tiền điện hai tháng và sẽ bị cắt điện sau 2 giờ nữa."
+  - "Thuê bao của quý khách chưa chuẩn hóa thông tin cá nhân nên sẽ bị khóa hai chiều trong hôm nay, vui lòng làm theo hướng dẫn."
+  - "Anh/chị kết bạn Zalo này rồi tải ứng dụng chăm sóc khách hàng của điện lực về để thanh toán gấp kẻo bị cắt điện."
+  - "Số điện thoại của anh/chị đang bị phản ánh phát tán tin nhắn rác, tôi sẽ nối máy sang cơ quan công an để anh/chị giải trình."
+keywords:
+  - "cat dien"
+  - "no tien dien"
+  - "khoa sim"
+  - "chuan hoa thue bao"
+  - "khoa hai chieu"
+  - "nhan vien dien luc"
+  - "hoa don tien nuoc"
+  - "nha mang thong bao"
+  - "tai app dien luc"
+  - "thanh toan hoa don gap"
+  - "phat tan tin nhan rac"
+  - "chuyen may cong an"
+red_flags:
+  - "Gọi từ số di động cá nhân dọa cắt điện, cắt nước hoặc khóa SIM gấp trong vài giờ dù không có thông báo chính thức."
+  - "Yêu cầu kết bạn Zalo, bấm đường link lạ hoặc cài ứng dụng điện lực, nhà mạng bằng tệp APK ngoài kho ứng dụng."
+  - "Đề nghị chuyển tiền đóng hóa đơn vào số tài khoản mang tên cá nhân thay vì kênh thanh toán chính thức."
+  - "Tự ý đe dọa nối máy sang cơ quan công an để giải trình qua điện thoại."
+next_steps:
+  - "Nếu nạn nhân cài ứng dụng giả mạo từ đường link gửi qua Zalo, kẻ gian sẽ chiếm quyền điều khiển điện thoại và rút tiền trong tài khoản ngân hàng."
+  - "Nếu nạn nhân làm theo cú pháp lạ hoặc đọc mã OTP của nhà mạng, kẻ gian có thể chiếm quyền SIM và đánh cắp tài khoản liên kết."
+  - "Nếu nối máy sang kịch bản giả công an, kẻ gian sẽ tiếp tục đe dọa để ép nạn nhân chuyển toàn bộ tiền tiết kiệm."
+advice:
+  - "Không bấm đường link lạ, không cài ứng dụng từ tin nhắn Zalo và không chuyển tiền đóng hóa đơn vào tài khoản cá nhân."
+  - "Chủ động kiểm tra tiền điện nước trên ứng dụng chính thức, ứng dụng ngân hàng hoặc gọi tổng đài chính thức của điện lực, nhà mạng."
+  - "Nếu phát hiện lừa đảo hoặc đã bị chiếm đoạt tiền, hãy gọi 113 hoặc đến cơ quan công an gần nhất để trình báo."
+sources:
+  - title: "Khuyến cáo của Bộ Công an về thủ đoạn giả danh nhân viên điện lực, nhà mạng dọa cắt điện, khóa SIM để lừa đảo (cần bổ sung link)"
+    url: ""
+    date: ""

@@ -1,0 +1,48 @@
+id: online_kidnapping
+name_vi: "Bắt cóc online (thao túng nạn nhân tự cách ly để tống tiền gia đình)"
+targets:
+  - "học sinh, sinh viên"
+  - "thanh niên sống xa nhà"
+  - "phụ huynh có con đang đi học"
+steps:
+  - "Giả danh công an gọi điện đe dọa học sinh, sinh viên rằng họ dính líu đến vụ án rửa tiền hoặc ma túy và bắt giữ bí mật tuyệt đối."
+  - "Thao túng tâm lý, ép nạn nhân cắt liên lạc với gia đình, rời khỏi nhà hoặc ký túc xá để tự đi thuê phòng khách sạn, nhà nghỉ ở một mình."
+  - "Bắt nạn nhân bật gọi video liên tục để giám sát, ép tự quay video cầu cứu, dàn dựng cảnh bị khống chế hoặc giao quyền đăng nhập mạng xã hội."
+  - "Gửi hình ảnh, video vừa dàn dựng cho gia đình và thông báo con đã bị bắt cóc."
+  - "Đe dọa cha mẹ không được báo công an và ép chuyển khoản tiền chuộc số tiền lớn trong thời gian rất ngắn."
+typical_phrases:
+  - "Muốn chứng minh vô tội em phải ra thuê nhà nghỉ ở một mình, cắt liên lạc với gia đình để phục vụ điều tra kín."
+  - "Làm theo hướng dẫn quay đoạn video cầu cứu này để cơ quan làm hồ sơ bảo vệ, tuyệt đối không kể với ai."
+  - "Con ông bà đang nằm trong tay chúng tôi, muốn con an toàn thì chuyển ngay tiền chuộc, báo công an là không xong đâu."
+  - "Bố mẹ cứu con với, họ giữ con rồi, bố mẹ chuyển tiền ngay cho họ đi đừng báo cho ai biết."
+keywords:
+  - "bat coc online"
+  - "tien chuoc"
+  - "thue khach san"
+  - "ra nha nghi mot minh"
+  - "tat lien lac gia dinh"
+  - "quay video cau cuu"
+  - "khong duoc bao cong an"
+  - "chung minh vo toi"
+  - "con dang bi bat"
+  - "giu bi mat tuyet doi"
+  - "dieu tra kin"
+  - "chuyen tien chuoc"
+  - "tong tien gia dinh"
+red_flags:
+  - "Tự xưng cơ quan chức năng nhưng bắt học sinh, sinh viên rời khỏi nhà, thuê khách sạn ở một mình và cắt liên lạc với người thân."
+  - "Yêu cầu bật gọi video liên tục để giám sát, ép tự quay cảnh bị khống chế hoặc đưa mật khẩu mạng xã hội."
+  - "Gia đình nhận tin nhắn hoặc cuộc gọi đòi tiền chuộc kèm video bất thường khi đột nhiên không gọi được cho con."
+  - "Thúc ép chuyển tiền chuộc gấp vào tài khoản ngân hàng và liên tục đe dọa cấm báo công an."
+next_steps:
+  - "Khi nạn nhân đã bị cô lập trong phòng khách sạn, kẻ gian tiếp tục uy hiếp để khai thác thông tin tài chính gia đình và ép làm theo kịch bản."
+  - "Với gia đình, kẻ gian liên tục gọi thúc giục và nâng mức tiền chuộc nếu thấy phụ huynh hoảng loạn."
+  - "Sau khi nhận được tiền, kẻ gian tiếp tục vòi thêm hoặc cắt liên lạc hoàn toàn."
+advice:
+  - "Cơ quan công an không bao giờ làm việc qua điện thoại hay yêu cầu công dân tự đi thuê khách sạn, cắt liên lạc với gia đình để điều tra."
+  - "Phụ huynh khi nhận tin báo bắt cóc cần giữ bình tĩnh, tuyệt đối không chuyển tiền chuộc ngay mà lập tức liên hệ nhà trường, bạn bè để xác minh vị trí của con."
+  - "Gọi 113 hoặc đến cơ quan công an gần nhất ngay lập tức để phối hợp xác minh, tìm kiếm và xử lý."
+sources:
+  - title: "Khuyến cáo của Bộ Công an về thủ đoạn bắt cóc online nhắm vào học sinh, sinh viên và gia đình (cần bổ sung link)"
+    url: ""
+    date: ""

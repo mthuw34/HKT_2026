@@ -1,0 +1,79 @@
+<resources>
+ <string name="app_name">FamilyShield</string>
+ <string name="offline_warning">Chưa kiểm tra được, hãy cẩn thận</string>
+ <string name="image_retry">Ảnh không còn trong bộ nhớ. Hãy chia sẻ lại để kiểm tra.</string>
+ <string name="red_label">🔴 Có dấu hiệu lừa đảo: %1$s</string>
+ <string name="yellow_label">🟡 Đáng ngờ</string>
+ <string name="open_warning">Chạm để xem lý do và lời khuyên.</string>
+ <string name="alert_channel">Cảnh báo lừa đảo</string>
+ <string name="evidence_title">Bằng chứng FamilyShield — nội dung đã che dữ liệu nhạy cảm</string>
+ <string name="hash_note">SHA-256 áp dụng UTF-8: id, nguồn, người gửi, thời gian mili giây, nội dung đã che, verdict JSON; ngăn bằng xuống dòng LF.</string>
+ <string name="share_evidence">Chia sẻ bằng chứng</string>
+ <string name="evidence_saved">Đã lưu PDF trong bộ nhớ riêng của ứng dụng.</string>
+ <string name="lock_explanation">Mở khóa để bảo vệ tin nhắn của bạn. Nếu chưa có, hãy thiết lập khóa màn hình trước.</string>
+ <string name="unlock">Mở khóa FamilyShield</string>
+ <string name="setup_lock">Thiết lập khóa màn hình</string>
+ <string name="no_handler">Không tìm thấy ứng dụng phù hợp.</string>
+ <string name="operation_failed">Chưa thực hiện được. Hãy kiểm tra kết nối, đăng nhập lại nếu cần rồi thử lại.</string>
+ <string name="login">Đăng nhập</string>
+ <string name="phone">Số điện thoại</string>
+ <string name="otp">Mã OTP</string>
+ <string name="request_otp">Nhận mã OTP</string>
+ <string name="verify">Xác nhận</string>
+ <string name="change_phone">Đổi số điện thoại</string>
+ <string name="consent_title">Bạn quyết định dữ liệu của mình</string>
+ <string name="consent_body">FamilyShield đọc SMS, phần chữ xem trước trong thông báo Zalo/Messenger và ảnh bạn chủ động chia sẻ. Ứng dụng không xin tài khoản Zalo hay Facebook.
+
+Chỉ tin cần kiểm tra được gửi đến máy chủ sau khi che OTP, CCCD, số thẻ và mật khẩu. Tin thông thường từ người trong danh bạ ở lại trên máy. Ảnh được đọc chữ trên máy rồi dựng thành ảnh mới chỉ chứa chữ đã che, không gửi pixel ảnh gốc hay EXIF; nhận diện chữ sai có thể ảnh hưởng kết quả.
+
+Tin nhắn và hồ sơ văn phong được mã hóa trên máy, tự xóa mặc định sau 90 ngày. Ảnh gửi kiểm tra chỉ ở bộ nhớ tạm, không lưu ảnh gốc. Máy chủ không lưu nội dung.
+
+Bạn có thể bỏ qua hoặc tắt từng quyền, tắt từng nguồn, Xóa tất cả dữ liệu hoặc Rút lại đồng ý trong Cài đặt. PDF do bạn chủ động chia sẻ ra ngoài nằm ngoài khả năng xóa của ứng dụng.</string>
+ <string name="agree">Tôi đồng ý</string>
+ <string name="delete_all">Xóa tất cả dữ liệu</string>
+ <string name="permission_notifications">Cho phép thông báo để nhận cảnh báo nổi khi tin có dấu hiệu lừa đảo. Bạn có thể bỏ qua.</string>
+ <string name="permission_sms">Cho phép nhận và đọc SMS để kiểm tra tin nhắn. READ_SMS chỉ dành cho SMS; ứng dụng hiện không nhập toàn bộ hộp thư cũ. Bạn có thể bỏ qua.</string>
+ <string name="permission_contacts">Cho phép đọc danh bạ để nhận ra người thân, học văn phong từ tin mới và lấy đúng số điện thoại để bạn gọi xác minh. Bạn có thể bỏ qua.</string>
+ <string name="permission_listener">Cho phép truy cập thông báo trong Cài đặt. FamilyShield chỉ lấy chữ xem trước từ Zalo và Messenger, bỏ thông báo nhóm tóm tắt. Bạn có thể bỏ qua.</string>
+ <string name="grant_permission">Cho phép</string>
+ <string name="continue_label">Tiếp tục</string>
+ <string name="skip">Bỏ qua</string>
+ <string name="inbox">Hộp thư an toàn</string>
+ <string name="settings">Cài đặt</string>
+ <string name="empty_inbox">Chưa có tin nhắn. Bạn có thể chia sẻ tin hoặc ảnh vào FamilyShield.</string>
+ <string name="back">Quay lại</string>
+ <string name="message_missing">Tin không còn trong kho dữ liệu.</string>
+ <string name="shared_sender">Nội dung bạn chia sẻ</string>
+ <string name="hacked_banner">Tài khoản của %1$s có thể đã bị hack</string>
+ <string name="call_contact">Gọi %1$s bằng số danh bạ</string>
+ <string name="warn_contact">Báo %1$s qua SMS</string>
+ <string name="sms_warning">Tài khoản nhắn tin của bạn có dấu hiệu bất thường. Hãy kiểm tra bảo mật và gọi lại cho tôi bằng số quen thuộc để xác minh.</string>
+ <string name="contact_unavailable">Chưa tìm được số trong danh bạ. Hãy cấp quyền hoặc tự xác minh số quen thuộc.</string>
+ <string name="reasons">Vì sao cần cẩn thận</string>
+ <string name="next_steps">Kẻ gian có thể làm gì tiếp</string>
+ <string name="advice">Lời khuyên</string>
+ <string name="references">Nguồn tham khảo</string>
+ <string name="unavailable_checks">Các bước chưa kiểm tra được</string>
+ <string name="save_evidence">Lưu bằng chứng</string>
+ <string name="source_sms">SMS</string>
+ <string name="source_zalo">Zalo</string>
+ <string name="source_messenger">Messenger</string>
+ <string name="source_text">Văn bản chia sẻ</string>
+ <string name="source_image">Ảnh chia sẻ</string>
+ <string name="speech">Đọc to cảnh báo bằng tiếng Việt</string>
+ <string name="retention">Thời gian lưu: %1$d ngày</string>
+ <string name="days">%1$d ngày</string>
+ <string name="system_permissions">Quản lý quyền hệ thống</string>
+ <string name="listener_settings">Quản lý truy cập thông báo</string>
+ <string name="withdraw">Rút lại đồng ý</string>
+ <string name="confirm_delete">Xác nhận xóa dữ liệu?</string>
+ <string name="withdraw_detail">Xóa tin nhắn, hồ sơ văn phong, ảnh tạm, PDF riêng và đăng xuất. Các quyền hệ thống có thể tắt trong Cài đặt Android.</string>
+ <string name="delete_detail">Xóa tin nhắn, hồ sơ văn phong, ảnh tạm và PDF riêng trên máy.</string>
+ <string name="confirm">Xác nhận</string>
+ <string name="cancel">Hủy</string>
+ <string name="debug_title">Demo nội bộ (debug)</string>
+ <string name="sender">Người gửi</string>
+ <string name="message_text">Nội dung tin</string>
+ <string name="demo_sms">Tạo tin SMS giả</string>
+ <string name="demo_zalo">Tạo tin Zalo giả</string>
+</resources>
